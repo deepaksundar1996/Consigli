@@ -1,0 +1,116 @@
+19
+the year as a result of cash inflows and cash out-
+flows. In accordance with IAS 7 (Statement of Cash 
+Flows), cash flows are classified into cash flows from 
+operating, investing, and financing activities. 
+Cash and cash equivalents included in the cash 
+flow statement comprise cash deposits and cash at 
+bank, to the extent that they are available within three 
+months from the end of the reporting period and are 
+subject to an insignificant risk of changes in value.
+The cash flows from investing and financing 
+activities are based on actual payments and re-
+ceipts. While the cash flow from operating activities 
+is derived indirectly from the net profit for the year. 
+Under this method, changes in assets and liabilities 
+relating to operating activities are adjusted for 
+currency translation effects. The changes in balance 
+sheet positions shown in the cash flow statement 
+therefore do not agree directly with the amounts 
+shown in the Company balance sheets.
+The Company’s purpose is to assist the financing 
+of the activities conducted by companies of the BMW 
+Group. This assistance is considered to be an operat-
+ing activity for the Company. Movements related to 
+debt securities, loans due to banks and liabilities to 
+BMW Group companies are considered to be financ-
+ing activities. 
+Segment reporting
+Under IFRS 8 the Company is required to disclose 
+segmental information of its performance. Only one 
+operating segment could be identified as interest 
+income. The Company derives its revenue interest 
+income by trading with entities that are owned and 
+controlled by BMW AG and trading in derivatives 
+with third parties to hedge the market risks of the 
+Company. Furthermore, the interest revenue is 
+derived by contributing to the liquidity requirements 
+of the BMW Group. The interest revenue streams 
+are related to the business model of the Company.
+[2] Interest income and expense
+Interest income and expenses (paid and accrued in-
+terest) are recognised in the income statement using 
+the effective interest method. Assets and liabilities at 
+fair value stem from financial derivative instruments. 
+Non-derivative financial instruments are measured at 
+amortised cost. The carrying amount is adjusted for 
+the changes in the value of the hedged risks when 
+The interest income from BMW Group companies 
+is earned over the receivables from BMW Group 
+Companies. The interest expense from BMW 
+Group companies is mainly related to loans due to 
+BMW Group companies and derivatives. The inter-
+est income third parties of euro  427.5  million 
+(2022: euro  182.6  million) is mainly earned over 
+the derivatives traded with financial institutions to 
+hedge the market risks of the Company. The inter-
+est expenses third parties of euro 1,312.2 million 
+(2022: euro 831.4 million) comprises the expense 
+due to transactions in debt securities, loans due to 
+the instrument is included in a fair value hedge rela-
+tionship. Fair value movements are not presented 
+under interest income and expense, but under result 
+from financial transactions (see note 5). 
+Total interest income and expense split in BMW 
+Group companies and third parties: 
+in euro thousand	
+	
+2023	
+2022 
+	
+	
+	
+Interest income BMW Group companies	
+	
+1,537821	
+739,839
+Interest income third parties	
+	
+427,471	
+182,557
+Interest related income	
+	
+–	
+65,935
+Interest income	
+	
+1,965,292	
+988,331
+	
+	
+	
+Interest expenses BMW Group companies	
+	
+(605,075)	
+(130,131)
+Interest expenses third parties	
+	
+(1,312,227)	
+(831,443)
+Interest related expenses	
+	
+(21,813)	
+–
+Interest expenses	
+	
+(1,939,115)	
+(961,574)
+	
+	
+	
+Interest margin	
+	
+26,177	
+26,757
+	
+	

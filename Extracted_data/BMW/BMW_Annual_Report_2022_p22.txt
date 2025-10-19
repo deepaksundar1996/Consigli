@@ -1,0 +1,69 @@
+ 
+ 
+22 
+[4] Impairment loss on financial receivables 
+The Company recognised an allowance for expected credit losses according to IFRS 9 in respect of Receivables from 
+BMW Group companies measured at amortised cost. This resulted in an impairment expense of 96 thousand (2021: euro 
+13 thousand). In connection with the Russia-Ukraine war, allowances for expected credit losses on receivables from 
+Russian group companies were recognised to take into account for the restrictions currently in place for payments from 
+Russia.  
+ 
+The Company recognised an impairment allowance with Russian group companies for an amount of euro 530 million 
+(2021: nil). In relation hereto the Company recognised an expected guarantee receivable from BMW AG amounting to 
+euro 526 million (2021: nil). Therefore, the impairment expense related to the Russian loans resulted to euro 4 million 
+(2021: nil). The impairment expense recognised is reclassified from stage 1 to stage 3 under the IFRS 9 expected credit 
+loss model, as the credit risk related to the Russian group companies increased during the year. Therefore, the lifetime 
+expected credit loss model is applied.  
+ 
+The total impairment expense for 2022 results to euro 4.1 million (2021: 13 thousand). Developments in this area will be 
+reviewed continuously by the Company in subsequent quarters.  
+ 
+[5] Result from financial transactions 
+in euro thousand 
+2022 
+2021 
+Ineffective portion of financial instruments included in a hedge relationship 
+7,940  
+3,059  
+Revaluation of derivatives not included in a hedge relationship 
+524,320  
+126,900  
+Total 
+532,260  
+129,959  
+ 
+The change of the result from financial transactions to a profit of euro 532.3 million (2021: euro 130.0 million) is the result 
+of the fair value measurement on financial instruments.  
+ 
+The revaluation of derivatives not included in a hedge accounting relationship proves to be the main driver of this result 
+and is related to interest rate swaps and cross currency swaps to hedge the portfolio of receivables with a fixed rate from 
+BMW Group companies (see note 9) as well as the credit value and debit value adjustment required under IFRS 13. The 
+increase in profit was caused by a higher increase of the cross-currency swap curves of various currencies (especially 
+the RUB and CHF) as well as the 2-year euro swap curve compared to 2021. 
+ 
+[6] Miscellaneous income & expenses 
+in euro thousand 
+2022 
+2021 
+Salaries & social security charges 
+(1,191)  
+(1,108)  
+Pension costs – defined contribution plan 
+(76)  
+(81)  
+Advisory & audit cost 
+(298)  
+(290)  
+Other miscellaneous income & expenses 
+(263)  
+(274)  
+Total 
+(1,828)  
+(1,753)  
+ 
+The fees charged are presented as advisory & audit cost. In 2022 and 2021 the fees were billed by 
+PricewaterhouseCoopers Accountants N.V.  
+ 
+With reference to Section 2:382a (1) and (2) of the Netherlands Civil Code, the following fees for the financial year have 
+been charged to the Company: 
+ 

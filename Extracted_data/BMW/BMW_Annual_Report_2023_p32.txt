@@ -1,0 +1,147 @@
+32
+31 December 2022:
+in euro thousand	
+Note	
+Fair value	
+Carrying	
+Difference
+	
+	
+value
+BMW Group receivables (level 2)	
+[9]	
+42,169,433	
+41,838,877	
+330,556
+BMW Group liabilities (level 2)	
+[15]	
+13,937,170	
+14,111,869	
+(174,699)
+Non-current debt securities (level 2)	
+[13]	
+16,071,399	
+15,839,913	
+231,486
+Loans due to banks (level 2)	
+[14]	
+1,786,749	
+1,674,479	
+112,270
+Gain and loss of financial instruments
+The following table shows the net gains and losses 
+arising on financial instruments in the financial year 
+2023 pursuant to IFRS 9:
+in euro thousand	
+	
+	
+2023	
+2022
+Financial instruments measured at fair value through profit or loss	
+	
+	
+353,096	
+(1,587,311)
+Financial assets measured at amortized cost	
+	
+	
+(163,230)	
+(717,282)
+Financial liabilities measured at amortized cost	
+	
+	
+(882,033)	
+2,119,571
+* Adjusted prior year calculation error
+Fair value hedges
+The following table shows gains and losses on hedg-
+ing instruments and hedged items which are deemed 
+to be part of fair value hedge relationship:
+The profit/loss from hedged items relates to the 
+liabilities of the Company. The difference between 
+the gains or losses on hedging instruments and the 
+result recognised on hedged items represents the 
+ineffective portion of fair value hedges. Fair value 
+hedges are mainly used to hedge interest rate risk 
+and foreign currency risk on bonds and other financial 
+liabilities.
+	
+	
+	
+in euro thousand	
+	
+2023	
+2022
+Revaluation on hedging instruments (Foreign Currency Derivatives)	
+	
+37,437	
+(143,992)
+Revaluation on hedging instruments (Interest Rate Derivatives)	
+	
+837,569	
+(1,967,639)
+Profit/loss from hedged items	
+	
+(882,033)	
+2,119,571
+Ineffective portion of fair value hedges	
+	
+(7,027)	
+7,940
+Financial assets at fair value through profit or loss are 
+subsequently carried at fair value. Gains or losses 
+arising from changes in the fair value for ‘financial as-
+sets at fair value through profit or loss’ are recognised 
+in profit or loss within Result from financial transac-
+tions.
+For interest income and expenses related to 
+financial instruments, see note 2. 
+	 04	 Annual Management Report
+	 08	 Report of the Supervisory Board
+	 10	 Financial statements
+	 10	 Income Statement and Statement 
+of comprehensive ­income for the 
+year ended 31 December 2023
+	 11	 Balance Sheet at 31 December 
+2023
+	 12	 Cash Flow Statement for the year 
+ended 31 December 2023
+	 13	 Statement of Changes in Equity
+	 14	 Notes to the Financial Statements
+	 15	   1.	Significant accounting policies
+	 19	   2.	Interest income and expense
+	 20	   3.	Other financial income and 
+­expenses
+	 20	   4.	Reversal of impairment / (impair-
+ment loss) on financial 
+­receivables
+	 20	   5.	Result from financial 
+­transactions
+	 21	   6.	Miscellaneous income & 
+­expenses
+	 22	   7.	Taxes
+	 22	   8.	Remuneration of Board of 
+­Directors
+	 23	   9.	Receivables from BMW Group 
+companies
+	 24	 10.	Other receivables
+	 24	 11.	Cash and cash equivalents
+	 24	 12.	.Equity
+	 25	 13.	Debt securities
+	 27	 14.	Loans due to banks
+	 27	 15.	Liabilities due to BMW Group 
+companies
+	 28	 16.	Movement schedule liabilities
+	 28	 17.	Deferred tax liability
+	 28	 18.	Financial instruments
+	 34	 19.	Risk management
+	 40	 20.	Related parties
+	 41	 21.	Subsequent events
+	 42	 Other information
+	 42	 Independent auditor’s report
+	 42	 Statutory rules as to appropriation 
+of result
+	 44	 Declaration by the Supervisory 
+Board
+	 45	 Independent auditor’s report
+*

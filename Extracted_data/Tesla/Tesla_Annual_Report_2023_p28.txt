@@ -1,0 +1,34 @@
+Automotive Leasing Revenue
+Direct Vehicle Operating Leasing Program
+We have outstanding leases under our direct vehicle operating leasing programs in the U.S., Canada and in certain countries in Europe. Qualifying
+customers are permitted to lease a vehicle directly from Tesla for up to 48 months. At the end of the lease term, customers are generally required to
+return the vehicles to us. We account for these leasing transactions as operating leases. We record leasing revenues to automotive leasing revenue on a
+straight-line basis over the contractual term, and we record the depreciation of these vehicles to cost of automotive leasing revenue. For the years ended
+December 31, 2023, 2022 and 2021, we recognized $1.86 billion, $1.75 billion and $1.25 billion of direct vehicle leasing revenue, respectively. As of
+December 31, 2023 and 2022, we had deferred $458 million and $407 million, respectively, of lease-related upfront payments, which will be recognized
+on a straight-line basis over the contractual terms of the individual leases.
+Our policy is to exclude taxes collected from a customer from the transaction price of automotive contracts.
+Direct Sales-Type Leasing Program
+We have outstanding direct leases and vehicles financed by us under loan arrangements accounted for as sales-type leases under ASC 842, Leases
+(“ASC 842”), in certain countries in Asia and Europe. Depending on the specific program, customers may or may not have a right to return the vehicle to
+us during or at the end of the lease term. If the customer does not have a right to return, the customer will take title to the vehicle at the end of the lease
+term after making all contractual payments. Under the programs for which there is a right to return, the purchase option is reasonably certain to be
+exercised by the lessee and we therefore expect the customer to take title to the vehicle at the end of the lease term after making all contractual
+payments. Our arrangements under these programs can have terms for up to 72 months. We recognize all revenue and costs associated with the sales-
+type lease as automotive leasing revenue and automotive leasing cost of revenue, respectively, upon delivery of the vehicle to the customer. Interest
+income based on the implicit rate in the lease is recorded to automotive leasing revenue over time as customers are invoiced on a monthly basis. For the
+years ended December 31, 2023, 2022 and 2021, we recognized $215 million, $683 million and $369 million, respectively, of sales-type leasing revenue
+and $164 million, $427 million and $234 million, respectively, of sales-type leasing cost of revenue.
+Services and Other Revenue
+Services and other revenue consists of sales of used vehicles, non-warranty after-sales vehicle services, body shop and parts, paid Supercharging,
+vehicle insurance revenue and retail merchandise.
+Revenues related to repair, maintenance and vehicle insurance services are recognized over time as services are provided and extended service
+plans are recognized over the performance period of the service contract as the obligation represents a stand-ready obligation to the customer. We sell
+used vehicles, services, service plans, vehicle components and merchandise separately and thus use standalone selling prices as the basis for revenue
+allocation to the extent that these items are sold in transactions with other performance obligations. Payment for used vehicles, services, vehicle
+components, and merchandise are typically received at the point when control transfers to the customer or in accordance with payment terms customary
+to the business. Payments received for prepaid plans are refundable upon customer cancellation of the related contracts and are included within
+Customer deposits on the consolidated balance sheets. We record in Deferred revenue any non-refundable prepayment amounts that are collected from
+customers and unearned insurance premiums, which is recognized as revenue ratably over the respective customer contract term. Deferred revenue
+excluding unearned insurance premiums was immaterial as of December 31, 2023 and 2022.
+57

@@ -1,0 +1,65 @@
+As we accumulate additional employee stock-based awards data over time and as we incorporate market data related to our common stock, we may
+calculate significantly different volatilities and expected lives, which could materially impact the valuation of our stock-based awards and the stock-based
+compensation expense that we will recognize in future periods. Stock-based compensation expense is recorded in Cost of revenues, Research and
+development expense and Selling, general and administrative expense in the consolidated statements of operations.
+Noncontrolling Interests and Redeemable Noncontrolling Interests
+Noncontrolling interests and redeemable noncontrolling interests represent third-party interests in the net assets under certain funding
+arrangements, or funds, that we have entered into to finance the costs of solar energy systems and vehicles under operating leases. We have determined
+that the contractual provisions of the funds represent substantive profit-sharing arrangements. We have further determined that the methodology for
+calculating the noncontrolling interest and redeemable noncontrolling interest balances that reflects the substantive profit-sharing arrangements is a
+balance sheet approach using the hypothetical liquidation at book value (“HLBV”) method. We, therefore, determine the amount of the noncontrolling
+interests and redeemable noncontrolling interests in the net assets of the funds at each balance sheet date using the HLBV method, which is presented on
+the consolidated balance sheet as noncontrolling interests in subsidiaries and redeemable noncontrolling interests in subsidiaries. Under the HLBV
+method, the amounts reported as noncontrolling interests and redeemable noncontrolling interests in the consolidated balance sheet represent the
+amounts the third parties would hypothetically receive at each balance sheet date under the liquidation provisions of the funds, assuming the net assets
+of the funds were liquidated at their recorded amounts determined in accordance with GAAP and with tax laws effective at the balance sheet date and
+distributed to the third parties. The third parties’ interests in the results of operations of the funds are determined as the difference in the noncontrolling
+interest and redeemable noncontrolling interest balances in the consolidated balance sheets between the start and end of each reporting period, after
+taking into account any capital transactions between the funds and the third parties. However, the redeemable noncontrolling interest balance is at least
+equal to the redemption amount. The redeemable noncontrolling interest balance is presented as temporary equity in the mezzanine section of the
+consolidated balance sheet since these third parties have the right to redeem their interests in the funds for cash or other assets. For certain funds, there
+have been significant fluctuations in net (loss) income attributable to noncontrolling interests and redeemable noncontrolling interests in subsidiaries due
+to changes in the liquidation provisions as time-based milestones have been reached.
+Net Income per Share of Common Stock Attributable to Common Stockholders
+Basic net income per share of common stock attributable to common stockholders is calculated by dividing net income attributable to common
+stockholders by the weighted-average shares of common stock outstanding for the period. Potentially dilutive shares, which are based on the weighted-
+average shares of common stock underlying outstanding stock-based awards, warrants and convertible senior notes using the treasury stock method or
+the if-converted method, as applicable, are included when calculating diluted net income per share of common stock attributable to common stockholders
+when their effect is dilutive.
+Furthermore, in connection with the offerings of our convertible senior notes, we entered into convertible note hedges and warrants (see Note 11,
+Debt). However, our convertible note hedges are not included when calculating potentially dilutive shares since their effect is always anti-dilutive. The
+strike price on the warrants were below our average share price during the period and were included in the tables below. Warrants are included in the
+weighted-average shares used in computing basic net income per share of common stock in the period(s) they are settled.
+The following table presents the reconciliation of net income attributable to common stockholders to net income used in computing basic and
+diluted net income per share of common stock (in millions):
+Year Ended December 31,
+2023
+2022
+2021
+Net income attributable to common stockholders
+$
+14,997 
+$
+12,556 
+$
+5,519 
+Less: Buy-out of noncontrolling interest
+(2)
+(27)
+(5)
+Net income used in computing basic net income per share of common stock
+14,999 
+12,583 
+5,524 
+Less: Dilutive convertible debt
+— 
+(1)
+(9)
+Net income used in computing diluted net income per share of common stock
+$
+14,999 
+$
+12,584 
+$
+5,533 
+61

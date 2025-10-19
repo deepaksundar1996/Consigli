@@ -1,0 +1,101 @@
+Ford Next Segment
+In our Ford Next segment (formerly Mobility), our 2022 EBIT loss improved $104 million from 2021.  The $926 million 
+EBIT loss reflected our strategic investments in our autonomous vehicle capabilities and support of our mobility initiatives.
+Ford Credit Segment
+The tables below provide full year 2022 key metrics and the change in full year 2022 EBT compared with full year 
+2021 by causal factor for the Ford Credit segment.
+2021
+2022
+H / (L)
+GAAP Financial Measures
+Total Net Receivables ($B)
+$ 
+118 
+$ 
+122 
+$ 
+5 
+Loss-to-Receivables (bps) (a)
+ 
+6 
+ 
+14 
+ 
+8 
+Auction Values (b)
+$ 
+30,785 
+$ 
+32,410 
+ 5 %
+EBT ($M)
+ 
+4,717 
+ 
+2,657 
+$ 
+(2,060) 
+ROE (%)
+ 32 %
+ 16 %
+(16) ppts
+Other Balance Sheet Metrics
+Debt ($B)
+$ 
+118 
+$ 
+119 
+ 1 %
+Net Liquidity ($B)
+ 
+32 
+ 
+21 
+ (34) %
+Financial Statement Leverage (to 1)
+ 
+9.5 
+ 
+10 
+ 
+0.5 
+__________
+(a)
+U.S. retail financing only.
+(b)
+U.S. 36-month off-lease auction values at full year 2023 mix.
+Change in EBT by Causal Factor (in millions)
+2021 Full Year EBT
+$ 
+4,717 
+Volume / Mix
+ 
+(218) 
+Financing Margin
+ 
+(600) 
+Credit Loss
+ 
+(348) 
+Lease Residual
+ 
+(907) 
+Exchange
+ 
+(25) 
+Other
+ 
+38 
+2022 Full Year EBT
+$ 
+2,657 
+Total net receivables at December 31, 2022 were 3% higher than at December 31, 2021, primarily reflecting higher 
+non-consumer financing, offset partially by fewer operating leases, lower consumer financing, and currency exchange 
+rates.  Ford Credit’s loss metrics reflected healthy and stable consumer credit conditions and strong auction values.  Ford 
+Credit’s U.S. 36-month auction values for off-lease vehicles were up 5% from 2021, reflecting strong demand for used 
+vehicles, including the impact of lower new vehicle production due to the semiconductor shortage.
+Ford Credit’s 2022 EBT of $2,657 million was $2,060 million lower than 2021, reflecting lower credit loss and lease 
+residual reserve releases, lower financing margin, and lower lease return rates.
+ 
+Item 7.  Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued)
+57

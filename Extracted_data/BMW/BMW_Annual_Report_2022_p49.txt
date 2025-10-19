@@ -1,0 +1,74 @@
+ 
+ 
+49 
+and interest to the Company, by assessing observable data from rating agencies, developments in credit 
+spreads, current financial data (such as recent financial information and cash flows) and other publicly 
+available data and by discussing and obtaining information from the group auditor. 
+• 
+Performing inquiries of the board of directors as to its knowledge of going-concern risks beyond the period of 
+the board of directors’ assessment. 
+ 
+Our procedures did not result in outcomes contrary to the board of directors’ assumptions and judgements used in the 
+application of the going-concern assumption. 
+ 
+Key audit matters 
+Key audit matters are those matters that, in our professional judgement, were of most significance in the audit of the 
+financial statements. We have communicated the key audit matters to the supervisory board. The key audit matters are 
+not a comprehensive reflection of all matters identified by our audit and that we discussed. In this section, we described 
+the key audit matters and included a summary of the audit procedures we performed on those matters. 
+ 
+Due to the nature of the Company, key audit matters do not significantly change year over year. As compared to last 
+year there have been no changes in key audit matters. 
+ 
+Key audit matter 
+How our audit addressed the matter 
+Measurement of expected credit losses 
+Note 9 
+We considered the valuation of the loans to group companies, 
+as disclosed in note 9 to the financial statements for a total 
+amount of €41,838,877,000, to be a key audit matter. This is 
+due to the size of the loan portfolio and impairment rules 
+introduced by IFRS 9. The impairment rules of IFRS 9 are 
+complex and require judgement to calculate the ECL. 
+Amongst other things, this applies to choices and judgements 
+made in the impairment methodology, including the 
+determination of the probability of default (‘PD’), the loss given 
+default (‘LGD’) and the exposure at default (‘EAD’). With the 
+application of the impairment rules of IFRS 9, these 
+calculations must also take into account forward-looking 
+information of macro-economic factors considering multiple 
+scenarios. 
+The board of directors monitors the need for changes in the 
+methods, significant assumptions or the data used 
+in making the accounting estimate by monitoring key 
+We performed the following procedures to test the 
+board of directors’ assessment of the expected credit 
+loss to support the valuation of the loans to BMW AG 
+group companies: 
+• 
+With respect to the ECL calculation, we 
+determined that the loans qualify as stage 1 
+loans by assessing the actual performance 
+of the loans (i.e., no significant deterioration 
+of credit risk). 
+• 
+We evaluated the financial position of the 
+counterparties of loans to group companies 
+and guarantor by assessing observable 
+data from rating agencies, developments in 
+credit spreads, the latest available financial 
+information, and other publicly available 
+data in order to assess if there are no 
+adverse conditions present suggesting to 
+classify the loans as stage 2 or stage 3 
+loans. 
+• 
+For the expected credit loss, we assessed 
+that the impairment methodology and model 
+applied by the entity in accordance with the 
+impairment requirements of IFRS 9. We 
+assessed that the forward-looking 
+information used by the client as part of the 
+impairment methodology was appropriate 
+considering the characteristics of the loan 
+portfolio of BMW Finance N.V. 

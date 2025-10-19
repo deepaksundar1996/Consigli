@@ -1,0 +1,104 @@
+47
+Identified fraud risk	
+Audit work and observations
+The risk of management override 
+of control
+The board of directors is in a unique 
+position to perpetrate fraud because 
+of the board of directors’ ability to ma-
+nipulate accounting records and pre-
+pare fraudulent financial statements 
+by overriding controls that otherwise 
+appear to be operating effectively.
+That is why, in all our audits, we 
+pay attention to the risk of manage-
+ment override of controls in:
+− The appropriateness of journal 
+entries and other adjustments 
+made in the preparation of the fi-
+nancial statements.
+− Estimates.
+− Significant transactions, if any, 
+outside the normal course of 
+business for the entity.
+We evaluated the design and implementation of the internal control 
+measures, i.e. authorisation of payments, that are intended to 
+mitigate the risk of management override of control and to the extent 
+relevant for our audit tested the effectiveness of these controls. 
+Furthermore, we evaluated the design and implementation of the 
+controls in the processes for generating and processing journal 
+entries and making of estimates.
+We performed our audit procedures substantive. based 
+We have selected journal entries based on risk criteria and 
+performed specific audit procedures on these, also paying attention 
+to significant transactions outside the normal business operations.
+We also performed specific audit procedures related to impor-
+tant estimates of the board of directors, including the valuation of 
+derivatives. We refer to the section ‘Key audit matters’ for the audit 
+procedures performed. We specifically paid attention to the inherent 
+risk of bias of the board of directors in estimates.
+We did not identify any significant transactions outside the 
+normal course of business.
+Our audit procedures did not lead to specific indications of 
+fraud or suspicions of fraud with respect to management override of 
+violations of the internal controls.
+We pay particular attention to tendencies due to 
+possible interests of the board of directors.
+We incorporated an element of unpredictability in 
+our audit. During the audit, we remained alert to indica-
+tions of fraud. Furthermore, we considered the out-
+come of our other audit procedures and evaluated 
+whether any findings were indicative of fraud or non-
+compliance with laws and regulations. Whenever we 
+identify any indications of fraud, we re-evaluate our fraud 
+risk assessment and its impact on our audit procedures.
+Audit approach Going Concern
+As disclosed in section ‘Basis of measurement’ on 
+page 14 of the financial statements, the board of 
+directors performed their assessment of the entity’s 
+ability to continue as a going concern for at least 12 
+months from the date of preparation of the financial 
+statements and has not identified events or condi-
+tions that may cast significant doubt on the entity’s 
+ability to continue as a going concern (hereafter: 
+going-concern risks). Our procedures to evaluate the 
+board of directors’ going-concern assessment 
+included, amongst others:
+− Considering whether the board of directors’ going-
+concern assessment included all relevant informa-
+tion of which we were aware as a result of our audit 
+by inquiring with the board of directors regarding 
+the board of directors’ most important assumptions 
+underlying its going-concern assessment.
+− Evaluating the financial position of the Company, the 
+counterparties of loans to group companies (includ-
+ing the financial position of the guarantor to the 
+bonds issued on capital markets) and their ability to 
+repay the notional and interest to the Company, by 
+assessing observable data from rating agencies, de-
+velopments in credit spreads, current financial data 
+(such as recent financial information and cash flows) 
+and other publicly available data and by discussing 
+and obtaining information from the group auditor.
+− Performing inquiries of the board of directors as to 
+its knowledge of going-concern risks beyond the 
+period of the board of directors’ assessment.
+Our procedures did not result in outcomes contrary 
+to the board of directors’ assumptions and judge-
+ments used in the application of the going-concern 
+assumption.
+Key audit matters
+Key audit matters are those matters that, in our pro-
+fessional judgement, were of most significance in the 
+audit of the financial statements. We have communi-
+cated the key audit matters to the supervisory board. 
+The key audit matters are not a comprehensive 
+reflection of all matters identified by our audit and that 
+we discussed. In this section, we described the key 
+audit matters and included a summary of the audit 
+procedures we performed on those matters.
+Due to the nature of the Company, key audit mat-
+ters did change this year. As compared to last year, there 
+has been a change in a key audit matter as existence of 
+loans to group companies is not considered a key audit 
+matter as we observed limited judgement in 2023.

@@ -1,0 +1,125 @@
+ 
+ 
+33 
+ 
+ 
+ 
+31 December 2021: 
+ 
+in euro thousand 
+Note 
+Fair value
+Carrying
+value
+Difference
+BMW Group receivables (level 2) 
+[9] 
+40,727,790
+40,609,375
+118,415
+BMW Group liabilities (level 2) 
+[15] 
+6,248,100
+6,286,773
+(38,673)
+Non-current debt securities 
+[13] 
+22,675,595
+22,338,418
+337,177
+whereof level 1 
+ 
+20,207,837
+-
+-
+whereof level 2 
+ 
+2,467,758
+-
+-
+Loans due to banks (level 2) 
+[14] 
+2,868,737
+2,723,515
+145,222
+ 
+Gain and loss of financial instruments 
+The following table shows the net gains and losses arising on financial instruments in the financial year 2022 pursuant 
+to IFRS 9: 
+  
+  
+  
+ 
+in euro thousand 
+  
+2022  
+2021  
+ 
+  
+  
+  
+ 
+  
+  
+  
+ 
+Financial instruments measured at fair value through profit or loss 
+  
+534,160  
+(448,938)  
+ 
+Financial assets measured at amortized cost (Impairment) 
+  
+(717,282)  
+(13)  
+ 
+Financial liabilities measured at amortized cost 
+  
+2,119,571  
+578,897  
+ 
+ 
+Financial assets at fair value through profit or loss are subsequently carried at fair value. Gains or losses arising from 
+changes in the fair value for ‘financial assets at fair value through profit or loss’ are recognised in profit or loss within 
+Result from financial transactions. 
+For interest income and expenses related to financial instruments, see note 2.  
+Fair value hedges 
+The following table shows gains and losses on hedging instruments and hedged items which are deemed to be part of 
+fair value hedge relationship: 
+  
+  
+ 
+in euro thousand 
+2022  
+2021  
+ 
+  
+  
+ 
+  
+  
+ 
+Revaluation on hedging instruments (Foreign Currency Derivatives) 
+(143,992)  
+(43,415)  
+ 
+Revaluation on hedging instruments (Interest Rate Derivatives) 
+(1,967,639)  
+(532,422)  
+ 
+Profit/loss from hedged items 
+2,119,571  
+578,896  
+ 
+Ineffective portion of fair value hedges 
+7,940  
+3,059  
+ 
+ 
+The profit/loss from hedged items relates to the liabilities of the Company. The difference between the gains or losses on 
+hedging instruments and the result recognised on hedged items represents the ineffective portion of fair value hedges. 
+Fair value hedges are mainly used to hedge interest rate risk and foreign currency risk on bonds and other financial 
+liabilities.  
+Maturity structure hedging instruments 
+The following table illustrates a breakdown of the nominals of the hedging instruments according to their maturity structure 
+in 2022: 

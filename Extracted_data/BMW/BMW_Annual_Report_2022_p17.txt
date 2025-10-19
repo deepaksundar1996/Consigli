@@ -1,0 +1,59 @@
+ 
+ 
+17 
+Deferred tax asset or liability are recognised in respect of temporary differences between the carrying 
+amounts of assets and liabilities for financial reporting purposes and the amounts used for taxation purposes. 
+Deferred tax is measured at the tax rates that are expected to be applied to temporary differences when 
+they reverse, based on the laws that have been enacted or substantively enacted by the reporting date. 
+ 
+A deferred tax asset or liability are recognised for unused tax losses, tax credits and deductible temporary 
+differences, to the extent that it is probable that future taxable profits will be available against which they can 
+be utilised. Deferred tax assets are reviewed at each reporting date and are reduced to the extent that it is 
+no longer probable that the related tax benefit will be realised. 
+Employee benefits 
+In the financial year 2022 all employees participated in a defined contribution plan. The related costs to the 
+defined contribution plan are recognised as Miscellaneous expenses in the income statement. 
+Earnings per share 
+The Company presents basic earnings per share (EPS) data for its ordinary shares. Basic EPS is calculated 
+by dividing the profit or loss attributable to ordinary shareholders of the Company by the weighted average 
+number of ordinary shares outstanding during the period, adjusted for own shares held. There is no program 
+which dilutes the number of shares outstanding.  
+Financial instruments 
+Categories of financial assets 
+The categories of financial assets that are held by the Company are: 
+- 
+at amortised costs, and 
+- 
+financial assets at fair value through profit and loss 
+Recognition and derecognition 
+Regular way purchases and sales of financial assets are recognised on trade-date, the date on which the 
+Company commits to purchase or sell the asset. Financial assets are derecognised when the rights to 
+receive cash flows from the financial assets have expired or have been transferred and the Company has 
+transferred substantially all the risks and rewards of ownership.  
+ 
+The Company derecognises a financial liability when its contractual obligations are discharged, cancelled or 
+expired.  
+Measurement 
+At initial recognition, the Company measures a financial asset at its fair value plus, in the case of a financial 
+asset not at fair value through profit or loss, transaction costs that are directly attributable to the acquisition 
+of the financial asset. Transaction costs of financial assets carried at fair value through profit or loss are 
+expensed in profit or loss. 
+ 
+Financial assets at amortised cost are measured at amortised cost using the effective interest method, less 
+any impairment losses. 
+ 
+Financial assets at fair value through profit or loss are subsequently carried at fair value. Gains or losses 
+arising from changes in the fair value for ‘financial assets at fair value through profit or loss’ are recognised 
+in profit or loss within Result from financial transactions. 
+ 
+Interest income from financial assets at fair value through profit or loss and interest on loans and receivables 
+are included in the Interest income and expense (note 2). 
+Determination of fair value 
+Several of the Company’s accounting policies and disclosures require the determination of fair value, for 
+both financial and non-financial assets and liabilities. Fair values have been determined for measurement 
+and/or disclosure purposes. For the methods used see note 19. When applicable, further information about 
+the assumptions made in determining fair values is disclosed in the notes specific to that asset or liability. 
+ 
+Offsetting of financial assets and liabilities 
+Financial assets and liabilities are offset and the net amount is presented in the statement of financial position 
+when, and only when, the Company has a legal right to offset the amounts and intends either to settle on a 

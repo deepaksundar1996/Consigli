@@ -1,0 +1,50 @@
+In 2021, EPA again re-evaluated the stringency of fuel economy and GHG standards through the 2026 model year 
+and whether to restore the stringency to the previous ONP levels, or greater.  Final GHG standards applicable to model 
+years 2023-2026 were finalized in December 2021, with increased stringency.  These standards, along with more 
+stringent fuel economy standards for model years 2024-2026 that are expected to be finalized in 2022, could increase 
+costs and complexity for Ford.  The federal government also acted in December 2021 to repeal its rule blocking 
+California’s authority to set and enforce its own vehicle GHG standards, as well as the authority of other states that 
+adopted California’s standards.  EPA is expected to take similar action in early 2022 under the Clean Air Act.  If any 
+federal or state agency imposes and enforces fuel economy and GHG standards that are misaligned with market 
+conditions, Ford would likely be forced to take various actions that could have substantial adverse effects on its sales 
+volumes and results of operations.  Such actions likely would include restricting offerings of selected engines and popular 
+options; increasing market support programs for Ford’s most fuel-efficient vehicles; and ultimately curtailing the production 
+and sale of certain vehicles, such as high-performance cars, utilities, and/or full-size light trucks in order to maintain 
+compliance.
+U.S. Requirements - Heavy-Duty Vehicles.  EPA and NHTSA have jointly promulgated GHG and fuel economy 
+standards for heavy-duty vehicles (generally, vehicles over 8,500 pounds gross vehicle weight rating) through the 2027 
+model year.  In Ford’s case, the standards primarily affect heavy-duty pickup trucks and vans, plus vocational vehicles 
+such as shuttle buses and delivery trucks.  As the heavy-duty standards increase in stringency, it may become more 
+difficult to comply while continuing to offer a full lineup of heavy-duty trucks.
+European Requirements.  The European Union regulates passenger car and light commercial vehicle CO2 emissions 
+using sliding scales with different CO2 targets for each manufacturer based on the respective average vehicle weight for 
+its fleet of vehicles first registered in a calendar year, with separate targets for passenger cars and light commercial 
+vehicles.  A penalty system applies to manufacturers failing to meet the individual CO2 targets.  Pooling agreements 
+between manufacturers to utilize credits are possible under certain conditions, and we have entered into such pooling 
+agreements in order to comply with fuel economy regulations without paying a penalty and to enable other manufacturers 
+to benefit from our positive CO2 performance.  For “multi-stage vehicles” (e.g., Ford’s Transit chassis cabs), the base 
+manufacturer (e.g., Ford) is fully responsible for the CO2 performance of the final up-fitted vehicles.  The initial target 
+levels get significantly more stringent every five years (2025, 2030, 2035), requiring significant investments in propulsion 
+technologies and extensive fleet management forcing low CO2 emissions.  Delayed launches, supply shortages, or lower 
+demand for low CO2 emission vehicles, as well as a limited charging infrastructure, can trigger compliance risks. 
+The EU Commission is investigating the introduction of Real Driving CO2 and Life Cycle Assessment elements, and 
+heavy-duty vehicles are addressed in separate regulations with analogous requirements and challenges.  As discussed 
+above, the EU Commission has announced a “Green Deal” that is likely to trigger more stringent requirements for CO2 
+emissions (including stricter CO2 fleet regulations) and other regulated emissions and include recycling and substance 
+restrictions.  While the EU Commission targets net climate neutrality by 2050 and a more ambitious 2030 interim target (a 
+55% instead of 40% CO2 reduction compared to 1990), several countries, such as Germany, have adopted stricter interim 
+targets and earlier net climate neutrality targets.
+Outside of the EU, the United Kingdom and Switzerland have introduced similar rules.  Ford faces the risk of advance 
+premium payment requirements for both passenger cars as well as for light commercial vehicles due to, for example, 
+unexpected market fluctuations and shorter lead times impacting average fleet performance.
+The United Nations developed a technical regulation for passenger car emissions and CO2.  This world light duty test 
+procedure (“WLTP”) is focused primarily on better aligning laboratory CO2 and fuel consumption figures with customer-
+reported figures.  The introduction of WLTP in Europe started in September 2017 and requires updates to CO2 labeling, 
+thereby impacting taxes in countries with a CO2 tax scheme as well as CO2 fleet regulations for passenger cars and light 
+commercial vehicles.  Costs associated with new or incremental testing for WLTP are significant.
+Some European countries have implemented or are considering other initiatives for reducing CO2 vehicle emissions, 
+including fiscal measures and CO2 labeling to address country specific targets associated with the Paris Accord.  For 
+example, the United Kingdom, France, Germany, Spain, Portugal, and the Netherlands, among others, have introduced 
+taxation based on CO2 emissions.  The EU CO2 requirements are likely to trigger further measures. 
+Item 1.  Business (Continued) 
+10

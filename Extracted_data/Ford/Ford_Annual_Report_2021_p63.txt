@@ -1,0 +1,143 @@
+Our inventory includes vehicles completed but awaiting installation of components affected by the semiconductor 
+supply shortage.  As a result of the shortage, our inventory in 2021 was higher than in prior years.
+In response to, or in anticipation of, supplier disruptions, we may stockpile certain components or raw materials to 
+help prevent disruption in our production of vehicles.  Such actions could have an adverse impact on our cash and 
+increase our inventory. 
+Financial institutions participate in a supply chain finance (“SCF”) program that enables our suppliers, at their sole 
+discretion, to sell their Ford receivables (i.e., our payment obligations to the suppliers) to the financial institutions on a 
+non-recourse basis in order to be paid earlier than our payment terms provide.  Our suppliers’ voluntary inclusion of 
+invoices in the SCF program has no bearing on our payment terms, the amounts we pay, or our liquidity.  We have no 
+economic interest in a supplier’s decision to participate in the SCF program, and we have no direct financial relationship 
+with the SCF financial institutions.  Moreover, we do not provide any guarantees in connection with the SCF program.  As 
+of December 31, 2021, the outstanding amount of Ford receivables that suppliers elected to sell to the SCF financial 
+institutions was $178 million.  The amount settled through the SCF program during 2021 was $1.0 billion.  
+Changes in Company cash excluding Ford Credit are summarized below (in billions):
+December 31, 
+2019
+December 31, 
+2020
+December 31, 
+2021
+Company Excluding Ford Credit
+Company Adjusted EBIT excluding Ford Credit (a)
+$ 
+3.3 
+$ 
+(0.1) $ 
+5.3 
+Capital spending
+$ 
+(7.6) $ 
+(5.7) $ 
+(6.2) 
+Depreciation and tooling amortization
+ 
+5.5 
+ 
+5.3 
+ 
+5.1 
+Net spending
+$ 
+(2.1) $ 
+(0.4) $ 
+(1.1) 
+Receivables
+$ 
+(0.1) $ 
+0.4 
+$ 
+(0.2) 
+Inventory
+ 
+0.1 
+ 
+0.3 
+ 
+(1.8) 
+Trade Payables
+ 
+(0.6)  
+1.3 
+ 
+0.3 
+Changes in working capital
+$ 
+(0.6) $ 
+2.0 
+$ 
+(1.7) 
+Ford Credit distributions
+$ 
+2.9 
+$ 
+3.3 
+$ 
+7.5 
+Interest on debt and cash taxes
+ 
+(1.5)  
+(1.8)  
+(2.3) 
+All other and timing differences
+ 
+0.9 
+ 
+(1.7)  
+(3.1) 
+Company adjusted free cash flow (a)
+$ 
+2.9 
+$ 
+1.3 
+$ 
+4.6 
+Global Redesign (including separations)
+$ 
+(0.9) $ 
+(0.5) $ 
+(1.9) 
+Changes in debt
+ 
+1.1 
+ 
+8.4 
+ 
+(3.7) 
+Funded pension contributions
+ 
+(0.7)  
+(0.6)  
+(0.8) 
+Shareholder distributions
+ 
+(2.6)  
+(0.6)  
+(0.4) 
+All other (b)
+ 
+(0.4)  
+0.5 
+ 
+7.9 
+Change in cash
+$ 
+(0.8) $ 
+8.5 
+$ 
+5.7 
+__________
+(a)
+See Non-GAAP Financial Measure Reconciliations section for reconciliation to GAAP.
+(b)
+2021 includes our investment in Rivian of $10.6 billion and cash premium paid of $(1.6) billion associated with repurchasing and redeeming 
+$7.6 billion of higher-coupon debt.
+Note:  Numbers may not sum due to rounding.
+Our full year 2021 Net cash provided by/(used in) operating activities was positive $15.8 billion, a decrease of 
+$8.5 billion from a year ago (see page 78 for additional information).  The year-over-year decrease was driven by adverse 
+working capital and a decrease in Ford Credit operating cash flow.  Company adjusted free cash flow was $4.6 billion, 
+$3.3 billion higher than a year ago, driven by higher Ford Credit distributions and Company adjusted EBIT. 
+Capital spending was $6.2 billion in 2021, $0.5 billion higher than a year ago, and is expected to be in the range of 
+$7.0 billion to $8.0 billion in 2022.
+Item 7.  Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued)
+63

@@ -1,0 +1,85 @@
+Leverage.  Ford Credit uses leverage, or the debt-to-equity ratio, to make various business decisions, including 
+evaluating and establishing pricing for finance receivable and operating lease financing, and assessing its capital 
+structure.
+The table below shows the calculation of Ford Credit’s financial statement leverage and managed leverage (in 
+billions):
+December 31, 
+2019
+December 31, 
+2020
+December 31, 
+2021
+Leverage Calculation
+Debt
+$ 
+140.0 
+$ 
+137.7 
+$ 
+117.7 
+Adjustments for cash
+ 
+(11.7)  
+(18.5)  
+(12.4) 
+Adjustments for derivative accounting (a)
+ 
+(0.5)  
+(1.5)  
+(0.4) 
+Total adjusted debt
+$ 
+127.8 
+$ 
+117.7 
+$ 
+104.9 
+Equity (b)
+$ 
+16.4 
+$ 
+15.6 
+$ 
+12.4 
+Adjustments for derivative accounting (a)
+ 
+— 
+ 
+0.1 
+ 
+0.1 
+Total adjusted equity
+$ 
+16.4 
+$ 
+15.7 
+$ 
+12.5 
+Financial statement leverage (to 1) (GAAP) (c)
+ 
+8.5 
+ 
+8.8 
+ 
+9.5 
+Managed leverage (to 1) (Non-GAAP) (c)
+ 
+7.8 
+ 
+7.5 
+ 
+8.4 
+__________
+(a)
+Related primarily to market valuation adjustments to derivatives due to movements in interest rates.  Adjustments to debt are related to hedging 
+activity and adjustments to equity are related to retained earnings.
+(b)
+Total shareholder’s interest reported on Ford Credit’s balance sheets.
+(c)
+Prior period amounts have been updated as a result of the adoption of ASU 2019-12, Simplifying the Accounting for Income Taxes.  For additional 
+information, see Note 3 of the Notes to the Financial Statements.
+Ford Credit plans its managed leverage by considering market conditions and the risk characteristics of its business.  
+At December 31, 2020 and 2021, Ford Credit’s financial statement leverage was 8.8:1 and 9.5:1, respectively, and 
+managed leverage was 7.5:1 and 8.4:1, respectively.  Ford Credit targets managed leverage in the range of 8:1 to 9:1.
+Item 7.  Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued)
+69

@@ -1,0 +1,52 @@
+ITEM 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations.
+Key Trends and Economic Factors Affecting Ford and the Automotive Industry
+Production and Supply Chain.  Although we saw improvements in our supply chain throughout 2023, including easing 
+of the semiconductor shortage, we continue to face some production issues due to, among other things, labor shortages 
+at our suppliers.  Moreover, we have received and continue to receive claims from our supply base related to inflationary 
+pressure and production disruption.  Upon receipt, we evaluate those claims, and, in certain circumstances, in order to 
+ensure continuity of supply and mitigate the impact on our production, have made payments to our suppliers, sometimes 
+under duress.  We continue to reevaluate our supply base and sourcing decisions and may in the future incur charges to 
+improve flexibility and cost competitiveness.
+Currency Exchange Rate Volatility.  Globally, central banks have begun shifting from tightening policy by raising 
+interest rates to holding rates steady or, in some markets, beginning to cut rates.  As they do, they need to carefully 
+balance the risk that inflation remains elevated against the heightened financial and economic risks associated with high 
+interest rates.  This is notable for many emerging markets, which may also face increased exposure to commodity prices 
+and political instability, contributing to unpredictable movements in the value of their exchange rates.  In addition to direct 
+impacts on the financial flows of global automotive companies, currency movements can also impact pricing of vehicles 
+exported to overseas markets.  In most markets, exchange rates are market-determined, and all are impacted by many 
+different macroeconomic and policy factors, and thus likely to remain volatile.  However, in some markets, exchange rates 
+are heavily influenced or controlled by governments.
+Pricing Pressure.  Despite vehicle pricing remaining elevated over the last year due to strong demand, supply 
+shortages, and inflationary costs, we have already observed moderation in the rate of new and used vehicle price 
+increases as auto production recovers from the semiconductor shortage, but it is unclear whether prices will decline fully 
+to pre-COVID-19 pandemic levels.  Over the long term, intense competition and excess capacity are likely to put 
+downward pressure on inflation-adjusted prices for similarly-contented vehicles and contribute to a challenging pricing 
+environment for the automotive industry in most major markets.
+Electric Vehicle Market.  Although we continue to invest in our electric vehicle strategy, we have observed lower-than-
+anticipated industrywide electric vehicle adoption rates and near-term pricing pressures, which has led us and may in the 
+future lead us to adjust our spending, production, and/or product launches to better match the pace of electric vehicle 
+adoption.  As a result of the lower-than-anticipated adoption rates, near-term pricing pressures, and other factors, we 
+recorded about $0.7 billion of charges in 2023 and may continue to incur charges, which could be substantial, related to 
+payments to our electric vehicle-related suppliers (battery, raw material, or otherwise), inventory adjustments, or other 
+matters.  See Item 1A. Risk Factors for additional discussion of the risks related to lower-than-anticipated electric vehicle 
+volumes and our planned transition to a greater mix of electric vehicles.
+Commodity and Energy Prices.  Prices for commodities remain volatile.  In some cases, spot prices for various 
+commodities have recently diverged somewhat, as anticipated weakening in global industrial activity mitigates price 
+increases for base metals such as steel and aluminum, while precious metals (e.g., palladium), and raw materials that are 
+used in batteries for electric vehicles (e.g., lithium, cobalt, nickel, graphite, and manganese, among other materials, for 
+batteries) remain elevated.  The net impact on us and our suppliers has been higher material costs overall.  To help 
+ensure supply of raw materials for critical components (e.g., batteries), we, like others in the industry, have entered into 
+multi-year sourcing agreements and may enter into additional agreements.  Similar dynamics are impacting energy 
+markets, with Europe particularly exposed to the risk of both higher prices and constraints on supply of natural gas due to 
+the ongoing conflict in Ukraine.  Such shortages may impact facilities operated by us or our suppliers, which could have 
+an impact on us in Europe and other regions.  In the long term, the outcome of de-carbonization and electrification of the 
+vehicle fleet may depress oil demand, but the global energy transition will also contribute to ongoing volatility of oil and 
+other energy prices. 
+Vehicle Profitability.  Our financial results depend on the profitability of the vehicles we sell, which may vary 
+significantly by vehicle line.  In general, larger vehicles tend to command higher prices and be more profitable than smaller 
+vehicles.  For example, in Ford Blue, our larger, more profitable vehicles had an average contribution margin that was 
+139% of our total average contribution margin across all vehicles, whereas our smaller vehicles had significantly lower 
+contribution margins.  In addition, government regulations aimed at reducing emissions and increasing fuel efficiency 
+(e.g., ZEV mandates and low emission zones), and other factors that accelerate the transition to electrified vehicles, may 
+increase the cost of vehicles by more than the perceived benefit to consumers and dampen margins.
+40

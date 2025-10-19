@@ -1,0 +1,1 @@
+A line graph titled "Comparison of Cumulative Five-Year Total Return" displays three data series: Ford Motor Company, S&P 500, and Dow Jones Titans 30. The x-axis represents dates from 12/31/2017 to 12/31/2022, while the y-axis shows values ranging from $60 to $200. Each series is represented by distinct blue markers and lines.

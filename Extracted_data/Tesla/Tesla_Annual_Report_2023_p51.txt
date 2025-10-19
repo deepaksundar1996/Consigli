@@ -1,0 +1,70 @@
+Net Investment in Sales-type Leases
+Net investment in sales-type leases, which is the sum of the present value of the future contractual lease payments, is presented on the
+consolidated balance sheets as a component of Prepaid expenses and other current assets for the current portion and as Other non-current assets for the
+long-term portion. Lease receivables relating to sales-type leases are presented on the consolidated balance sheets as follows (in millions):
+December 31, 2023
+December 31, 2022
+Gross lease receivables
+$
+780 
+$
+837 
+Unearned interest income
+(78)
+(95)
+Allowance for expected credit losses
+(6)
+(4)
+Net investment in sales-type leases
+$
+696 
+$
+738 
+ 
+Reported as:
+Prepaid expenses and other current assets
+$
+189 
+$
+164 
+Other non-current assets
+507 
+574 
+Net investment in sales-type leases
+$
+696 
+$
+738 
+Lease Pass-Through Financing Obligation
+As of December 31, 2023, we have five transactions referred to as “lease pass-through fund arrangements.” Under these arrangements, our wholly
+owned subsidiaries finance the cost of solar energy systems with investors through arrangements contractually structured as master leases for an initial
+term ranging between 10 and 25 years. These solar energy systems are subject to lease or PPAs with customers with an initial term not exceeding 25
+years.
+Under a lease pass-through fund arrangement, the investor makes a large upfront payment to the lessor, which is one of our subsidiaries, and in
+some cases, subsequent periodic payments. As of December 31, 2023, the future minimum master lease payments to be received from investors, for
+each of the next five years and thereafter, were as follows (in millions):
+2024
+$
+18 
+2025
+27 
+2026
+28 
+2027
+29 
+2028
+29 
+Thereafter
+337 
+Total
+$
+468 
+Note 13 – Equity Incentive Plans
+In June 2019, we adopted the 2019 Equity Incentive Plan (the “2019 Plan”). The 2019 Plan provides for the grant of stock options, restricted stock,
+RSUs, stock appreciation rights, performance units and performance shares to our employees, directors and consultants. Stock options granted under the
+2019 Plan may be either incentive stock options or nonstatutory stock options. Incentive stock options may only be granted to our employees.
+Nonstatutory stock options may be granted to our employees, directors and consultants. Generally, our stock options and RSUs vest over four years and
+our stock options are exercisable over a maximum period of 10 years from their grant dates. Vesting typically terminates when the employment or
+consulting relationship ends.
+As of December 31, 2023, 131.1 million shares were reserved and available for issuance under the 2019 Plan.
+80

@@ -1,0 +1,43 @@
+When a cybersecurity threat or incident is identified, our policy is to review and triage the threat or incident, and to 
+then manage it to conclusion in accordance with our cybersecurity incident response processes.  When a cybersecurity 
+incident is determined to be significant, it is addressed by management committees using processes that leverage 
+subject-matter expertise from across the Company.  Further, we may engage third-party advisors, from time to time, as 
+part of our incident management processes.  All cybersecurity incidents that are identified as reasonably having the 
+potential to be highly significant to the Company are brought to the attention of both the Chief Enterprise Technology 
+Officer and General Counsel by the Chief Information Security Officer as part of our cybersecurity incident response 
+processes.
+Cybersecurity risk management is an integral part of our overall enterprise risk management program.  As part of its 
+enterprise risk management efforts, the Board meets with senior management, including the executive leadership team, to 
+assess and respond to critical business risks.  Critical enterprise risks are assessed by senior management annually and 
+discussed with the Board.  Once identified, each of the risks we view as most significant is assigned an executive risk 
+owner who is responsible to oversee risk assessment, develop and implement mitigation plans, and provide regular 
+updates to the Board (and/or Board committee assigned to the risk).  Cybersecurity threats have been and continue to be 
+identified as one of the Company’s top risks, with our Chief Enterprise Technology Officer and Chief Information Security 
+Officer assigned as the executive risk owners.  The Board has delegated primary responsibility for the oversight of 
+cybersecurity and information technology risks, and the Company’s preparedness for these risks, to the Audit Committee.
+As part of its oversight responsibilities, the Audit Committee receives regular updates on our cybersecurity practices 
+as well as cybersecurity and information technology risks from our Chief Information Security Officer.  These regular 
+updates include topics related to cybersecurity practices, cyber risks, and risk management processes, such as updates 
+to our cybersecurity programs and mitigation strategies, and other cybersecurity developments.  In addition to these 
+regular updates, as part of our incident response processes, the Chief Enterprise Technology Officer, in collaboration with 
+the Chief Information Security Officer and General Counsel, provides updates on certain cybersecurity incidents to the 
+Audit Committee and, in some cases, the Board.  The Audit Committee reviews and provides input into and oversight of 
+our cybersecurity processes, and in the event Ford determines it has experienced a material cybersecurity incident, the 
+Audit Committee is notified about the incident in advance of filing a Current Report on Form 8-K.
+In 2023, we did not identify any cybersecurity threats that have materially affected or are reasonably likely to 
+materially affect our business strategy, results of operations, or financial condition.  However, despite the capabilities, 
+processes, and other security measures we employ that we believe are designed to detect, reduce, and mitigate the risk 
+of cybersecurity incidents, we may not be aware of all vulnerabilities or might not accurately assess the risks of incidents, 
+and such preventative measures cannot provide absolute security and may not be sufficient in all circumstances or 
+mitigate all potential risks.  Moreover, we, our suppliers, and our dealers have been the target of cybersecurity incidents 
+and such threats are continuing and evolving, which may cause cybersecurity incidents to be more difficult to detect for 
+periods of time.  Our networks and in-vehicle systems, sharing similar architectures, could also be impacted by, or a 
+cybersecurity incident may result from, the negligence or misconduct of insiders or third parties who have access to our 
+networks and systems.  A cybersecurity incident could harm our reputation, cause customers to lose trust in our security 
+measures, and/or subject us to regulatory actions or litigation, which may result in fines, penalties, judgments, or 
+injunctions, and a cybersecurity incident involving us or one of our suppliers could impact our business strategy, results of 
+operations, financial condition, or our reputation.  For additional information, see “Operational information systems, 
+security systems, vehicles, and services could be affected by cybersecurity incidents, ransomware attacks, and other 
+disruptions and impact Ford and Ford Credit as well as their suppliers and dealers” on page 20.
+ITEM 1C. Cybersecurity (Continued)
+32

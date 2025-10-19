@@ -1,0 +1,105 @@
+45
+BMW Finance N.V.
+Independent auditor’s report
+45
+Independent auditor’s report
+To: the general meeting and the supervisory board of 
+BMW Finance N.V 
+Report on the financial statements 2023
+Our opinion
+In our opinion, the financial statements of BMW 
+Finance N.V. (‘the Company’) give a true and fair 
+view of the financial position of the Company as at 
+31 December 2023, and of its result and its cash 
+flows for the year then ended in accordance with 
+International Financial Reporting Standards as 
+adopted in the European Union (‘EU-IFRS’) and 
+with Part 9 of Book 2 of the Dutch Civil Code.
+What we have audited
+We have audited the accompanying financial state-
+ments 2023 of BMW Finance N.V., The Hague.
+The financial statements comprise:
+− the balance sheet as at 31 December 2023;
+− the following statements for 2023: the income 
+statement, the statements of comprehensive 
+­income, changes in equity and cash flows; and
+− the notes to the financial statements, including 
+material accounting policy information and other 
+explanatory information.
+The financial reporting framework applied in the 
+preparation of the financial statements is EU-IFRS 
+and the relevant provisions of Part 9 of Book 2 of the 
+Dutch Civil Code.
+The basis for our opinion
+We conducted our audit in accordance with Dutch 
+law, including the Dutch Standards on Auditing. We 
+have further described our responsibilities under those 
+standards in the section ‘Our responsibilities for the 
+audit of the financial statements’ of our report. We 
+believe that the audit evidence we have obtained is 
+sufficient and appropriate to provide a basis for our 
+opinion.
+Independence
+We are independent of BMW Finance N.V. in ac-
+cordance with the European Union Regulation on 
+specific requirements regarding statutory audit of 
+public-interest entities, the ‘Wet toezicht accoun-
+tantsorganisaties’ (Wta, Audit firms supervision 
+act), the ‘Verordening inzake de onafhankelijkheid 
+van accountants bij assuranceopdrachten’ (ViO, 
+Code of Ethics for Professional Accountants, a 
+regulation with respect to independence) and 
+other relevant independence regulations in the 
+Netherlands. Furthermore, we have complied with 
+the ‘Verordening gedrags- en beroepsregels accoun-
+tants’ (VGBA, Dutch Code of Ethics).
+Our audit approach
+We designed our audit procedures with respect to the 
+key audit matters, fraud and going concern, and the 
+matters resulting from that, in the context of our audit 
+of the financial statements as a whole and in forming 
+our opinion thereon. The information in support of our 
+opinion, such as our findings and observations related 
+to individual key audit matters, the audit approach 
+fraud risk and the audit approach going concern was 
+addressed in this context, and we do not provide 
+separate opinions or conclusions on these matters.
+Overview and context
+The Company’s main activity is the financing of 
+BMW group companies, through bond offerings on 
+the international capital markets. The repayment of 
+the bonds to the investors is guaranteed by BMW AG 
+as disclosed in note 13 to the financial statements. 
+The Company has derivative financial instruments in 
+place to mitigate interest rate risk and currency risk. 
+As part of designing our audit, we determined 
+materiality and assessed the risks of material mis-
+statement in the financial statements. In particular, 
+we considered where the board of directors made 
+important judgements, for example, in respect of 
+significant accounting estimates that involved 
+making assumptions and considering future events 
+that are inherently uncertain. We also paid attention 
+to climate-related risks.
+In the notes of the financial statements, the 
+Company describes the areas of judgement in apply-
+ing accounting policies and the key sources of esti-
+mation uncertainty. Given the significant estimation 
+uncertainty and the related higher inherent risks of 
+material misstatement in the valuation of derivatives 
+and the measurement of expected credit losses, we 
+considered these matters as key audit matters as set 
+out in the section ‘Key audit matters’ of this report. 
+Furthermore, we identified hedge accounting as key 
+audit matter because of the detailed requirements for 
+hedge accounting.
+Another area of focus, that was not considered 
+as key audit matter, was (income) taxation. 
+The Company assessed the possible effects of 
+climate change on its financial position, refer to the 
+section ‘Climate change’ in the Annual Management 
+Report. We discussed the Company’s assessment 
+and governance thereof with the board of directors 
+and evaluated the potential impact on the financial 
+position including underlying assumptions and 
+estimates included in the financial statements. Our 

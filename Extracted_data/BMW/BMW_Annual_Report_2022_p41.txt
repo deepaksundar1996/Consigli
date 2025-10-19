@@ -1,0 +1,68 @@
+ 
+ 
+41 
+Key management personnel 
+The board of management consists of three directors, where two of whom receive a compensation from the Company 
+itself. The other director is paid by a BMW Group company outside the scope of the Company. The Company does not 
+have other key management personnel than the board of directors. Therefore, the details regarding the compensation of 
+key management personnel including the relevant categories of benefits are described in note 8 “Remuneration of the 
+board of directors”. This is the remuneration of the managing director and financial director. 
+Intercompany pricing 
+In principle, the transfer prices for financial instruments are determined based on three components: the price for BMW 
+Credit Default Swaps, the three months Commercial Paper Spread and a transfer pricing margin. 
+ 
+The price for BMW Credit Default Swaps is applied for maturities >6 months, taken from Bloomberg. For uneven maturities 
+and maturities between Overnight and six months the method of linear inter-/extrapolation based on the available BMW 
+Credit Default Swaps is used to calculate the appropriate credit risk with regard to market prices. To enhance efficiency 
+and ensure consistency throughout the BMW Group, a transfer pricing sheet is provided monthly by the Middle Office, 
+which is daily filled with actual data to calculate the credit and term spread for every transaction. Finally, a transfer pricing 
+margin is applied to account for the running costs of the Company. 
+Ultimate parent company 
+The interest rate result was positively affected by a liquidity fee of BMW AG of euro 65.9 million (2021: euro 88.6 million) 
+related to the business model of the Company. Furthermore, the Company paid a guarantee fee for its outstanding debt 
+securities for an amount of euro 39 million (2021: euro 41 million) to the BMW AG. The receivable Inhouse Bank position 
+that the Company had with the BMW AG amounted to euro 571 million (2021: euro 153 million). All outstanding receivables 
+with the ultimate parent Company are disclosed in detail in Note 9 and all outstanding liabilities in Note 15. There were no 
+outstanding derivatives with BMW AG by the end of 2022. With BMW Holding B.V., the Company had a total amount of 
+euro 30 thousand (2021: euro 75 thousand) in derivative assets and euro 63 thousand (2021: euro 6,116 thousand) in 
+derivative liabilities outstanding per year-end. The Company had interest income of euro 64.8 million (2021: euro 63.1 
+million) and interest expenses of euro 60.8 million (2021: euro 6.8 million) with BMW Holding B.V.  
+Investments in associates 
+There were no investments in associates in the year under report.  
+Transactions with affiliated companies 
+With regards to outstanding derivatives, the Company had an amount of euro 73 thousand (2021: euro 67 thousand) 
+outstanding in derivative assets and euro 259 thousand (2021: euro 74 thousand) in derivative liabilities with BMW Group 
+companies. 
+ 
+ 
+[21]  Subsequent events 
+ 
+No subsequent events occurred after the balance sheet date 31 December 2022.  
+ 
+ 
+The Hague, 20 April 2023 
+ 
+ 
+ 
+ 
+The Board of Management: 
+ 
+ 
+ 
+ 
+W. Knopp  
+ 
+ 
+ 
+ 
+    G. Ramcharan 
+ 
+ 
+ 
+P. Picker 
+Managing Director  
+ 
+    Financial Director 
+ 
+ 
+Director 

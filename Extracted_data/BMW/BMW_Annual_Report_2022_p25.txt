@@ -1,0 +1,145 @@
+ 
+ 
+25 
+From the total receivables from BMW Group Companies, 72% (2021: 63%) have a fixed interest rate. The weighted 
+average maturity period and the weighted average effective interest rate of the receivables from BMW Group companies 
+during the financial year 2022 are:  
+ 
+in euro thousand 
+Outstanding  Weighted average 
+maturity period 
+(in years) 
+ Weighted average 
+effective interest 
+rates 
+(in %) 
+ 
+ 
+ 
+ 
+  
+  
+ 
+Receivables from parent (BMW Holding B.V.) 
+-  
+-  
+-  
+ 
+Receivables from affiliated companies 
+40,913,918  
+2.2  
+2.3  
+ 
+Inhouse Bank BMW AG 
+571,121  
+Daily  ESTER* + spread  
+ 
+Trade receivables from parent (BMW Holding 
+B.V.) 
+10,321  
+-  
+-  
+ 
+Trade receivables from BMW Group companies 
+343,517  
+-  
+-  
+ 
+Total 
+41,838,877  
+  
+  
+ 
+*EONIA has been replaced by the ESTER interest rate (per 31-12-2022: 0.89% positive). 
+ 
+The weighted average maturity period and the weighted average effective interest rate of the receivables from BMW 
+Group companies during the financial year 2021 are: 
+ 
+ 
+  
+  
+  
+ 
+in euro thousand 
+Outstanding  Weighted average 
+maturity period 
+(in years) 
+ Weighted average 
+effective interest 
+rates 
+(in %) 
+ 
+ 
+ 
+ 
+  
+  
+ 
+Receivables from parent (BMW Holding B.V.) 
+-  
+-  
+-  
+ 
+Receivables from affiliated companies 
+40,282,895  
+1.2  
+0.4 * 
+ 
+Inhouse Bank BMW AG 
+152,913  
+Daily  
+EONIA* + spread  
+ 
+Trade receivables from parent (BMW Holding 
+B.V.) 
+28,206  
+-  
+-  
+ 
+Trade receivables from BMW Group companies 
+145,361  
+-  
+-  
+ 
+Total 
+40,609,375  
+  
+  
+ 
+* Restated due to error in last year’s figures 
+**EONIA = Euro Overnight Index Average (per 31-12-2021: 0.505% negative). 
+ 
+The following table shows the maturity structure of the receivables from BMW Group companies: 
+ 
+in euro thousand 
+Maturity within
+one year
+Maturity between 
+one and five 
+years 
+Maturity later
+than five years
+Total
+ 
+2022 
+23,731,120
+18,104,757 
+3,000
+41,838,877
+2021 
+21,695,068
+18,806,489  
+107,818
+40,609,375
+ 
+The Company has not and has not been asked to grant any payment holidays on their loans to BMW Group companies.  
+ 
+[10] Interest receivables and other receivables 
+In 2022 the Company recognised an amount of euro 65,155 thousand (2021: euro 1 thousand) as other receivables. The 
+balance at the end of the financial year 2022 relates primarily to a term deposit with maturity of one month.  
+ 
+[11] Cash and cash equivalents 
+Cash and Cash equivalents have a maturity of less than three months and are freely disposable to the Company. The 
+Company participates in the Global Payment Platform of BMW AG. Therefore, a part of the cash position with the external 
+banks is reflected in the Inhouse Bank position with BMW AG. The balance is accounted for as a Receivable from BMW 
+Group companies (note 9) and a Liability due to BMW Group companies (note 15). The total cash position that is not part 

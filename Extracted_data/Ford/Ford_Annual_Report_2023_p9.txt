@@ -1,0 +1,57 @@
+In 2022, CARB adopted new light-duty emissions standards applicable to vehicles beginning in model year 2026 as 
+part of its new Advanced Clean Cars II (“ACC II”) regulations.  ACC II includes more stringent emissions standards and 
+other new emissions requirements, with the stated goal of 100% electrification of new passenger cars and trucks by 2035.  
+EPA has yet to take final action on CARB’s request for a waiver of federal preemption for the ACC II standards, which will 
+be necessary before they can be enforced.  The expected court ruling in the legal challenge to EPA’s reversal of the 
+revocation of California’s authority could also impact EPA’s action on CARB’s request for a waiver of preemption for ACC 
+II.
+CARB has also adopted new emissions regulations applicable to model year 2024 and later heavy-duty engines, as 
+well as extended heavy-duty warranty requirements beginning with model year 2022.  EPA has granted waivers of 
+preemption for some of CARB’s heavy-duty standards, and is expected to grant or deny waivers for the remaining 
+standards in 2024 (agency action which could be impacted by the outcome of the litigation over the waiver for CARB’s 
+light-duty standards).  EPA itself has adopted more stringent heavy-duty criteria emissions standards, beginning with the 
+2027 model year, and proposed more stringent heavy-duty GHG emissions standards, also beginning with the 2027 
+model year, which are expected to be finalized in the first half of 2024.  These rules include more stringent emissions 
+standards, as well as new requirements affecting durability testing, warranty, and OBD.  In Ford’s case, the heavy-duty 
+emissions standards—as well as the fuel economy standards discussed below—primarily affect heavy-duty pickup trucks 
+and vans, as well as vocational vehicles such as shuttle buses and delivery trucks.  As the heavy-duty standards increase 
+in stringency, it may become more difficult to comply while continuing to offer a full lineup of heavy-duty trucks.
+The new rules promulgated by EPA and CARB are expected to impose increased challenges and costs on Ford and 
+other manufacturers of light-, medium-, and heavy-duty vehicles and engines.  Stringent federal or state agency fuel 
+economy and GHG standards that are misaligned with market conditions could also force Ford to take various actions that 
+could have substantial adverse effects on its sales volumes and operations.  Such actions could include restricting 
+offerings of selected engines and popular options; taking actions to increase sales of Ford’s most fuel-efficient vehicles; 
+and ultimately curtailing the production and sale of certain internal combustion vehicles, such as high-performance cars, 
+utility vehicles, and/or full-size light trucks in order to maintain compliance.  The ongoing litigation challenging EPA and 
+CARB standards and potential future federal reversals and rollbacks create risks for Ford’s planning and investing for 
+compliance, or could also potentially relieve the burdens of misalignment of the standards with market conditions.  
+Compliance with automobile emissions standards depends in part on the widespread availability of high-quality and 
+consistent automotive fuels that the vehicles were designed to use.  Legislative, regulatory, and judicial developments 
+related to fuel quality at both the national and state levels could affect vehicle manufacturers’ warranty costs as well as 
+their ability to comply with vehicle emissions standards.  
+California ZEV Requirements.  The California vehicle emissions program includes requirements for manufacturers to 
+produce and deliver for sale zero-emission vehicles (“ZEVs”).  California’s light-duty vehicle ZEV regulation, which uses a 
+system based on credits that can be banked and carried forward, mandates annual increases in the production and sale 
+of battery-electric, fuel cell, and plug-in hybrid vehicles.  By model year 2025, this regulation will require approximately 
+22% of a manufacturer’s California light-duty vehicle sales volume be ZEVs.  In ACC II, California has revised the ZEV 
+regulation in a way that will continue to increase ZEV sales.  Beginning with model year 2026, the revised ZEV rule 
+mandates a 35% light-duty ZEV sales requirement, rising to 100% by 2035.  The revised regulation also imposes 
+significant restrictions on credit usage and new requirements for EV battery durability.  EPA must either decide that these 
+revisions fall within the scope of prior waivers of federal preemption granted for CARB’s ZEV amendments or waive 
+preemption for these standards before the standards can be enforced.  Also, California has instituted ZEV regulations 
+governing medium- and heavy-duty vehicles, beginning with the 2024 model year.  These stringent ZEV requirements 
+covering light-, medium-, and heavy-duty vehicles could yield significant costs and compliance challenges, and include 
+complex warranty and recall requirements.  As of December 31, 2023, sixteen states have adopted California’s ZEV 
+requirements.  Additionally, in 2023, California adopted new medium- and heavy-duty fleet purchase requirements that 
+include a 100% ZEV manufacturer sales requirement starting in 2036.  Compliance with ZEV requirements depends on 
+market conditions (including consumer preference for and the pricing of EVs) in each jurisdiction where the requirements 
+apply (such as California and each opt-in state), technology readiness, and battery raw material availability as well as the 
+availability of adequate infrastructure to support vehicle charging.  
+Federal Fuel Economy Requirements - Light-Duty Vehicles.  Federal law requires that light-duty vehicles meet 
+minimum corporate average fuel economy (“CAFE”) standards set by the National Highway Traffic Safety Administration 
+(“NHTSA”).  Manufacturers are subject to civil penalties if they fail to meet the CAFE standard in any model year, after 
+taking into account all available credits for the preceding five model years and expected credits for the three succeeding 
+model years.  The law requires NHTSA to promulgate and enforce separate CAFE standards applicable to each 
+manufacturer’s fleet of domestic passenger cars, imported passenger cars, and light-duty trucks.
+Item 1.  Business (Continued) 
+9

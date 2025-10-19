@@ -1,0 +1,134 @@
+46
+	 04	 Annual Management Report
+	 08	 Report of the Supervisory Board
+	 10	 Financial statements
+	 10	 Income Statement and Statement 
+of comprehensive ­income for the 
+year ended 31 December 2023
+	 11	 Balance Sheet at 31 December 
+2023
+	 12	 Cash Flow Statement for the year 
+ended 31 December 2023
+	 13	 Statement of Changes in Equity
+	 14	 Notes to the Financial Statements
+	 15	   1.	Significant accounting policies
+	 19	   2.	Interest income and expense
+	 20	   3.	Other financial income and 
+­expenses
+	 20	   4.	Reversal of impairment / (impair-
+ment loss) on financial 
+­receivables
+	 20	   5.	Result from financial 
+­transactions
+	 21	   6.	Miscellaneous income & 
+­expenses
+	 22	   7.	Taxes
+	 22	   8.	Remuneration of Board of 
+­Directors
+	 23	   9.	Receivables from BMW Group 
+companies
+	 24	 10.	Other receivables
+	 24	 11.	Cash and cash equivalents
+	 24	 12.	.Equity
+	 25	 13.	Debt securities
+	 27	 14.	Loans due to banks
+	 27	 15.	Liabilities due to BMW Group 
+companies
+	 28	 16.	Movement schedule liabilities
+	 28	 17.	Deferred tax liability
+	 28	 18.	Financial instruments
+	 34	 19.	Risk management
+	 40	 20.	Related parties
+	 41	 21.	Subsequent events
+	 42	 Other information
+	 42	 Independent auditor’s report
+	 42	 Statutory rules as to appropriation 
+of result
+	 44	 Declaration by the Supervisory 
+Board
+	 45	 Independent auditor’s report
+procedures did not result in outcomes contrary to the 
+board of directors’ assessment. Given the nature of 
+the Company’s activities, the impact of climate 
+change is not considered a key audit matter.
+We ensured that the audit team included the 
+appropriate skills and competences, which are 
+needed for the audit of a finance company. We 
+therefore included specialists in the areas of hedge 
+accounting and derivatives in our team.
+Materiality
+The scope of our audit was influenced by the applica-
+tion of materiality, which is further explained in the 
+section ‘Our responsibilities for the audit of the 
+financial statements’.
+Based on our professional judgement we deter-
+mined certain quantitative thresholds for materiality, 
+including the overall materiality for the financial 
+statements as a whole as set out below. These, 
+together with qualitative considerations, helped us to 
+determine the nature, timing and extent of our audit 
+procedures on the individual financial statement line 
+items and disclosures and to evaluate the effect of 
+identified misstatements, both individually and in 
+aggregate, on the financial statements as a whole 
+and on our opinion.
+Based on our professional judgement, we deter-
+mined the materiality for the financial statements as a 
+whole at €422,7 million (2022: €432 million). As a 
+basis for our judgement, we used 1% of total assets. 
+We used total assets as the primary benchmark, a 
+generally accepted auditing practice, based on our 
+analysis of the common information needs of the 
+stakeholders. Inherent to the nature of the Company’s 
+business, the amounts in the statement of financial 
+position are large in proportion to the income state-
+ment line items miscellaneous income & expenses 
+and taxes. Based on qualitative considerations, we 
+performed audit procedures on those income state-
+ment line items, applying a benchmark of 10% of the 
+total of those expenses.
+We also take misstatements and/or possible 
+misstatements into account that, in our judgement, 
+are material for qualitative reasons.
+We agreed with the supervisory board that we 
+would report to them any misstatement identified 
+during our audit above €21,1 million (2022: €21,6 
+million) as well as misstatements below that amount 
+that, in our view, warranted reporting for qualitative 
+reasons.
+Audit approach fraud risks
+We identified and assessed the risks of material 
+misstatements of the financial statements due to 
+fraud. During our audit we obtained an understanding 
+of BMW Finance N.V. and its environment and the 
+components of the internal control system. This 
+included the board of directors’ risk assessment 
+process, the board of directors’ process for respond-
+ing to the risks of fraud and monitoring the internal 
+control system and how the supervisory board 
+exercised oversight, as well as the outcomes. We 
+refer to section ‘The Company’s activities and risk 
+management’ of the Annual Management Report. 
+We evaluated the design and relevant aspects 
+of the internal control system with respect to the 
+risks of material misstatements due to fraud and in 
+particular the fraud risk assessment, as well as the 
+code of conduct and whistleblower procedures, 
+among other things. We evaluated the design and 
+the implementation and, where considered appro-
+priate, tested the operating effectiveness of internal 
+controls designed to mitigate fraud risks.
+We discussed with members of the board of 
+directors and the supervisory board whether they 
+are aware of any actual or suspected fraud through-
+out the audit cycle. This did not result in signals of 
+actual or suspected fraud that may lead to a material 
+misstatement.
+As part of our process of identifying fraud risks, 
+we evaluated fraud risk factors with respect to finan-
+cial reporting fraud, misappropriation of assets and 
+bribery and corruption. We evaluated whether these 
+factors indicate that a risk of material misstatement 
+due to fraud is present.
+We identified the following fraud risk and per-
+formed the following specific procedures:

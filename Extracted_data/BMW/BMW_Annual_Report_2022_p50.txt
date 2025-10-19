@@ -1,0 +1,106 @@
+ 
+ 
+50 
+ 
+Key audit matter 
+How our audit addressed the matter 
+performance indicators that may indicate unexpected or 
+inconsistent performance. Mainly with respect to the PD and 
+LGD used in the determination of the expected credit losses, 
+the board of directors has applied significant judgement given 
+the low default character of the Company’s loan portfolio. As 
+a result, there is limited internal historical default data to 
+support and back-test the PD and LGD. 
+The board of directors has determined that all loans to group 
+companies are categorised as stage 1 loans, hence only a 
+12-month expected credit loss (‘ECL’) has been recognised, 
+with the exception to loans as disclosed in note 4 to the 
+financial statements where a life-time ECL has been 
+recognized. 
+As disclosed in note 9 to the financial statements, the 
+Company has not granted, nor has been requested to grant, 
+any payment holidays on their loans to group companies. 
+In the absence of internal historical losses and default 
+information, the board of directors used data from external 
+data source providers in determining the ECL. The Company 
+has received a guarantee on the loans granted to BMW AG 
+group companies. This has been considered as part of the 
+calculation of the EAD. 
+ 
+ 
+ 
+ 
+ 
+ 
+Existence of the loans to group companies 
+Note 9 
+We considered the existence of the loans to group 
+companies, as disclosed in note 9 to the financial statements 
+for a total amount of €41,838,877,000, to be a key audit 
+matter. Significant auditor’s attention is necessary because of 
+the size of the loan portfolio and the importance of existence 
+for users of the financial statements. 
+• 
+We assessed for a sample of financial 
+instruments that the PD and LGD and the 
+assumptions applied by the board of 
+directors, are appropriate and were based 
+upon data from external data source 
+providers including indicators for potential 
+management bias. We have recalculated 
+the impairment recorded in the financial 
+statements. 
+• 
+We have also considered the impact of the 
+war in Ukraine and the potential implications 
+thereof, such as the effect of international 
+sanctions. We noted that the available 
+forward-looking information has been 
+incorporated appropriately into the 
+measurement of the ECL as at the reporting 
+date. 
+ 
+We found the board of directors’ assessment to be 
+adequate. Our procedures as set out above did not 
+indicate material differences. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+We performed the following procedures to support 
+the existence of the loans to BMW AG group 
+companies: 
+• 
+We confirmed the existence of the loans 
+with the counterparties on a sample basis. 
+• 
+We tested the input of contracts in the 
+Company’s treasury management system. 
+• 
+We compared interest receipts with bank 
+statements. 
+ 
+Based on the procedures as set out above, we found 
+no material differences. 
+Derivative valuation 
+Note 18 
+We considered the fair value of the derivatives portfolio of 
+€1,314,786,000 (derivative assets) and 
+€2,386,859,000 (derivative liabilities) as disclosed in note 18 
+to the financial statements and used in the Company’s hedge 
+effectiveness testing to be a key audit matter. This is due to 
+the nature of the portfolio that 
+includes longer-dated interest rate swaps and 
+We performed the following procedures to support 
+the valuation of derivatives: 
+• 
+We tested the valuation of derivatives as 
+well as the valuation of hedged items in 
+hedge accounting relationships (when 
+relevant) by testing the input of contracts in 
+the Company’s valuation system on a 
+sample basis with assistance of our 
+specialists. 

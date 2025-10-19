@@ -1,0 +1,47 @@
+16
+Employee Sentiment Strategy
+We gather feedback from our employees through a variety of channels throughout the year.  Our approach is 
+designed to capture sentiment and make it actionable for managers, leadership, and for the teams designing the tools, 
+processes, and policies that impact the employee experience.  We use a mix of annual and real-time surveys designed to 
+understand employee sentiment in areas such as:  people leader effectiveness, job satisfaction, DEI, wellbeing, overall 
+satisfaction, strategy and execution, and Ford Operating System behaviors.
+A critical element of measuring sentiment is ensuring the data gets to those who are best positioned to use it to drive 
+improvements in the employee experience.  We design dashboards and tools for managers to view the results from their 
+teams, help them to generate meaningful insights, and convert those insights into guided actions.  We share the results 
+with senior executives to identify broader trends and themes and to inform larger strategic decisions across the Company. 
+Employment Data
+The approximate number of individuals employed by us and entities that we consolidated as of December 31 was as 
+follows (in thousands):
+2022
+2023
+United States
+ 
+84 
+ 
+87 
+Rest of World
+ 
+84 
+ 
+85 
+Company excluding Ford Credit
+ 
+168 
+ 
+172 
+Ford Credit
+ 
+5 
+ 
+5 
+Total Company
+ 
+173 
+ 
+177 
+Substantially all of the hourly employees in our Ford Blue, Ford Model e, and Ford Pro operations are represented by 
+unions and covered by collective bargaining agreements.  In the United States, approximately 99% of these unionized 
+hourly employees are represented by the International Union, United Automobile, Aerospace and Agricultural Implement 
+Workers of America (“UAW” or “United Auto Workers”).  At December 31, 2023, approximately 59,000 hourly employees in 
+the United States were represented by the UAW.
+Item 1.  Business (Continued) 

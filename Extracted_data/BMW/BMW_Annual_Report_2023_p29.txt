@@ -1,0 +1,185 @@
+29
+Interest rates taken from interest rate curves were 
+adjusted, where necessary, to take account of the 
+credit quality and risk of the underlying financial 
+instrument. Derivative financial instruments are mea-
+sured at their fair value. The fair values of derivative 
+financial instruments are determined using measure-
+ment models, because of which there is a risk that the 
+amounts calculated could differ from realisable mar-
+For the financial year 2022, the items are also 
+­assigned to IFRS 9 categories in the following table:
+The hedge ratio applied by the Company is 100%.
+ket prices on disposal. Observable financial market 
+prices are taken into account in the measurement of 
+derivative financial instruments. The valuation takes 
+into account the Company’s own default risk and that 
+of counterparties in the form of credit default swap 
+(CDS) spreads which have appropriate terms, and 
+which can be observed on the market.
+counted cash flow models. In the latter case, amounts 
+were discounted at 31 December 2023 on the basis 
+of the following interest rates:
+Fair value measurement of financial instruments 
+The fair values shown are computed using the market 
+information available at the balance sheet date 
+through appropriate measurement methods, e.g. dis-
+%	
+EUR	
+GBP	
+AUD	
+RUB	
+JPY	
+ZAR
+	
+	
+	
+interest rate for 6 months	
+3.86	
+5.16	
+4.29	
+15.25	
+0.06	
+8.73	
+interest rate for one year	
+3.48	
+4.75	
+4.13	
+14.30	
+0.12	
+9.13	
+interest rate for five years	
+2.45	
+3.40	
+3.65	
+10.12	
+0.51	
+8.04	
+interest rate for 10 years	
+2.51	
+3.32	
+3.92	
+9.02	
+0.89	
+9.11	
+The interest rates at 31 December 2022 were:
+%	
+EUR	
+GBP	
+AUD	
+RUB	
+JPY	
+ZAR
+	
+	
+	
+interest rate for 6 months	
+2.69	
+4.11	
+3.44	
+8.80	
+0.05	
+7.93	
+interest rate for one year	
+3.30	
+4.48	
+3.71	
+11.65	
+0.14	
+8.68	
+interest rate for five years	
+3.26	
+4.12	
+3.88	
+12.51	
+0.64	
+8.26	
+interest rate for 10 years	
+3.22	
+3.77	
+4.18	
+11.86	
+0.95	
+9.17	
+31 December 2022	
+	
+At amortised	
+Fair value through	
+Total 
+in euro thousand	
+	
+cost	
+profit or loss
+Liabilities
+Debt securities	
+24,326,910	
+–	
+24,326,910
+Loans due to banks	
+1,684,499	
+–	
+1,684,499
+Derivative instruments	
+	
+	
+Fair value hedges	
+–	
+1,931,179	
+1,931,179
+Other derivative instruments	
+–	
+455,680	
+455,680
+Other liabilities	
+1,436	
+–	
+1,436
+Liabilities due to BMW Group companies	
+14,111,869	
+–	
+14,111,869
+Total of financial liabilities	
+40,124,714	
+2,386,859	
+42,511,574
+* Prior period re-presented – for more information refer to the section basis of preparation.
+*
+*
+*
+31 December 2022	
+	
+At amortised	
+Fair value through	
+Total 
+in euro thousand	
+	
+cost	
+profit or loss
+Assets
+Derivative instruments	
+	
+	
+Fair value hedges	
+–	
+145,638	
+145,638
+Other derivative instruments	
+–	
+1,169,148	
+1,169,148
+Other Receivables	
+65,155	
+–	
+65,155
+Cash and Cash equivalents	
+1,041	
+–	
+1,041
+Receivables from BMW Group companies	
+41,838,877	
+–	
+41,838,877
+Total of financial assets	
+41,905,073	
+1,314,786	
+43,219,859

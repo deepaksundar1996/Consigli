@@ -1,0 +1,204 @@
+12
+	 04	 Annual Management Report
+	 08	 Report of the Supervisory Board
+	 10	 Financial statements
+	 10	 Income Statement and Statement 
+of comprehensive ­income for the 
+year ended 31 December 2023
+	 11	 Balance Sheet at 31 December 
+2023
+	 12	 Cash Flow Statement for the year 
+ended 31 December 2023
+	 13	 Statement of Changes in Equity
+	 14	 Notes to the Financial Statements
+	 15	   1.	Significant accounting policies
+	 19	   2.	Interest income and expense
+	 20	   3.	Other financial income and 
+­expenses
+	 20	   4.	Reversal of impairment / (impair-
+ment loss) on financial 
+­receivables
+	 20	   5.	Result from financial 
+­transactions
+	 21	   6.	Miscellaneous income & 
+­expenses
+	 22	   7.	Taxes
+	 22	   8.	Remuneration of Board of 
+­Directors
+	 23	   9.	Receivables from BMW Group 
+companies
+	 24	 10.	Other receivables
+	 24	 11.	Cash and cash equivalents
+	 24	 12.	.Equity
+	 25	 13.	Debt securities
+	 27	 14.	Loans due to banks
+	 27	 15.	Liabilities due to BMW Group 
+companies
+	 28	 16.	Movement schedule liabilities
+	 28	 17.	Deferred tax liability
+	 28	 18.	Financial instruments
+	 34	 19.	Risk management
+	 40	 20.	Related parties
+	 41	 21.	Subsequent events
+	 42	 Other information
+	 42	 Independent auditor’s report
+	 42	 Statutory rules as to appropriation 
+of result
+	 44	 Declaration by the Supervisory 
+Board
+	 45	 Independent auditor’s report
+BMW Finance N.V.
+Cash Flow Statement for the year ended 31 December 2023
+	
+	
+	
+in euro thousand	
+Note	
+2023	
+2022
+	
+	
+	
+Net income/(loss) for the year	
+	
+(394,288)	
+403,943
+	
+Adjustments for non-cash items	
+	
+	
+Fair value measurement losses/gains derivatives	
+	
+(106,768)	
+1,580,318
+Fair value measurement losses debt securities	
+	
+669,784	
+(1,702,472)
+Amortisation financial instruments	
+	
+(13,106)	
+12,496
+Loss/ (gain) on revaluation of financial instruments	
+	
+4,049	
+(2,833)
+Change in impairment allowance	
+[4]	
+3,313	
+96
+Taxes	 	
+[7]	
+(112,674)	
+146,657
+Defered tax	
+	
+13,314	
+–
+Interest income	
+[2]	
+(1,965,292)	
+(988,331)
+Interest expense	
+[2]	
+1,939,115	
+961,574
+	
+	
+	
+	
+	
+Changes in operating assets and liabilities	
+	
+	
+	
+Receivables from BMW Group companies	
+[9]	
+1,056,568	
+(1,554,602)
+Receivables and other assets	
+	
+(139,358)	
+(65,154)
+Derivatives	
+	
+85,811	
+(298,024)
+Liabilities to BMW Group companies 	
+[15]	
+54,687	
+140,828
+Other liabilities	
+	
+(86)	
+1,036
+Interest received	
+	
+1,806,216	
+847,518
+Interest paid	
+	
+(1,913,196)	
+(971,345)
+Tax paid	
+	
+(35,092)	
+(391)
+Cash flow from operating activities	
+	
+952,997	
+(1,488,686)
+Cash flow from investing activities	
+	
+–	
+–
+	
+	
+	
+	
+	
+Proceeds from the issuance of Debt securities	
+	
+19,944,666	
+13,740,846
+Repayment Debt securities	
+	
+(21,907,186)	
+(18,960,174)
+Proceeds from the issuance of the Liabilities to BMW Group companies	
+	
+168,954,388	
+90,221,593
+Repayment Liabilities to BMW Group companies	
+	 (167,496,503)	
+(82,697,238)
+Proceeds from Loan due to banks	
+	
+100,000	
+–
+Repayment Loans due to banks	
+	
+(548,648)	
+(821,536)
+Cash flow from financing activities	
+	
+(953,283)	
+1,483,491
+	
+	
+	
+	
+	
+Net decrease in cash and cash equivalents	
+	
+(286)	
+(5,195)
+Cash and cash equivalents at January 1	
+	
+1,041	
+6,236
+Cash and cash equivalents at December 31	
+[11]	
+755	
+1,041
+The notes from page 14 to 41 form an integral part to the financial statements.

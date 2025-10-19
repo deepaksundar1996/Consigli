@@ -1,0 +1,57 @@
+ 
+ 
+16 
+ 
+(b) Financial reporting pronouncements issued by the IASB, but not yet applied: 
+ 
+There are no other financial reporting standards issued by the IASB and not yet applied are not expected to 
+have any significant impact on the Company’s financial statements. 
+[1] Significant accounting policies 
+The accounting policies set out below have been applied consistently to all periods presented in these 
+financial statements.  
+Foreign currency 
+Transactions in foreign currencies are recorded at the rates of exchange prevailing at the dates of the 
+individual transactions. At the end of the accounting period the unsettled balances on foreign currency 
+receivables and liabilities are valued at the rates of exchange prevailing at the year-end. Exchange rate 
+differences arising on translation are recognised in the income statement, within Other financial income and 
+expenses. Quotations of market rates are obtained from Reuters Ltd. Real time rates are frozen on daily 
+basis. 
+Financial result 
+The financial result comprises the Interest margin, Factoring commission income, Other financial income 
+and expenses and Result from financial transactions.  
+ 
+The Interest margin is the difference between Interest income and Interest expenses. The Interest income 
+comprises interest income on funds invested as well as an interest remuneration between the Company and 
+BMW AG. The latter is established in order to ensure that the Company earns an “at arm’s length” net interest 
+result for its financing activity based on its business models and risk profile as a strategic liquidity reserve 
+provider to BMW AG and its focus on the financing business of BMW Group. Interest expenses include 
+interest expense on borrowings. Interest income and expenses are recognised as they accrue in profit or 
+loss, using the effective interest method.  
+ 
+Factoring administration charges and other fee income is recognised in profit or loss at the time the debts 
+are factored. The discount charge is recognised in profit or loss as it accrues, taking into account the effective 
+yield on the asset. 
+ 
+Other financial income and expenses cover the exchange rate differences of the monetary assets and 
+liabilities denominated in foreign currency. Foreign currency gains and losses are reported on a net basis.  
+ 
+A model is used to determine the impairment losses on financial receivables which is based on expected 
+credit losses and is comprised in the Impairment loss on financial receivables. More information on the 
+model itself can be found under the paragraph “Impairment”. 
+ 
+The Result from financial transactions include changes in the fair value of financial assets at fair value 
+through profit or loss and gains and losses on hedging instruments that are recognised in profit or loss. 
+Dividends 
+Dividends proposed by the Board of Directors are not recorded in the financial statements until the Annual 
+General Meeting of Shareholders has approved the proposal. Dividend income is recognised in profit or loss 
+on the date that the Company’s right to receive payment is established. 
+Income tax 
+Income tax expense comprises current and deferred tax. Current tax and deferred tax are recognised in 
+profit or loss except to the extent that they relate to items recognised directly in equity or in other 
+comprehensive income.  
+ 
+Current tax is the expected tax payable or receivable on the taxable income or loss for the year, using tax 
+rates enacted or substantively enacted at the reporting date, and any adjustment to tax payable in respect 
+of previous years. Current tax payable also includes any tax liability arising from the declaration of dividends 
+(i.e. withholding taxes). 
+ 

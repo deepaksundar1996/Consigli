@@ -1,0 +1,31 @@
+Item 1. Business (Continued)
+The European General Safety Regulation (“GSR”) introduced UN-ECE regulations, which are required for the European Type Approval
+process. The GSR includes the mandatory introduction of multiple active and passive safety features, including cybersecurity requirements for
+new vehicle models from 2022 and for all registrations in 2024. EU regulators are focusing on active safety features, such as lane departure
+warning systems, electronic stability control, and automatic brake assist. Furthermore, mobile network providers in certain EU Member States
+have begun shutting down their 2G and 3G networks, which form the basis for e-Call system functionality in existing vehicles. The e-Call
+systems in existing vehicles may need to be updated as these systems are phased out. It is also possible that the EU may mandate Member
+States to maintain these networks to allow for the continued functionality of existing e-Call systems.
+Other National Requirements. Globally, governments generally have been adopting UN-ECE based regulations with minor variations to
+address local concerns. Any difference between North American and UN-ECE based regulations can add complexity and costs to the
+development of global platform vehicles, and we continue to support efforts to harmonize regulations to reduce vehicle design complexity while
+providing a common level of safety performance; several on-going bilateral negotiations on free trade can potentially contribute to this goal.
+Safety and recall requirements in Brazil, China, India, South Korea, and Gulf Cooperation Council (“GCC”) countries may add substantial
+costs and complexity to our global recall practice. Brazil has set mandatory fleet safety targets and penalties are applied if these levels are not
+maintained, while a tax reduction may be available for over-performance. In Canada, regulatory requirements are currently aligned with U.S.
+regulations; however, under the Canadian Motor Vehicle Safety Act, the Minister of Transport has broad powers to order manufacturers to submit
+a notice of defect or non-compliance when the Minister considers it to be in the interest of safety. In 2021, Canada started preliminary
+consultations on several new proposed regulations, including Administrative Monetary Penalties (“AMPs”) and Analysis of Technical Information
+for Vehicles and Equipment (“ACTIVE”) regulations. Draft language for the AMPs regulation was published in May 2022 with final regulations
+expected to be published at the end of 2023. In China, a new mandatory Event Data Recorder regulation that is more comprehensive than U.S.
+requirements has been released, and in China, Malaysia, and South Korea, mandatory e-Call requirements are being drafted. E-Call is
+mandatory in the UAE for new vehicles starting with the 2021 model year, and in Saudi Arabia from the 2025 model year.
+New Car Assessment Programs. Organizations around the world rate and compare motor vehicles in NCAPs to provide consumers and
+businesses with additional information about the safety of new vehicles. NCAPs use crash tests and other evaluations that are different than
+what is required by applicable regulations, and use stars to rate vehicle safety, with five stars awarded for the highest rating and one for the
+lowest. Achieving high NCAP ratings, which may vary by country or region, can add complexity and cost to vehicles. Similarly, environmental
+rating systems exist in various regions, e.g., Green NCAP in Europe. In China, C-NCAP has a stringent rating structure to decrease the number
+of five-star ratings. Further, the China Insurance Auto Safety Index (similar to IIHS) has been implemented, with higher standards for passenger
+and pedestrian protection and driver assistance technologies. These protocols impose additional requirements relating to testing, evaluation, and
+mandatory safety features, and compliance with them (or any subsequent updates to them) may be costly.
+12

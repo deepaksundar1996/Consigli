@@ -1,0 +1,47 @@
+Item 1A. Risk Factors (Continued)
+Public health issues may also exacerbate other risks disclosed in our 2022 Form 10-K Report, including, but not limited to, our
+competitiveness, demand or market acceptance for our products and services, and shifting consumer preferences, and our ability to successfully
+execute our strategy.
+Ford is highly dependent on its suppliers to deliver components in accordance with Ford’s production schedule and
+specifications, and a shortage of or inability to acquire key components, such as semiconductors, or raw materials, such as lithium,
+cobalt, nickel, graphite, and manganese, can disrupt Ford’s production of vehicles. Our products contain components that we source
+globally from suppliers who, in turn, source components from their suppliers. If there is a shortage of a key component in our supply chain or a
+supplier is unable to deliver a component to us in accordance with our specifications, because of a production issue, limited availability of
+materials, shipping problems, restrictions on transactions with certain countries or companies, or other reason, and the component cannot be
+easily sourced from a different supplier, or we are unable to obtain a component on a timely basis, the shortage may disrupt our operations or
+increase our costs of production. For example, the automotive industry continues to face a significant shortage of semiconductors, which has a
+complex supply chain with long lead times required to increase production and capacity. The shortage is due in large part to strong cross-
+industry demand, which has presented challenges and production disruptions globally, including at our assembly plants, and COVID-19-related
+work restrictions in various parts of the world have further impacted semiconductor production. Accordingly, we and our competitors who need
+integrated circuits are experiencing various levels of semiconductor impact.
+For the production of our electric vehicles, we are dependent on the supply of batteries and the raw materials (e.g., lithium, cobalt, nickel,
+graphite, and manganese) used by our suppliers to produce those batteries. As we increase our production of electric vehicles, we expect our
+need for such materials to increase significantly. At the same time, other companies are increasing their production of electric vehicles, which will
+further increase the demand for such raw materials. As a result, we may be unable to acquire raw materials needed for electric vehicle
+production in sufficient amounts that are responsibly sourced or at reasonable prices. As described below under “To facilitate access to the raw
+materials necessary for the production of electric vehicles, Ford has entered into, and expects to continue to enter into, multi-year commitments
+to raw material suppliers that subject Ford to risks associated with lower future demand for such materials as well as costs that fluctuate and are
+difficult to accurately forecast” as well as in the Liquidity and Capital Resources section in Item 7 below, we have entered into, and expect to
+continue to enter into, offtake agreements and other long-term purchase contracts that obligate us, subject to certain conditions such as quality
+or minimum output, to purchase a certain percentage or minimum amount of output from certain raw materials suppliers. In the event the
+supplier under those agreements or any of our or our suppliers’ raw material supply contracts is unable to deliver sufficient quantities of raw
+materials needed for our or our suppliers’ production operations, e.g., if a mine does not produce at expected levels, or the raw materials do not
+otherwise satisfy our requirements, and we or our suppliers are unable to find an alternative resource with sufficient quantities, at reasonable
+prices, responsibly sourced, and in a timely manner, it could impact our ability to produce electric vehicles.
+A shortage of, or our inability to acquire or find adequate suppliers of, key components or raw materials as a result of disruptions in the
+supply chain, capacity constraints, limited availability, competition for those items within the automotive industry and other sectors, or otherwise
+can cause a significant disruption to our production schedule and have a substantial adverse effect on our financial condition or results of
+operations.
+To facilitate access to the raw materials necessary for the production of electric vehicles, Ford has entered into, and expects to
+continue to enter into, multi-year commitments to raw material suppliers that subject Ford to risks associated with lower future
+demand for such materials as well as costs that fluctuate and are difficult to accurately forecast. We have announced plans to
+significantly increase our electric vehicle production volumes; however, our ability to produce higher volumes of electric vehicles is dependent
+upon the availability of raw materials necessary for the production of batteries, e.g., lithium, cobalt, nickel, graphite, and manganese, among
+others. As described above under “Ford is highly dependent on its suppliers to deliver components in accordance with Ford’s production
+schedule and specifications, and a shortage of or inability to acquire key components, such as semiconductors, or raw materials, such as lithium,
+cobalt, nickel, graphite, and manganese, can disrupt Ford’s production of vehicles,” to facilitate our access to such raw materials, we have
+entered into, and expect to continue to enter into, offtake agreements and other long-term purchase contracts. Such agreements obligate us,
+subject to certain conditions such as quality or minimum output, to purchase a certain percentage or minimum amount of output from raw
+material suppliers over an agreed upon period of time pursuant to an agreed upon purchase price mechanism that is typically based upon the
+market price of the material at the time of delivery.
+17

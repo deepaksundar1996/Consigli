@@ -1,0 +1,37 @@
+Ford Credit could experience higher-than-expected credit losses, lower-than-anticipated residual values, or 
+higher-than-expected return volumes for leased vehicles.  Credit risk is the possibility of loss from a customer’s or 
+dealer’s failure to make payments according to contract terms.  Credit risk (which is heavily dependent upon economic 
+factors including unemployment, consumer debt service burden, personal income growth, dealer profitability, and used car 
+prices) has a significant impact on Ford Credit’s business.  The level of credit losses Ford Credit may experience could 
+exceed its expectations and adversely affect its financial condition or results of operations.  In addition, Ford Credit 
+projects expected residual values (including residual value support payments from Ford) and return volumes for the 
+vehicles it leases.  Actual proceeds realized by Ford Credit upon the sale of returned leased vehicles at lease termination 
+may be lower than the amount projected, which would reduce Ford Credit’s return on the lease transaction.  Among the 
+factors that can affect the value of returned lease vehicles are the volume and mix of vehicles returned industry-wide, 
+economic conditions, marketing programs, and quality or perceived quality, safety, fuel efficiency, or reliability of the 
+vehicles, or changes in propulsion technology and related legislative changes.  Actual return volumes may be influenced 
+by these factors, as well as by contractual lease-end values relative to auction values.  If auction values decrease 
+significantly in the future, return volumes could exceed Ford Credit’s expectations.  Each of these factors, alone or in 
+combination, has the potential to adversely affect Ford Credit’s results of operations if actual results were to differ 
+significantly from Ford Credit’s projections.  See “Critical Accounting Estimates” in Item 7 for additional discussion.
+Economic and demographic experience for pension and OPEB plans (e.g., discount rates or investment 
+returns) could be worse than Ford has assumed.  The measurement of our obligations, costs, and liabilities associated 
+with benefits pursuant to our pension and OPEB plans requires that we estimate the present value of projected future 
+payments to all participants.  We use many assumptions in calculating these estimates, including assumptions related to 
+discount rates, investment returns on designated plan assets, and demographic experience (e.g., mortality and retirement 
+rates).  We generally remeasure these estimates at each year end and recognize any gains or losses associated with 
+changes to our plan assets and liabilities in the year incurred.  To the extent actual results are less favorable than our 
+assumptions, we may recognize a remeasurement loss in our results, which could be substantial.  For additional 
+information regarding our assumptions, see “Critical Accounting Estimates” in Item 7 and Note 17 of the Notes to the 
+Financial Statements.
+Pension and other postretirement liabilities could adversely affect Ford’s liquidity and financial condition.  
+We have defined benefit retirement plans in the United States that cover many of our hourly and salaried employees.  We 
+also provide pension benefits to non-U.S. employees and retirees, primarily in Europe.  In addition, we sponsor plans to 
+provide OPEB for retired employees (primarily health care and life insurance benefits).  See Note 17 of the Notes to the 
+Financial Statements for more information about these plans.  These benefit plans impose significant liabilities on us and 
+could require us to make additional cash contributions, which could impair our liquidity.  If our cash flows and capital 
+resources are insufficient to meet any pension or OPEB obligations, we could be forced to reduce or delay investments 
+and capital expenditures, suspend dividend payments, seek additional capital, or restructure or refinance our 
+indebtedness.
+Item 1A. Risk Factors (Continued)
+27

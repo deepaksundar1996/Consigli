@@ -1,0 +1,54 @@
+Because the vast majority of GHGs emitted by a vehicle are the result of fuel combustion, GHG emissions correspond 
+closely with fuel economy.  Historically, NHTSA and EPA have therefore coordinated with each other on their fuel economy 
+and GHG standards, respectively, to avoid potential inconsistencies.  Beginning with the 2012 model year, EPA and 
+NHTSA jointly promulgated harmonized GHG and fuel economy regulations under what came to be known as the “One 
+National Program” (“ONP”) framework, and California agreed that compliance with the federal program would satisfy 
+compliance with its own GHG requirements, thereby avoiding a patchwork of federal and state standards.  In 2022, 
+NHTSA finalized more stringent fuel economy standards for model years 2024-2026, which are substantially aligned with 
+EPA’s GHG standards.  These standards are subject to a legal challenge, with a court decision expected in 2024.  In 
+2023, NHTSA proposed increasingly stringent fuel economy standards for passenger cars and light trucks in model years 
+2027-2031 and heavy-duty pickup trucks and vans in model years 2030 through 2035.  NHTSA proposed these fuel 
+economy standards separately from EPA’s proposed GHG standards for the same model years, and it is not clear whether 
+the NHTSA and EPA standards will be aligned, or whether they will be aligned with CARB’s ACC II standards.  Different 
+standards pose additional compliance burdens, including complexity and costs.
+Global Vehicle Emissions Standards and Fuel Economy
+European Emissions Standards.  EU and U.K. regulations, directives, and related legislation limit the amount of 
+regulated pollutants that may be emitted by new motor vehicles and engines sold in the European Union and the United 
+Kingdom.  Regulatory stringency has increased significantly with the application of Stage VI emission standards (first 
+introduced in 2014) and the implementation of a laboratory test cycle for CO2 and emissions and the introduction of on-
+road emission testing using portable emission analyzers (Real Driving Emission or “RDE”).  These on-road emission tests 
+are in addition to the laboratory-based tests (first introduced in 2017).  The divergence between the regulatory limit that is 
+tested in laboratory conditions and the allowed values measured in RDE tests will ultimately be reduced to zero as the 
+regulatory demands increase.  In addition, new requirements for tailpipe and non-tailpipe emissions will be included in the 
+upcoming Euro 7 regulation.  The costs associated with complying with all of these requirements are significant, and 
+following the EU Commission’s indication of its intent to accelerate emissions rules in its road map publication “EU Green 
+Deal” as well as the EU sustainable mobility action plan, these challenges will continue in European markets, including the 
+United Kingdom.  In addition, the Whole Vehicle Type Approval (“WVTA”) regulation has been updated to increase the 
+stringency of in-market surveillance.  Moreover, following the U.K.’s withdrawal from the European Union, we may be 
+subject to diverging requirements in our European markets, which could increase vehicle complexity and duties.
+There is an increasing trend of city access restrictions for internal combustion engine powered vehicles.  The access 
+rules being introduced are developed by individual cities based on their specific concerns, resulting in rapid deployment of 
+access rules that differ greatly among cities.  The speed of implementation of access rules may directly influence 
+customer vehicle residual values and choice of next purchase.  In an effort to support the Paris Accord, some countries 
+are adopting yearly increases in CO2 taxes, where such a system is in place, and publishing dates by when internal 
+combustion powered vehicles may no longer be registered, e.g., Norway in 2025 and the Netherlands in 2030.
+Other National Emissions Control Requirements.  Many countries, in an effort to address air quality and climate 
+change concerns, are adopting previous versions of European or United Nations Economic Commission for Europe (“UN-
+ECE”) mobile source emission regulations.  Some countries have adopted more advanced regulations based on the most 
+recent version of European or U.S. regulations.  For example, the China Stage VI light-duty vehicle emission standards, 
+based on European Stage VI emission standards for light-duty vehicles, U.S. evaporative and refueling emissions 
+standards, and CARB OBD II requirements, incorporate two levels of stringency for tailpipe emissions.  Under the level 
+one (VI(a)) standard, the emissions limits are comparable to the EU Stage VI limits, except for carbon monoxide, which is 
+30% lower than the EU Stage VI limit.  The more stringent level two (VI(b)) standard’s emissions limits, which are currently 
+in place nationwide in China, are approximately 30-50% lower than the EU Stage VI limits, depending on the pollutants.  
+Both China Stage VII light-duty vehicles and heavy-duty vehicles emission regulations are expected to be drafted between 
+2024 and 2025, and the Ministry of Ecology and Environment has advised that the Stage VII regulations will have more 
+stringent limits on pollutant emissions and will establish limits for greenhouse gas (primarily CO2) tailpipe emissions.  
+Mexico and most countries in Central America, the Caribbean, and South America are evolving to implement more 
+stringent requirements accepting Europe and U.S. regulations, except Brazil, which has a unique local process called 
+PROCONVE based on U.S. regulations for light-duty vehicles and European regulations for heavy-duty vehicles.  Other 
+countries across Southeast Asia, the Middle East, and Australasia expect to introduce regulations based on EU Stage VI 
+standards in the near term.  Canadian criteria emissions regulations are largely aligned with U.S. requirements and are 
+anticipated to remain aligned with the new EPA rules that will be published in 2024 for 2027 model year and beyond.
+Item 1.  Business (Continued) 
+10

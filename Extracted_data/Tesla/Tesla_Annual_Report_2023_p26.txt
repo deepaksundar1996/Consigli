@@ -1,0 +1,67 @@
+Revenue Recognition
+Revenue by source
+The following table disaggregates our revenue by major source (in millions):
+Year Ended December 31,
+2023
+2022
+2021
+Automotive sales
+$
+78,509 
+$
+67,210 
+$
+44,125 
+Automotive regulatory credits
+1,790 
+1,776 
+1,465 
+Energy generation and storage sales
+5,515 
+3,376 
+2,279 
+Services and other
+8,319 
+6,091 
+3,802 
+Total revenues from sales and services
+94,133 
+78,453 
+51,671 
+Automotive leasing
+2,120 
+2,476 
+1,642 
+Energy generation and storage leasing
+520 
+533 
+510 
+Total revenues
+$
+96,773 
+$
+81,462 
+$
+53,823 
+Automotive Segment
+Automotive Sales
+Automotive sales revenue includes revenues related to cash and financing deliveries of new vehicles, and specific other features and services that
+meet the definition of a performance obligation under ASC 606, including access to our FSD Capability features and their ongoing maintenance, internet
+connectivity, free Supercharging programs and over-the-air software updates. We recognize revenue on automotive sales upon delivery to the customer,
+which is when the control of a vehicle transfers. Payments are typically received at the point control transfers or in accordance with payment terms
+customary to the business, except sales we finance for which payments are collected over the contractual loan term. We also recognize a sales return
+reserve based on historical experience plus consideration for expected future market values, when we offer resale value guarantees or similar buyback
+terms. Other features and services such as access to our internet connectivity, unlimited free Supercharging and over-the-air software updates are
+provisioned upon control transfer of a vehicle and recognized over time on a straight-line basis as we have a stand-ready obligation to deliver such
+services to the customer. Other limited free Supercharging incentives are recognized based on actual usage or expiration, whichever is earlier. We
+recognize revenue related to these other features and services over the performance period, which is generally the expected ownership life of the vehicle.
+Revenue related to FSD Capability features is recognized when functionality is delivered to the customer and their ongoing maintenance is recognized
+over time. For our obligations related to automotive sales, we estimate standalone selling price by considering costs used to develop and deliver the
+service, third-party pricing of similar options and other information that may be available.
+Any fees that are paid or payable by us to a customer’s lender when we arrange the financing are recognized as an offset against automotive sales
+revenue. Costs to obtain a contract mainly relate to commissions paid to our sales personnel for the sale of vehicles. As our contract costs related to
+automotive sales are typically fulfilled within one year, the costs to obtain a contract are expensed as incurred. Amounts billed to customers related to
+shipping and handling are classified as automotive sales revenue, and we have elected to recognize the cost for freight and shipping when control over
+vehicles, parts or accessories have transferred to the customer as an expense in cost of automotive sales revenue. Our policy is to exclude taxes
+collected from a customer from the transaction price of automotive contracts.
+55

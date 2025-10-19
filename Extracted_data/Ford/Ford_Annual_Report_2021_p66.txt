@@ -1,0 +1,99 @@
+Ford Credit Segment
+Ford Credit ended 2021 with $32 billion of liquidity.  During the year, Ford Credit completed $14 billion of public term 
+funding.
+Key elements of Ford Credit’s funding strategy include: 
+•
+Maintain strong liquidity
+•
+Prudently access public markets, including retail deposits in Europe
+•
+Flexibility to increase ABS mix as needed; preserving assets and committed capacity
+•
+Target managed leverage of 8:1 to 9:1
+•
+Maintain self-liquidating balance sheet
+Ford Credit’s liquidity profile continues to be diverse, robust, and focused on maintaining liquidity levels that meet its 
+business and funding requirements.  Ford Credit regularly stress tests its balance sheet and liquidity to ensure that it can 
+continue to meet its financial obligations through economic cycles.
+Funding Sources.  Ford Credit’s funding sources include primarily unsecured debt and securitization transactions 
+(including other structured financings).  Ford Credit issues both short-term and long-term debt that is held by both 
+institutional and retail investors, with long-term debt having an original maturity of more than 12 months.  Ford Credit 
+sponsors a number of securitization programs that can be structured to provide both short-term and long-term funding 
+through institutional investors and other financial institutions in the United States and international capital markets.
+Ford Credit obtains unsecured funding from the sale of demand notes under its Ford Interest Advantage program and 
+through the retail deposit programs at FCE Bank plc (“FCE”) and Ford Bank GmbH (“Ford Bank”).  At December 31, 2021, 
+the principal amount outstanding of Ford Interest Advantage notes, which may be redeemed at any time at the option of 
+the holders thereof without restriction, and FCE and Ford Bank deposits was $12.9 billion.  
+Ford Credit maintains multiple sources of readily available liquidity to fund the payment of its unsecured short-term 
+debt obligations.
+The following table shows funding for Ford Credit’s managed receivables (in billions):
+December 31, 
+2019
+December 31, 
+2020
+December 31, 
+2021
+Funding Structure
+Term unsecured debt
+$ 
+75.5 
+$ 
+73.3 
+$ 
+59.4 
+Term asset-backed securities
+ 
+56.6 
+ 
+54.6 
+ 
+45.4 
+Ford Interest Advantage / Retail Deposits
+ 
+8.0 
+ 
+9.8 
+ 
+12.9 
+Other (a)
+ 
+6.9 
+ 
+5.7 
+ 
+5.7 
+Equity (a)
+ 
+16.4 
+ 
+15.6 
+ 
+12.4 
+Adjustments for cash
+ 
+(11.7) 
+ 
+(18.5) 
+ 
+(12.4) 
+Total Managed Receivables (b)
+$ 
+151.7 
+$ 
+140.5 
+$ 
+123.4 
+Securitized Funding as Percent of Managed Receivables
+ 37.3% 
+ 38.8% 
+ 36.7% 
+__________
+(a)
+Prior period amounts have been updated as a result of the adoption of ASU 2019-12, Simplifying the Accounting for Income Taxes.  For additional 
+information, see Note 3 of the Notes to the Financial Statements.
+(b)
+See Non-GAAP Financial Measure Reconciliations section for reconciliation to GAAP.
+Managed receivables were $123.4 billion at December 31, 2021 and were funded primarily with term debt and term 
+asset-backed securities.  Securitized funding as a percent of managed receivables was 36.7%.
+Item 7.  Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued)
+66

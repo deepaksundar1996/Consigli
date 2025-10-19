@@ -1,0 +1,47 @@
+39
+Non-Financial Risks
+Operating and Compliance Risks
+Non-financial risks could arise from operating risks. 
+Risks mainly result from the use of IT systems and 
+information technology. The Company uses IT 
+systems to monitor financial positions and daily cash 
+flows and to process payments to internal and 
+external counterparties. System failures can, there-
+fore, lead to delays in payment processes. Further 
+operating risks can arise in connection with the 
+settlement of financial transactions. The manage-
+ment of daily cash flows at the Company depends on 
+the timely receipt of funds from external institutions 
+who act as counterparties to financial transactions, 
+such as bonds, swaps or other derivative financial 
+instruments. To avoid negative impacts of system 
+failures, all key systems are set up in parallel and/or 
+backup facilities or available within the BMW Group. 
+Likewise, the security of all IT systems is continu-
+ously and thoroughly checked, to ensure a high level 
+of information safety is maintained at all times. 
+Business Continuity Management (BCM) aims 
+to minimise the effects of emergencies and crises, 
+and to (initially) ensure the survival of the Company at 
+the level of an emergency operation, thus safeguard-
+ing stakeholders’ interest and the organisation’s 
+reputation 
+and value-creating 
+activities. 
+BCM 
+focusses on:
+− analysing threats and the business impact of 
+emergencies and crises 
+− determining the strategies and solutions to be 
+applied in the event of a crisis, such as business 
+recovery, crisis management and IT disaster 
+recovery planning, so as to enable continuity of 
+business operations 
+− documenting and periodically assessing these 
+strategies and solutions 
+Business continuity mitigation controls, such as 
+business continuity plans, crisis management, 
+business relocation plans and IT disaster recovery 
+plans are in place to prepare and deal with incidents 
+and crises threatening the continuity of critical 
+business processes.

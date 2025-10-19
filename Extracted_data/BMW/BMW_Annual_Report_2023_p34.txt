@@ -1,0 +1,161 @@
+34
+partially able to meet their contractual obligations. As a 
+general rule, the Company assumes that a receivable 
+is in default if it is more than 90 days overdue or if there 
+are objective indications of insolvency. When a receiv-
+able is uncollectible, it is written off against the related 
+provision. The Company extended the days of overdue 
+from 30 to 90 days given the activities of the Company 
+which are mainly related to intergroup financing. 
+The Company applies the general approach 
+described in IFRS 9 and this follows and expected 
+credit loss (ECL) approach to determine the impair-
+ment of financial assets. Since based on historical 
+performance and forward-looking information the 
+Receivables from BMW Group companies are consid-
+ered to be low risk, under the general approach, loss 
+allowances are measured on initial recognition on the 
+basis of the expected 12-month credit loss (stage 1). If 
+the credit loss risk at the end of the reporting period 
+has increased significantly since initial recognition, the 
+impairment allowance is measured on the basis of 
+lifetime expected credit losses (stage 2 – general 
+approach). Further disclosures relating to the model 
+used are provided in the explanatory note 1 in the 
+paragraph “Impairment of financial assets”. The 
+measurement of the change in default risk is based on 
+a comparison of the default risk at the date of initial 
+recognition and at the end of the reporting period. The 
+default risk at the end of each reporting period is 
+determined on the basis of credit checks, current key 
+economic indicators and any overdue payments. Loss 
+allowances on trade receivables are determined 
+primarily on the basis of information relating to overdue 
+amounts. The loss allowance on these assets is 
+calculated using the input factors available on the 
+market (i.e. Corporate Default Studies), such as ratings 
+and default probabilities.
+Risk management
+The exposure of the Company can be broken down 
+into two main categories: financial and non-financial 
+risks.
+Risk Management Framework
+The formal procedures and policies operated by the 
+Company to cover banking, foreign exchange and 
+other treasury matters are consistent with objectives 
+and policies for financial risk management within the 
+BMW Group. The Company’s policy is not to take 
+positions in derivative financial instruments with the 
+aim of profit realisation. The Company’s risk 
+management policy strives to achieve interest rate 
+and foreign currency exposure neutrality.
+The Company has exposure to the following 
+risks from its use of financial instruments:
+− credit risk
+− liquidity risk and
+− market risk
+This note presents information about the BMW 
+Groups’ exposure to each of the above risks, the 
+BMW Groups’ objectives, policies and processes for 
+measuring and managing risk, and the BMW Group’s 
+management of capital. Further quantitative disclo-
+sures are included throughout these financial state-
+ments.
+Financial Risks
+Credit Risk
+Credit risk comprises concentration risk and counter-
+party risk. The Company however did not recognize 
+any concentration risk and is not aware of the 
+existence of a significant concentration of credit risk. 
+The Company is exposed to counterparty credit risks if 
+an internal- or external counterparty is unable or only 
+[19]
+	 04	 Annual Management Report
+	 08	 Report of the Supervisory Board
+	 10	 Financial statements
+	 10	 Income Statement and Statement 
+of comprehensive ­income for the 
+year ended 31 December 2023
+	 11	 Balance Sheet at 31 December 
+2023
+	 12	 Cash Flow Statement for the year 
+ended 31 December 2023
+	 13	 Statement of Changes in Equity
+	 14	 Notes to the Financial Statements
+	 15	   1.	Significant accounting policies
+	 19	   2.	Interest income and expense
+	 20	   3.	Other financial income and 
+­expenses
+	 20	   4.	Reversal of impairment / (impair-
+ment loss) on financial 
+­receivables
+	 20	   5.	Result from financial 
+­transactions
+	 21	   6.	Miscellaneous income & 
+­expenses
+	 22	   7.	Taxes
+	 22	   8.	Remuneration of Board of 
+­Directors
+	 23	   9.	Receivables from BMW Group 
+companies
+	 24	 10.	Other receivables
+	 24	 11.	Cash and cash equivalents
+	 24	 12.	.Equity
+	 25	 13.	Debt securities
+	 27	 14.	Loans due to banks
+	 27	 15.	Liabilities due to BMW Group 
+companies
+	 28	 16.	Movement schedule liabilities
+	 28	 17.	Deferred tax liability
+	 28	 18.	Financial instruments
+	 34	 19.	Risk management
+	 40	 20.	Related parties
+	 41	 21.	Subsequent events
+	 42	 Other information
+	 42	 Independent auditor’s report
+	 42	 Statutory rules as to appropriation 
+of result
+	 44	 Declaration by the Supervisory 
+Board
+	 45	 Independent auditor’s report
+Offsetting of financial instruments
+The offsetting of the financial assets and liabilities for 
+derivatives with external parties of the Company is 
+taken into account. Actual balance sheet netting does 
+not occur due to non-fulfilment of required conditions. 
+Since enforceable master netting agreements or 
+similar contracts are in place actual offsetting would 
+in principle be possible, for instance in the case of 
+­insolvency of the counterparty. Offsetting would have 
+the following impact on the balance sheet values of 
+the derivatives: 
+	
+	
+	
+in euro thousand	
+2023	
+2022
+	
+Assets	
+Liabilities	
+Assets	
+Liabilities 
+Gross amounts as presented in the balance sheet	
+908,223	
+(1,959,339)	
+1,314,786	
+(2,386,859)	
+Amounts subject to an enforceable master netting agreement	
+(820,004)	
+820,004	
+(876,201)	
+876,201	
+Net amount after offsetting	
+88,219	
+(1,139,335)	
+438,585	
+(1,510,658)	
+The accumulated amount of hedge-related fair 
+value adjustments is euro 882 million (2022: euro 
+316 million) for liabilities related to debt securities 
+and loans due to banks.

@@ -1,0 +1,104 @@
+15
+that can affect the application of accounting policies 
+and reported amounts of assets and liabilities, income 
+and expenses. The assumptions used are continu-
+ously checked for their validity. Actual amounts could 
+differ from the assumptions and estimations used if 
+business conditions develop differently to the Com-
+pany’s expectations.
+Revisions to accounting estimates are recognised 
+in the period in which the estimates are revised and in 
+future periods affected. Due to the current financial 
+market conditions, the estimates contained in these 
+financial statements concerning the operations, 
+economic performance and financial condition of the 
+Company are subject to known and unknown risks, 
+uncertainties and contingencies, many of which are 
+beyond the control of the management of the Com-
+pany, which may cause actual results, performance 
+or achievements to differ materially from anticipat-
+ed results, performance or achievements. Also, the 
+estimates are based on management’s estimates 
+of fair values and of future costs, using currently 
+available information. Factors that could cause 
+­differences include, but are not limited to:
+–	 risks of economic slowdown, downturn or reces-
+sion
+–	 risks inherent in changes in market interest rates 
+and quality spreads, especially in an environment 
+of unpredictable financial market conditions
+–	 lending conditions to companies turning to the 
+worse, thereby increasing the cost of borrowing
+–	 changes in funding markets, including commercial 
+paper and term debt
+–	 uncertainties associated with risk management, 
+including credit, prepayment, asset/liability, interest 
+rate and currency risks changes in laws or regula-
+tions governing our business and operations, and
+–	 changes in competitive factors
+For the valuation of financial instruments, the most 
+significant assumptions and estimates relate to the 
+interest rates and exchange rates used in the valuation 
+models (note 19). More details are disclosed in the 
+notes 18 and 19.
+Financial reporting rules 
+(a) Financial reporting standards applied for the first 
+time in the financial year 2023:
+In May 2023, the IASB published International 
+Tax Reform – Pillar Two Model Rules (Amendments to 
+IAS 12) which sets out a mandatory exemption to the 
+accounting for deferred taxes in conjunction with the 
+global minimum taxation (Pillar Two).
+The amendments provide for a temporary exemp-
+tion from recognising deferred taxes resulting from the 
+implementation of the Pillar Two rules. The amend-
+ments also include disclosures in the notes to explain 
+the impact of the introduction of minimum taxation on 
+affected entities. The exemption has accordingly been 
+applied by the Company. The introduction of the Pillar 
+Two regulations is not expected to  have any significant 
+impact on the Company. 
+(b) Financial reporting pronouncements issued by 
+the IASB, but not yet applied:
+There are no other financial reporting standards 
+issued by the IASB and not yet applied are not 
+­expected to have any significant impact on the 
+Company’s financial statements.
+[1] Significant accounting policies
+The accounting policies set out below have been 
+­applied consistently to all periods presented in these 
+financial statements. 
+Foreign currency
+Transactions in foreign currencies are recorded at the 
+rates of exchange prevailing at the dates of the 
+­individual transactions. At the end of the accounting 
+period the unsettled balances on foreign currency 
+receivables and liabilities are valued at the rates of 
+exchange prevailing at the year-end. Exchange rate 
+differences arising on translation are recognised in 
+the income statement, within Other financial income 
+and expenses. Quotations of market rates are 
+­obtained from Reuters Ltd. Real time rates are frozen 
+on daily basis.
+Financial result
+The financial result comprises the Interest margin, 
+Other financial income and expenses, Result from 
+­financial transactions and Impairment losses on 
+­financial assets.
+The Interest margin is the difference between 
+Interest income and Interest expenses. The Interest 
+income comprises interest income on funds invested 
+as well as an interest remuneration between the 
+Company and BMW AG. The latter is established in 
+order to ensure that the Company earns an “at arm’s 
+length” net interest result for its financing activity 
+based on its business models and risk profile as a 
+strategic liquidity reserve provider to BMW AG and its 
+focus on the financing business of BMW Group. 
+­Interest expenses include interest expense on bor-
+rowings. Interest income and expenses are recog-
+nised as they accrue in profit or loss, using the ef-
+fective interest method.
+Other financial income and expenses cover the 
+exchange rate differences of the monetary assets 
+and liabilities denominated in foreign currency. 

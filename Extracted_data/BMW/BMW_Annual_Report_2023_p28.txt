@@ -1,0 +1,254 @@
+28
+Financial instruments
+The carrying amounts of financial instruments are 
+Deferred tax liability
+The deferred tax liabilities of euro 14.3 million (2022: 
+asset of euro 0.8 million) for derivatives relates to the 
+temporary differences between the carrying amount 
+of derivatives for financial reporting purposes and the 
+amounts used for taxation purposes.
+As result of a change in the tax treatment of de-
+rivatives in accordance with case law which has been 
+applied with retrospective effect for the tax filings from 
+2021 onwards, the deferred tax liability has increased 
+at the benefit of the current tax receivable balance in 
+comparison to the financial year 2022. The deferred 
+tax asset/liability is calculated with a tax rate of 25.8%.
+[18]
+[16] Movement schedule liabilities
+Bonds and liabilities to banks in the table above are 
+shown without accrued interest. The accrued interest 
+per 31 December 2023 for bonds amounts to euro 
+190 million (2022: euro 169 million) and for liabilities to 
+banks the accrued interest amounts to euro 9.8 million 
+(2022: euro 10 million).Bonds and liabilities to banks in 
+	 04	 Annual Management Report
+	 08	 Report of the Supervisory Board
+	 10	 Financial statements
+	 10	 Income Statement and Statement 
+of comprehensive ­income for the 
+year ended 31 December 2023
+	 11	 Balance Sheet at 31 December 
+2023
+	 12	 Cash Flow Statement for the year 
+ended 31 December 2023
+	 13	 Statement of Changes in Equity
+	 14	 Notes to the Financial Statements
+	 15	   1.	Significant accounting policies
+	 19	   2.	Interest income and expense
+	 20	   3.	Other financial income and 
+­expenses
+	 20	   4.	Reversal of impairment / (impair-
+ment loss) on financial 
+­receivables
+	 20	   5.	Result from financial 
+­transactions
+	 21	   6.	Miscellaneous income & 
+­expenses
+	 22	   7.	Taxes
+	 22	   8.	Remuneration of Board of 
+­Directors
+	 23	   9.	Receivables from BMW Group 
+companies
+	 24	 10.	Other receivables
+	 24	 11.	Cash and cash equivalents
+	 24	 12.	.Equity
+	 25	 13.	Debt securities
+	 27	 14.	Loans due to banks
+	 27	 15.	Liabilities due to BMW Group 
+companies
+	 28	 16.	Movement schedule liabilities
+	 28	 17.	Deferred tax liability
+	 28	 18.	Financial instruments
+	 34	 19.	Risk management
+	 40	 20.	Related parties
+	 41	 21.	Subsequent events
+	 42	 Other information
+	 42	 Independent auditor’s report
+	 42	 Statutory rules as to appropriation 
+of result
+	 44	 Declaration by the Supervisory 
+Board
+	 45	 Independent auditor’s report
+31 December 2023	
+	
+At amortised	
+Fair value through	
+Total 
+in euro thousand	
+	
+cost	
+profit or loss
+Assets
+Derivative instruments	
+	
+	
+		
+Fair value hedges	
+–	
+300,069	
+300,069
+Other derivative instruments	
+–	
+608,154	
+608,154
+Other Receivables	
+204,513	
+–	
+204,513
+Cash and Cash equivalents	
+755	
+–	
+755		
+Receivables from BMW Group companies	
+41,166,279	
+–	
+41,166,279
+Total of financial assets	
+41,371,547	
+908,223	
+42,279,770
+­assigned to IFRS 9 categories in the following table:
+2023	
+Balance as of	
+Cash	
+Changes in basis	
+Other	
+Balance as of 
+in euro thousand	
+January 1, 2023	
+inflows/	
+adjustment hedge	
+changes	
+December 31,
+	
+	
+outflows	
+accounting	
+	
+2023
+Debt securities	
+22,983,953	
+(2,082,470)	
+678,716	
+(19,268)	
+21,560,931
+Loans due to banks	
+1,674,478	
+(448,585)	
+69,725	
+(128)	
+1,295,490
+Commercial papers	
+1,174,056	
+126,126	
+–	
+51	
+1,300,233
+Other liabilities	
+1,436	
+(86)	
+–	
+–	
+1,350
+Total	
+25,833,923	
+(2,405,015)	
+748,441	
+(19,345)	
+24,158,004
+2022	
+Balance as of	
+Cash	
+Changes in basis	
+Other	
+Balance as of 
+in euro thousand	
+January 1, 2022	
+inflows/	
+adjustment hedge	
+changes	
+December 31,
+	
+	
+outflows	
+accounting	
+	
+2022
+Debt securities	
+31,023,404	
+(6,094,542)	
+(1,947,153)	
+2,245	
+22,983,954
+Liabilities to banks	
+2,723,515	
+(821,474)	
+(227,563)	
+–	
+1,674,478
+Commercial papers	
+300,126	
+873,530	
+–	
+400	
+1,174,056
+Other liabilities	
+400	
+1,036	
+–	
+–	
+1,436
+Total	
+34,047,445	
+(6,041,450)	
+(2,174,716)	
+2,645	
+25,833,924
+the table above are shown without accrued interest. 
+The accrued interest per 31 December 2023 for 
+bonds amounts to euro 190 million (2022: euro 169 
+million) and for liabilities to banks the accrued interest 
+amounts to euro 9.8 million (2022: euro 10 million).
+[17]
+31 December 2023	
+	
+At amortised	
+Fair value through	
+Total 
+in euro thousand	
+	
+cost	
+profit or loss
+Liabilities
+Debt securities	
+23,051,220	
+–	
+23,051,220		
+Loans due to banks	
+1,305,388	
+–	
+1,305,388
+Derivative instruments	
+	
+	
+Fair value hedges	
+–	
+1,283,009	
+1,283,009
+Other derivative instruments	
+–	
+676,330	
+676,330
+Other liabilities	
+1,350	
+–	
+1,350		
+Liabilities due to BMW Group companies	
+15,631,113	
+–	
+15,631,113
+Total of financial liabilities	
+39,989,071	
+1,959,339	
+41,948,410

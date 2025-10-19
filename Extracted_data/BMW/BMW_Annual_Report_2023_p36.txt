@@ -1,0 +1,191 @@
+36
+The maturity analysis is based on undiscounted cash 
+flows. Changes in maturity structure result from 
+­exploiting funding opportunities in a tense market. 
+	
+	
+	
+31 December 2023	
+Maturity within	
+Maturity between	
+Maturity later	
+Total	
+Carrying 
+in euro thousand	
+one year	
+one and five years	
+than five years	
+	
+amount
+Debt securities	
+7,478,945	
+12,397,609	
+5,373,602	
+25,250,156	
+23,051,220
+Loans due to banks and 
+BMW Group companies	
+15,188,972	
+663,868	
+850,420	
+16,703,260	
+16,936,501
+Derivative instruments – outflow	
+4,731,048	
+851,198	
+10,367,093	
+15,949,339	
+1,959,339
+Derivative instruments – inflow	
+3,767,789	
+713,120	
+9,632,142	
+14,113,051	
+–
+Other financial liabilities	
+1,350	
+–	
+–	
+1,350	
+1,350
+Total	
+23,632,526	
+13,199,555	
+6,958,973	
+43,791,054	
+41,948,410
+	
+	
+	
+31 December 2022	
+Maturity within	
+Maturity between	
+Maturity later	
+Total	
+Carrying 
+in euro thousand	
+one year	
+one and five years	
+than five years	
+	
+amount
+Debt securities	
+8,668,004	
+13,108,690	
+4,881,533	
+26,658,227	
+24,326,910
+Loans due to banks and 
+BMW Group companies	
+14,452,998	
+704,549	
+775,308	
+15,932,855	
+15,796,369
+Derivative instruments – outflow	
+4,950,902	
+5,664,099	
+1,184,039	
+11,799,040	
+2,386,859
+Derivative instruments – inflow	
+4,087,804	
+4,247,524	
+908,268	
+9,243,596	
+–
+Other financial liabilities	
+180,358	
+–	
+–	
+180,358	
+180,358
+Total	
+24,164,458	
+15,229,814	
+5,932,612	
+45,326,884	
+42,690,496
+* Adjusted for comparison purposes
+The following table shows the maturity structure of 
+expected contractual cash flows (undiscounted) for 
+financial liabilities:
+Market risk
+The Company is exposed to market risk, which com-
+prises interest rate risk and currency risk.
+Interest rate risk
+Interest rate risk refers to potential changes of value in 
+financial assets, liabilities or derivatives in response to 
+fluctuations in interest rates. The Company holds a 
+substantial volume of interest rate sensitive financial 
+assets, liabilities and derivatives for operational, finan-
+cial and investment activities. Changes in interest 
+rates can have adverse effects on the financial 
+position and operating result of the Company. In 
+order to mitigate the impact of interest rate risk the 
+Company aims in general to change fixed to floating 
+interest rates. Furthermore, the Company continually 
+assesses its exposure to this risk by using gap analy-
+sis, value at risk analysis, and duration analysis. Inter-
+est rate risk is managed through natural hedges and 
+hedged through the use of derivative financial instru-
+ments, such as interest rate swaps. To manage the 
+maturity gaps appropriate interest rate derivatives are 
+used. The interest rate contracts used for hedging 
+purposes comprise mainly swaps, which, if hedge 
+accounting is applied, are accounted as fair value 
+hedges. The economic relationship between the 
+hedged item and the hedging instrument is based on 
+the fact that the main parameters of the hedged item 
+and the related hedging instrument, such as start 
+date, term and currency, are the same.
+	 04	 Annual Management Report
+	 08	 Report of the Supervisory Board
+	 10	 Financial statements
+	 10	 Income Statement and Statement 
+of comprehensive ­income for the 
+year ended 31 December 2023
+	 11	 Balance Sheet at 31 December 
+2023
+	 12	 Cash Flow Statement for the year 
+ended 31 December 2023
+	 13	 Statement of Changes in Equity
+	 14	 Notes to the Financial Statements
+	 15	   1.	Significant accounting policies
+	 19	   2.	Interest income and expense
+	 20	   3.	Other financial income and 
+­expenses
+	 20	   4.	Reversal of impairment / (impair-
+ment loss) on financial 
+­receivables
+	 20	   5.	Result from financial 
+­transactions
+	 21	   6.	Miscellaneous income & 
+­expenses
+	 22	   7.	Taxes
+	 22	   8.	Remuneration of Board of 
+­Directors
+	 23	   9.	Receivables from BMW Group 
+companies
+	 24	 10.	Other receivables
+	 24	 11.	Cash and cash equivalents
+	 24	 12.	.Equity
+	 25	 13.	Debt securities
+	 27	 14.	Loans due to banks
+	 27	 15.	Liabilities due to BMW Group 
+companies
+	 28	 16.	Movement schedule liabilities
+	 28	 17.	Deferred tax liability
+	 28	 18.	Financial instruments
+	 34	 19.	Risk management
+	 40	 20.	Related parties
+	 41	 21.	Subsequent events
+	 42	 Other information
+	 42	 Independent auditor’s report
+	 42	 Statutory rules as to appropriation 
+of result
+	 44	 Declaration by the Supervisory 
+Board
+	 45	 Independent auditor’s report
+*
+*

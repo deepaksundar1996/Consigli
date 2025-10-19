@@ -1,0 +1,44 @@
+ 
+Revenue Recognition
+Automotive Sales
+Automotive sales revenue includes revenues related to cash and financing deliveries of new vehicles, and specific other features and services 
+that meet the definition of a performance obligation under Accounting Standards Codification (“ASC”) 606, Revenue from Contracts with Customers 
+(“ASC 606”), including access to our FSD features, internet connectivity, Supercharger network and over-the-air software updates. We recognize 
+revenue on automotive sales upon delivery to the customer, which is when the control of a vehicle transfers. Payments are typically received at the point 
+control transfers or in accordance with payment terms customary to the business, except sales we finance for which payments are collected over the 
+contractual loan term. We also recognize a sales return reserve based on historical experience plus consideration for expected future market values, 
+when we offer resale value guarantees or similar buyback terms. Other features and services such as access to our internet connectivity, legacy 
+programs offering unlimited free Supercharging and over-the-air software updates are provisioned upon control transfer of a vehicle and recognized 
+over time on a straight-line basis as we have a stand-ready obligation to deliver such services to the customer. Other limited free Supercharging 
+incentives are recognized based on actual usage or expiration, whichever is earlier. We recognize revenue related to these other features and services 
+over the performance period, which is generally the expected ownership life of the vehicle. Revenue related to FSD is recognized when functionality is 
+delivered to the customer and the portion related to software updates is recognized over time. For our obligations related to automotive sales, we 
+estimate standalone selling price by considering costs used to develop and deliver the service, third-party pricing of similar options and other 
+information that may be available.
+Any fees that are paid or payable by us to a customer’s lender when we arrange the financing are recognized as an offset against automotive 
+sales revenue. Costs to obtain a contract mainly relate to commissions paid to our sales personnel for the sale of vehicles. As our contract costs related 
+to automotive sales are typically fulfilled within one year, the costs to obtain a contract are expensed as incurred. Amounts billed to customers related 
+to shipping and handling are classified as automotive sales revenue, and we have elected to recognize the cost for freight and shipping when control 
+over vehicles, parts or accessories have transferred to the customer as an expense in cost of automotive sales revenue. Our policy is to exclude taxes 
+collected from a customer from the transaction price of automotive contracts.
+We offer resale value guarantees or similar buy-back terms to certain international customers who purchase vehicles and who finance their 
+vehicles through one of our specified commercial banking partners. Under these programs, we receive full payment for the vehicle sales price at the 
+time of delivery and our counterparty has the option of selling their vehicle back to us during the guarantee period, which currently is generally at the 
+end of the term of the applicable loan or financing program, for a pre-determined resale value. We account for such automotive sales as a sale with a 
+right of return when we do not believe the customer has a significant economic incentive to exercise the resale value guarantee provided to them at 
+contract inception. The process to determine whether there is a significant economic incentive includes a comparison of a vehicle’s estimated market 
+value at the time the option is exercisable with the guaranteed resale value to determine the customer’s economic incentive to exercise. On a quarterly 
+basis, we assess the estimated market values of vehicles sold with resale value guarantees to determine whether there have been changes to the 
+likelihood of future product returns. As we accumulate more data related to the resale values of our vehicles or as market conditions change, there may 
+be material changes to their estimated values.
+Inventory Valuation
+Inventories are stated at the lower of cost or net realizable value. Cost is computed using standard cost for vehicles and energy products, which 
+approximates actual cost on a first-in, first-out basis. We record inventory write-downs for excess or obsolete inventories based upon assumptions about 
+current and future demand forecasts. If our inventory on-hand is in excess of our future demand forecast, the excess amounts are written-off.
+We also review our inventory to determine whether its carrying value exceeds the net amount realizable upon the ultimate sale of the inventory. 
+This requires us to determine the estimated selling price of our vehicles less the estimated cost to convert the inventory on-hand into a finished product. 
+Once inventory is written-down, a new, lower cost basis for that inventory is established and subsequent changes in facts and circumstances do not 
+result in the restoration or increase in that newly established cost basis.
+Should our estimates of future selling prices or production costs change, additional and potentially material write-downs may be required. A 
+small change in our estimates may result in a material charge to our reported financial results.
+35

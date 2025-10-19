@@ -1,0 +1,61 @@
+ 
+ 
+38 
+ 
+in euro thousand 
+Nominal
+amount
+2022
+Fair 
+value 
+2022 
+Nominal
+amount
+2021
+Fair
+value
+2021
+ 
+EUR 
+91,782,101
+(1,268,082) 
+56,590,406
+354,844
+ 
+The Company applies a value at risk-approach for internal reporting purposes and to control the frequency, extent, and 
+size of possible losses in such a way as to provide the minimum surprise. The approach to value at risk is based on a 
+modern historical simulation, in which the potential future fair value losses of the interest rate portfolios are compared 
+across the BMW Group with probable amounts measured on the basis of a holding period of 250 days and a confidence 
+level of 99.98%. Due to the aggregation of these results, a risk reduction effect due to correlations between the various 
+portfolios is accomplished.  
+The Company implemented the Financial Strategy of the BMW Group. The objective of interest rate risk neutrality is 
+accomplished when interest rate gaps are managed in a manner that the economic value of the portfolio of financial 
+instruments is immunised to a considerable degree against changes in interest rates. The Company monitors its interest 
+rate risk exposure continuously and prepares a monthly report submitted to the BMW Group treasury department. A 
+primary risk measure when judging the interest rate exposure of the Company is the present value of a basis point change 
+of the portfolio. This concept indicates the impact on profit and loss, representing the sum of discounted cash flows of the 
+financial instruments, by assuming a parallel shift of the interest rate curve of one basis point. Looking at this primary risk 
+measure, the interest rate risk of a shift of one basis point on 31 December 2022 was euro 95,159 negative (2021: euro 
+97,746 positive). 
+ 
+In view of the plans to reform and replace certain benchmark interest rates, the timing and exact nature of these changes 
+is currently subject to uncertainty. Across the BMW Group, a considerable number of contracts are directly affected by 
+the benchmark interest rates reform. Hedging relationships entered into by the BMW Group are mainly based on 
+EURIBOR benchmark interest rates, which are designated as hedged risks in fair value hedging relationships. The 
+hedging relationships affected are subject to uncertainty with respect to the identifiability of the designated benchmark 
+interest rates. The transition to the newly created or revised benchmark rates is being managed and monitored as part of 
+a multidisciplinary project. The conversion project will involve making changes to systems, processes, risk and valuation 
+models, as well as dealing with the associated accounting implications. The uncertainty arising from the benchmark 
+interest rate reform is likely to continue to exist up to the end of 2023. 
+Currency risk  
+Currency risk or exchange rate risk refers to potential changes of value in financial assets, liabilities or derivatives in 
+response to fluctuations in exchange rates. Changes in exchange rates can have adverse effects on the financial position 
+and operating result of the Company. In order to mitigate the impact of currency risk arising from operational, financial 
+and investment activities, the Company continually assesses its exposure to this risk. Currency risk is managed and 
+hedged through the use of derivative instruments, such as forward contracts and cross currency swaps. The economic 
+relationship between the hedged item and the hedging instrument is based essentially on the fact that they are 
+denominated in the same currency, same amount and have the same maturities. The Company has minor unhedged 
+foreign currency debt positions. These positions are causing the exchange rate result displayed in the profit and loss 
+account as explained in Note 3. 
+ 
+ 

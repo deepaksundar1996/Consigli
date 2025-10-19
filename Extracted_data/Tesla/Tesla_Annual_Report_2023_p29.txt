@@ -1,0 +1,39 @@
+Energy Generation and Storage Segment
+Energy Generation and Storage Sales
+Energy generation and storage sales revenue consists of the sale of solar energy systems and energy storage systems to residential, small
+commercial, large commercial and utility grade customers. Sales of solar energy systems to residential and small scale commercial customers consist of
+the engineering, design and installation of the system. Residential and small scale commercial customers pay the full purchase price of the solar energy
+system upfront. Revenue for the design and installation obligation is recognized when control transfers, which is when we install a solar energy system
+and the system passes inspection by the utility or the authority having jurisdiction. Sales of energy storage systems to residential and small scale
+commercial customers consist of the installation of the energy storage system and revenue is recognized when control transfers, which is when the
+product has been delivered or, if we are performing installation, when installed and commissioned. Payment for such storage systems is made upon
+invoice or in accordance with payment terms customary to the business.
+For large commercial and utility grade energy storage system sales which consist of the engineering, design and installation of the system,
+customers make milestone payments that are consistent with contract-specific phases of a project. Revenue from such contracts is recognized over time
+using the percentage of completion method based on cost incurred as a percentage of total estimated contract costs for energy storage system sales.
+In instances where there are multiple performance obligations in a single contract, we allocate the consideration to the various obligations in the
+contract based on the relative standalone selling price method. Standalone selling prices are estimated based on estimated costs plus margin or by using
+market data for comparable products. Costs to obtain a contract relate mainly to commissions paid to our sales personnel related to the sale of energy
+storage systems. As our contract costs related to energy storage system sales are typically fulfilled within one year, the costs to obtain a contract are
+expensed as incurred.
+As part of our energy storage system contracts, we may provide the customer with performance guarantees that warrant that the underlying system
+will meet or exceed the minimum energy performance requirements specified in the contract. If an energy storage system does not meet the
+performance guarantee requirements, we may be required to pay liquidated damages. Other forms of variable consideration related to our large
+commercial and utility grade energy storage system contracts include variable customer payments that will be made based on our energy market
+participation activities. Such guarantees and variable customer payments represent a form of variable consideration and are estimated at contract
+inception at their most likely amount and updated at the end of each reporting period as additional performance data becomes available. Such estimates
+are included in the transaction price only to the extent that it is probable a significant reversal of revenue will not occur.
+We record as deferred revenue any non-refundable amounts that are collected from customers related to fees charged for prepayments, which is
+recognized as revenue ratably over the respective customer contract term. As of December 31, 2023 and 2022, deferred revenue related to such
+customer payments amounted to $1.60 billion and $863 million, respectively, mainly due to contractual payment terms. Revenue recognized from the
+deferred revenue balance as of December 31, 2022 and 2021 was $571 million and $171 million for the years ended December 31, 2023 and 2022,
+respectively. We have elected the practical expedient to omit disclosure of the amount of the transaction price allocated to remaining performance
+obligations for energy generation and storage sales with an original expected contract length of one year or less and the amount that we have the right to
+invoice when that amount corresponds directly with the value of the performance to date. As of December 31, 2023, total transaction price allocated to
+performance obligations that were unsatisfied or partially unsatisfied for contracts with an original expected length of more than one year was $3.43
+billion. Of this amount, we expect to recognize $1.05 billion in the next 12 months and the rest over the remaining performance obligation period.
+We have been providing loans for financing our energy generation products in volume since fiscal year 2022. As of December 31, 2023 and 2022,
+we have recorded net financing receivables on the consolidated balance sheets, of which $31 million and $24 million, respectively, is recorded within
+Accounts receivable, net, for the current portion and $578 million and $387 million, respectively, is recorded within Other non-current assets for the long-
+term portion.
+58

@@ -1,0 +1,57 @@
+The following table presents the reconciliation of basic to diluted weighted average shares used in computing net income per share of common
+stock attributable to common stockholders (in millions):
+Year Ended December 31,
+2023
+2022
+2021
+Weighted average shares used in computing net income per share of common stock,
+basic
+3,174
+3,130
+2,959
+Add:
+Stock-based awards
+298
+310
+292
+Convertible senior notes
+2
+3
+29
+Warrants
+11
+32
+106
+Weighted average shares used in computing net income per share of common stock,
+diluted
+3,485
+3,475
+3,386
+The following table presents the potentially dilutive shares that were excluded from the computation of diluted net income per share of common
+stock attributable to common stockholders, because their effect was anti-dilutive (in millions):
+Year Ended December 31,
+2023
+2022
+2021
+Stock-based awards
+12
+4
+1
+Business Combinations
+We account for business acquisitions under ASC 805, Business Combinations. The total purchase consideration for an acquisition is measured as the
+fair value of the assets given, equity instruments issued and liabilities assumed at the acquisition date. Costs that are directly attributable to the
+acquisition are expensed as incurred. Identifiable assets (including intangible assets), liabilities assumed (including contingent liabilities) and
+noncontrolling interests in an acquisition are measured initially at their fair values at the acquisition date. We recognize goodwill if the fair value of the
+total purchase consideration and any noncontrolling interests is in excess of the net fair value of the identifiable assets acquired and the liabilities
+assumed. We recognize a bargain purchase gain within Other income (expense), net, in the consolidated statement of operations if the net fair value of
+the identifiable assets acquired and the liabilities assumed is in excess of the fair value of the total purchase consideration and any noncontrolling
+interests. We include the results of operations of the acquired business in the consolidated financial statements beginning on the acquisition date.
+Cash and Cash Equivalents
+All highly liquid investments with an original maturity of three months or less at the date of purchase are considered cash equivalents. Our cash
+equivalents are primarily comprised of U.S. government securities, money market funds and commercial paper.
+Restricted Cash
+We maintain certain cash balances restricted as to withdrawal or use. Our restricted cash is comprised primarily of cash held to service certain
+payments under various secured debt facilities. In addition, restricted cash includes cash held as collateral for sales to lease partners with a resale value
+guarantee, letters of credit, real estate leases and deposits held for our insurance services. We record restricted cash as other assets in the consolidated
+balance sheets and determine current or non-current classification based on the expected duration of the restriction.
+62

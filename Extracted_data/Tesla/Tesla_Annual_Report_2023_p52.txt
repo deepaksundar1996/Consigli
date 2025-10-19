@@ -1,0 +1,129 @@
+The following table summarizes our stock option and RSU activity for the year ended December 31, 2023:
+Stock Options
+RSUs
+Number of
+Options
+(in thousands)
+Weighted-
+Average
+Exercise
+Price
+Weighted-
+Average
+Remaining
+Contractual
+Life (years)
+Aggregate
+Intrinsic
+Value
+(in billions)
+Number
+of RSUs
+(in thousands)
+Weighted-
+Average
+Grant
+Date Fair
+Value
+Beginning of period
+343,564
+$
+30.65 
+21,333
+$
+162.32 
+Granted
+9,521
+$
+226.50 
+11,743
+$
+228.33 
+Exercised or released
+(7,626)
+$
+43.07 
+(11,085)
+$
+116.47 
+Cancelled
+(1,438)
+$
+194.23 
+(2,903)
+$
+192.22 
+End of period
+344,021
+$
+35.11 
+4.31
+$
+73.57 
+19,088
+$
+225.01 
+Vested and expected to vest, December 31, 2023
+340,884
+$
+33.38 
+4.27
+$
+73.45 
+18,446
+$
+225.76 
+Exercisable and vested, December 31, 2023
+329,124
+$
+27.07 
+4.11
+$
+72.90 
+The weighted-average grant date fair value of RSUs granted in the years ended December 31, 2023, 2022 and 2021 was $228.33, $239.85 and
+$261.33, respectively. The aggregate release date fair value of RSUs in the years ended December 31, 2023, 2022 and 2021 was $2.50 billion, $4.32
+billion and $5.70 billion, respectively.
+The aggregate intrinsic value of options exercised in the years ended December 31, 2023, 2022, and 2021 was $1.33 billion, $1.90 billion and
+$26.88 billion, respectively. During the year ended December 31, 2021, our CEO exercised all of the remaining vested options from the 2012 CEO
+Performance Award, which amounted to an intrinsic value of $23.45 billion.
+ESPP
+Our employees are eligible to purchase our common stock through payroll deductions of up to 15% of their eligible compensation, subject to any
+plan limitations. The purchase price would be 85% of the lower of the fair market value on the first and last trading days of each six-month offering
+period. During the years ended December 31, 2023, 2022 and 2021, under the ESPP we issued 2.1 million, 1.4 million and 1.5 million shares, respectively.
+As of December 31, 2023, there were 97.8 million shares available for issuance under the ESPP.
+Fair Value Assumptions
+We use the fair value method in recognizing stock-based compensation expense. Under the fair value method, we estimate the fair value of each
+stock option award with service or service and performance conditions and the ESPP on the grant date generally using the Black-Scholes option pricing
+model. The weighted-average assumptions used in the Black-Scholes model for stock options are as follows:
+Year Ended December 31,
+2023
+2022
+2021
+Risk-free interest rate
+3.90 %
+3.11 %
+0.66 %
+Expected term (in years)
+4.5
+4.1
+4.3
+Expected volatility
+63 %
+63 %
+59 %
+Dividend yield
+0.0 %
+0.0 %
+0.0 %
+Grant date fair value per share
+$
+121.62 
+$
+114.51 
+$
+128.02 
+The fair value of RSUs with service or service and performance conditions is measured on the grant date based on the closing fair market value of
+our common stock. The risk-free interest rate is based on the U.S. Treasury yield for zero-coupon U.S. Treasury notes with maturities approximating each
+grant’s expected life. We use our historical data in estimating the expected term of our employee grants. The expected volatility is based on the average
+of the implied volatility of publicly traded options for our common stock and the historical volatility of our common stock.
+81

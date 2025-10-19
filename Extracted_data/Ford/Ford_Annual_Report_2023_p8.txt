@@ -1,0 +1,50 @@
+CORPORATE OTHER
+Corporate Other primarily includes corporate governance expenses, past service pension and other postretirement 
+employee benefits (“OPEB”) income and expense, interest income (excluding Ford Credit interest income and interest 
+earned on our extended service contract portfolio) and gains and losses from our cash, cash equivalents, and marketable 
+securities (excluding gains and losses on investments in equity securities), and foreign exchange derivatives gains and 
+losses associated with intercompany lending.  Corporate governance expenses are primarily administrative, delivering 
+benefit on behalf of the global enterprise, that are not allocated to operating segments.  These include expenses related to 
+setting and directing global policy, providing oversight and stewardship, and promoting the Company’s interests.  
+INTEREST ON DEBT
+Interest on Debt consists of interest expense on Company debt excluding Ford Credit.
+GOVERNMENTAL STANDARDS
+Many governmental standards and regulations relating to safety, fuel economy, air pollution emissions control, noise 
+control, vehicle recycling, substances of concern, vehicle damage, and theft prevention are applicable to new motor 
+vehicles, engines, and equipment.  In addition, manufacturing and other automotive assembly facilities are subject to 
+stringent standards regulating air emissions, water discharges, and the handling and disposal of hazardous substances.  
+The most significant of the standards and regulations affecting us are discussed below:
+U.S. Vehicle Emissions Standards and Fuel Economy
+Federal and California Emissions Standards.  Both the U.S. Environmental Protection Agency (“EPA”) and the 
+California Air Resources Board (“CARB”) have established motor vehicle tailpipe and evaporative emissions standards 
+that become increasingly stringent over time.  In addition to regulating emissions of certain pollutants for which EPA has 
+adopted ambient health-based standards, EPA and CARB also regulate greenhouse gas (“GHG”) emissions from 
+vehicles.  As of December 31, 2023, seventeen states (referenced as “opt-in” states) have adopted CARB’s light-duty 
+emissions standards, and nine opt-in states have adopted California’s heavy-duty standards. The list of opt-in states 
+changes over time, based on the legislative and regulatory actions by each individual state.  Both federal and California 
+regulations also require motor vehicles and motor vehicle engines to be equipped with on-board diagnostic (“OBD”) 
+systems that monitor emission-related systems and components.  Light- and medium-duty vehicles and heavy-duty 
+engines or vehicles must be certified by EPA prior to sale in the United States and by CARB prior to sale in California and 
+the relevant opt-in states.  Canada accepts EPA certification.  Compliance with emissions standards, OBD requirements, 
+and related regulations can be challenging and can drive increased product development costs, higher retail prices, 
+warranty costs, and vehicle recalls.
+For light- and medium-duty passenger cars and light trucks, EPA promulgated a rule in 2021 establishing GHG 
+standards applicable from model years 2023 through 2026.  This rule reversed a rollback of GHG standards that EPA had 
+previously promulgated in 2020.  The 2021 rule is the subject of a pending legal challenge, with a court decision expected 
+in 2024.  In 2023, EPA proposed more stringent standards regulating GHG emissions and criteria pollutants—with other 
+updates to durability, warranty, and OBD requirements—for light- and medium-duty vehicles that would phase in from 
+model years 2027 through 2032.  These standards are expected to be finalized in the first half of 2024.  The new 
+regulations are expected to be substantially more stringent than current standards, and are intended to drive a significant 
+increase in electric vehicle sales mix along with emissions reductions from internal combustion vehicles.  The EPA rules 
+are therefore expected to impose increased challenges and costs for light-duty vehicle manufacturers, including Ford.  
+In 2019, EPA revoked California’s authority to set and enforce its own vehicle GHG standards that apply through 
+model year 2025, together with the authority of the opt-in states to implement California’s standards.  During this time, 
+Ford reached an agreement with California on a set of terms for an alternative framework in which Ford committed to 
+meet a designated set of standards on a national basis for model years 2021 through 2026 that were more stringent than 
+the then-rolled back federal standards in lieu of the California regulatory program.  This framework enabled Ford to 
+continue its product planning on a nationwide basis.  EPA’s 2021 rule established GHG standards that are more stringent 
+than this California framework agreement.  Further, in 2022, EPA reversed the 2019 revocation of California’s authority to 
+set and enforce its own vehicle GHG standards.  That reversal is also the subject of a legal challenge, with a court 
+decision expected in 2024.
+Item 1.  Business (Continued) 
+8

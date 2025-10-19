@@ -1,0 +1,53 @@
+Elsewhere, there is a mix of regulations and processes based on U.S. and EU standards.  Not all countries have 
+adopted appropriate fuel quality standards to accompany the stringent emission standards adopted.  This could lead to 
+compliance problems, particularly if OBD or in-use surveillance requirements are implemented.
+Global Developments.  Vehicle emissions regulators continue to focus on the use of “defeat devices.”  Defeat devices 
+are elements of design (typically embedded in software) that improperly cause the emission control system to function 
+less effectively during normal on-road driving than during an official laboratory emissions test, without justification.  They 
+are prohibited by law in many jurisdictions, and we do not use defeat devices in our vehicles.
+Regulators around the world continue to scrutinize automakers’ emission testing, which has led to a number of defeat 
+device settlements by various manufacturers.  EPA is carrying out additional non-standard tests as part of its vehicle 
+certification program.  CARB has also been conducting extensive non-standard emission tests, which in some cases have 
+resulted in certification delays for diesel vehicles.  In the past, several European countries have conducted non-standard 
+emission tests and published the results, and, in some cases, this supplemental testing has triggered investigations of 
+manufacturers for possible defeat devices.  Testing is expected to continue on an ongoing basis.  In addition, plaintiffs’ 
+attorneys are pursuing consumer class action lawsuits based on alleged excessive emissions from cars and trucks, which 
+could, in turn, prompt further investigations by regulators.
+European GHG Requirements.  The European Union regulates passenger car and light commercial vehicle CO2 
+emissions using sliding scales with different CO2 targets for each manufacturer based on the respective average vehicle 
+weight for its fleet of vehicles first registered in a calendar year, with separate targets for passenger cars and light 
+commercial vehicles.  A penalty system applies to manufacturers failing to meet the individual CO2 targets.  Pooling 
+agreements between manufacturers to utilize credits are possible under certain conditions, and we have entered into such 
+pooling agreements in order to comply with fuel economy regulations without paying a penalty and to enable other 
+manufacturers to benefit from our positive CO2 performance.  For “multi-stage vehicles” (e.g., Ford’s Transit chassis cabs), 
+the base manufacturer (e.g., Ford) is fully responsible for the CO2 performance of the final up-fitted vehicles.  The initial 
+target levels get significantly more stringent every five years (2025, 2030, and 2035, after which all new light-duty vehicles 
+must be zero emission), requiring significant investments in propulsion technologies and extensive fleet management to 
+enable low CO2 emissions for our fleet.  EU heavy-duty CO2 regulations are being finalized and will also limit CO2 fleet 
+performance, with slightly different requirements.  The United Kingdom and Switzerland have introduced similar rules for 
+light-duty vehicles, and the United Kingdom has adopted ZEV mandates as well as CO2 fleet limits for non-ZEV vehicles 
+starting in 2024.
+The EU Commission is investigating the introduction of Real Driving CO2 and Life Cycle Assessment elements, and 
+heavy-duty vehicles are addressed in separate regulations with analogous requirements and challenges.  As discussed 
+above, the EU Commission has announced a “Green Deal” with more stringent requirements for CO2 emissions (including 
+stricter CO2 fleet regulations) and other regulated emissions and include recycling and substance restrictions.  While the 
+EU Commission targets net climate neutrality by 2050 and an ambitious 2030 interim target (a 55% CO2 reduction across 
+all industries compared to 1990), several countries, such as Germany, have adopted stricter interim targets and earlier net 
+climate neutrality targets.
+Ford also faces the risk of advance premium payments for both passenger cars and light commercial vehicles in all 
+European markets due to, for example, unexpected market fluctuations and shorter lead times impacting average fleet 
+performance.
+The United Nations developed a technical regulation for passenger car emissions and CO2.  This world light-duty test 
+procedure (“WLTP”) is focused primarily on better aligning laboratory CO2 and fuel consumption figures with customer-
+reported figures.  The introduction of WLTP in Europe started in September 2017 and requires updates to CO2 labeling, 
+thereby impacting taxes in countries with a CO2 tax scheme as well as CO2 fleet regulations for passenger cars and light 
+commercial vehicles.  Costs associated with new or incremental testing for WLTP are significant.
+Some European countries have implemented or are considering other initiatives for reducing CO2 vehicle emissions, 
+including fiscal measures and CO2 labeling to address country specific targets associated with the Paris Accord.  For 
+example, the United Kingdom, France, Germany, Spain, Portugal, and the Netherlands, among others, have introduced 
+taxation based on CO2 emissions.  The EU CO2 requirements are likely to trigger further measures.  In addition, delayed 
+vehicle launches and supply shortages, as well as an insufficient charging infrastructure and lower demand for ZEV and 
+low CO2 emission vehicles as certain electric vehicle incentives are reduced or for other reasons, can trigger compliance 
+risks in all European markets.
+Item 1.  Business (Continued) 
+11

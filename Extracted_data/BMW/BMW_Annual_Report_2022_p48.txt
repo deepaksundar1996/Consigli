@@ -1,0 +1,84 @@
+ 
+ 
+48 
+ 
+We discussed with members of the board of directors and the supervisory board whether they are aware of any actual 
+or suspected fraud throughout the audit cycle. This did not result in signals of actual or suspected fraud that may lead to 
+a material misstatement. 
+  
+As part of our process of identifying fraud risks, we evaluated fraud risk factors with respect to financial reporting fraud, 
+misappropriation of assets and bribery and corruption. We evaluated whether these factors indicate that a risk of 
+material misstatement due to fraud is present. 
+ 
+We identified the following fraud risk and performed the following specific procedures: 
+ 
+Identified fraud risk 
+ Audit work and observations 
+ 
+ 
+The risk of management override of control 
+The board of directors is in a unique position to 
+perpetrate fraud because of the board of directors’ ability 
+to manipulate accounting records and prepare fraudulent 
+financial statements by overriding controls that otherwise 
+appear to be operating effectively. 
+That is why, in all our audits, we pay attention to the 
+risk of management override of controls in: 
+• 
+The appropriateness of journal 
+entries and other adjustments made in the 
+preparation of the financial statements. 
+• 
+Estimates. 
+• 
+Significant transactions, if any, outside the 
+normal course of business for the entity. 
+ 
+We pay particular attention to tendencies due to 
+possible interests of the board of directors.. 
+ We evaluated the design and implementation of the 
+internal control measures, i.e., authorisation of payments, 
+that are intended to mitigate the risk of management 
+override of control and to the extent relevant for our audit 
+tested the effectiveness of these controls. Furthermore, we 
+evaluated the design and implementation of the controls in 
+the processes for generating and processing journal 
+entries and making of estimates. 
+We performed our audit procedures substantive based 
+and relied on internal controls. 
+We have selected journal entries based on risk criteria 
+and performed specific audit procedures on these, also 
+paying attention to significant transactions outside the 
+normal business operations. 
+We also performed specific audit procedures related to 
+important estimates of the board of directors, including the 
+valuation of loans issued to group companies and the 
+valuation of derivatives. 
+We refer to the section ‘Key audit matters’ for the audit 
+procedures performed. We specifically paid attention to the 
+inherent risk of bias of the board of directors in estimates. 
+We did not identify any significant transactions outside 
+the normal course of business. 
+Our audit procedures did not lead to specific indications 
+of fraud or suspicions of fraud with respect to management 
+override of violations of the internal controls. 
+ 
+We incorporated an element of unpredictability in our audit. During the audit, we remained alert to indications of fraud. 
+We also considered the outcome of our other audit procedures and evaluated whether any findings were indicative of 
+fraud or non-compliance of laws and regulations. Whenever we identify any indications of fraud, we re-evaluate our 
+fraud risk assessment and its impact on our audit procedures. 
+ 
+Audit approach going concern 
+As disclosed in section ‘Basis of measurement’ on page 15 of the financial statements, the board of directors performed 
+their assessment of the entity’s ability to continue as a going concern for at least 12 months from the date of preparation 
+of the financial statements and has not identified events or conditions that may cast significant doubt on the entity’s 
+ability to continue as a going concern (hereafter: going-concern risks). 
+  
+Our procedures to evaluate the board of directors’ going-concern assessment included, amongst others: 
+• 
+Considering whether the board of directors’ going-concern assessment includes all relevant information of 
+which we are aware as a result of our audit by inquiring with the board of directors regarding the board of 
+directors’ most important assumptions underlying its going-concern assessment. 
+• 
+Evaluating the financial position of the Company, the counterparties of loans to group companies (including the 
+financial position of the guarantor to the bonds issued on capital markets) and their ability to repay the notional 

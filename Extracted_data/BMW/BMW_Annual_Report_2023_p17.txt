@@ -1,0 +1,105 @@
+17
+values is disclosed in the notes specific to that asset 
+or liability.
+Offsetting of financial assets and liabilities
+Financial assets and liabilities are offset and the net 
+amount is presented in the statement of financial 
+position when, and only when, the Company has a 
+legal right to offset the amounts and intends either 
+to settle on a net basis or to realise the asset and 
+settle the liability simultaneously. Fair value, which is 
+determined for disclosure purposes, is calculated 
+based on the present value of future principal and 
+interest cash flows, discounted at the market rate of 
+interest at the reporting date.
+Non-derivative financial assets
+The Company initially recognises financial assets 
+at fair value on the date that they are originated. 
+The Company derecognises a financial asset when 
+the contractual rights to the cash flows from the 
+asset expire, or it transfers the rights to receive the 
+contractual cash flows on the financial asset in a 
+transaction in which substantially all the risks and 
+rewards of ownership of the financial asset are 
+transferred. Any interest in transferred financial 
+assets that is created or retained by the Company 
+is recognised as a separate asset or liability.
+Financial assets at amortized cost
+Financial assets are classified as “at amortised cost” 
+if the following two conditions are both met:
+1)	 the financial asset is held within a business model 
+whose objective is to hold financial assets in order 
+to collect contractual cash flows, and
+2)	 the contractual terms of the financial asset gener-
+ate cash flows that are solely payments of principal 
+and interest on the principal amount outstanding
+Assets at amortised costs comprise receivables from 
+BMW group companies, Other receivables, and Cash 
+and cash equivalents. The fair value, which is deter-
+mined for disclosure purposes, is calculated based 
+on the present value of future principal and interest 
+cash flows, discounted at the market rate of interest 
+and relevant credit spreads at the reporting date. 
+Cash and cash equivalents comprise cash bal-
+ances and call deposits with original maturities of 
+three months or less. 
+Non-derivative financial liabilities
+The Company initially recognises debt securities 
+issued on the date that they are originated. All other 
+financial liabilities are recognised initially on the trade 
+date at which the Company becomes a party to the 
+contractual provisions of the instrument. 
+The Company has the following non-derivative 
+financial liabilities: debt securities, loans due to banks, 
+loans due to BMW Group companies and Other 
+liabilities. Such financial liabilities are recognised 
+initially at fair value plus any directly attributable 
+transaction costs. Subsequent to initial recognition 
+these financial liabilities are measured at amortised 
+cost using the effective interest method.
+The determination of the fair value of the non-
+derivative financial instruments which are allocated 
+to level 1 are based on quoted prices in an active 
+market. The fair value of non-derivative financial in-
+struments classified at level 2 are determined using 
+a measurement model, which takes the Group’s 
+own default risk and that of counterparties into ac-
+count in the form of credit default swap (CDS) con-
+tracts which have matching terms and which can be 
+observed on the market.
+Derivative financial instruments and hedging 
+activities
+Derivative financial instruments are used within the 
+Company for hedging purposes. The Company holds 
+derivative financial instruments to hedge its foreign 
+currency and interest rate risk exposures. All derivative 
+financial instruments are measured at fair value. Fair 
+values are determined on the basis of valuation mod-
+els (discounted cash flow models). The observable 
+market price, tenor and currency basis spreads are 
+taken into account in the measurement of derivative 
+financial instruments. Furthermore, the Company’s 
+own credit risk and that of counterparties is taken into 
+account based on credit default swap values. Interest 
+rate and currency swaps are valued by using discounted 
+cash flow models. The changes in the fair values of 
+these contracts are reported in the income statement 
+(in Result from financial transactions). 
+The Company applies the option to recognise 
+credit risks arising from the fair values of a group of 
+derivative financial assets and liabilities on the basis of 
+their total net amount. Portfolio-based valuation 
+adjustments (credit valuation adjustments and debit 
+valuation adjustments) to the individual derivative 
+financial assets and financial liabilities are allocated 
+using the relative fair value approach (net method).
+Forward foreign exchange contracts are valued 
+by using discounted cash flow models. Changes in 
+fair value are calculated by comparing this with the 
+original amount calculated by using the contract for-
+ward rate prevailing at the beginning of the contract. 
+Derivatives are recognised initially at fair value; 
+attributable transaction costs are recognised in profit 
+or loss as incurred. Subsequent to initial recognition, 
+derivatives are measured at fair value, and changes 
+therein are accounted for as described below.

@@ -1,0 +1,77 @@
+The following table summarizes the fair value of our investments by stated contractual maturities as of December 31, 2023 (in millions):
+Due in 1 year or less
+$
+12,374 
+Due in 1 year through 5 years
+297 
+Due in 5 years through 10 years
+25 
+Total
+$
+12,696 
+Disclosure of Fair Values
+Our financial instruments that are not re-measured at fair value include accounts receivable, financing receivables, other receivables, digital assets,
+accounts payable, accrued liabilities, customer deposits and debt. The carrying values of these financial instruments materially approximate their fair
+values, other than our 2.00% Convertible Senior Notes due in 2024 (“2024 Notes”) and digital assets.
+We estimate the fair value of the 2024 Notes using commonly accepted valuation methodologies and market-based risk measurements that are
+indirectly observable, such as credit risk (Level II). In addition, we estimate the fair values of our digital assets based on quoted prices in active markets
+(Level I). The following table presents the estimated fair values and the carrying values (in millions):
+ 
+December 31, 2023
+December 31, 2022
+ 
+Carrying Value
+Fair Value
+Carrying Value
+Fair Value
+2024 Notes
+$
+37 
+$
+443 
+$
+37 
+$
+223 
+Digital assets, net
+$
+184 
+$
+487 
+$
+184 
+$
+191 
+Note 6 – Inventory
+Our inventory consisted of the following (in millions):
+ 
+December 31,
+2023
+December 31,
+2022
+Raw materials
+$
+5,390 
+$
+6,137 
+Work in process
+2,016 
+2,385 
+Finished goods (1)
+5,049 
+3,475 
+Service parts
+1,171 
+842 
+Total
+$
+13,626 
+$
+12,839 
+(1)
+Finished goods inventory includes products in transit to fulfill customer orders, new vehicles available for sale, used vehicles and energy products
+available for sale.
+We write-down inventory for any excess or obsolete inventories or when we believe that the net realizable value of inventories is less than the
+carrying value. During the years ended December 31, 2023, 2022 and 2021 we recorded write-downs of $233 million, $144 million and $106 million,
+respectively, in Cost of revenues in the consolidated statements of operations.
+72

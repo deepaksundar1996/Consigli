@@ -1,0 +1,166 @@
+10
+	 04	 Annual Management Report
+	 08	 Report of the Supervisory Board
+	 10	 Financial statements
+	 10	 Income Statement and Statement 
+of comprehensive ­income for the 
+year ended 31 December 2023
+	 11	 Balance Sheet at 31 December 
+2023
+	 12	 Cash Flow Statement for the year 
+ended 31 December 2023
+	 13	 Statement of Changes in Equity
+	 14	 Notes to the Financial Statements
+	 15	   1.	Significant accounting policies
+	 19	   2.	Interest income and expense
+	 20	   3.	Other financial income and 
+­expenses
+	 20	   4.	Reversal of impairment / (impair-
+ment loss) on financial 
+­receivables
+	 20	   5.	Result from financial 
+­transactions
+	 21	   6.	Miscellaneous income & 
+­expenses
+	 22	   7.	Taxes
+	 22	   8.	Remuneration of Board of 
+­Directors
+	 23	   9.	Receivables from BMW Group 
+companies
+	 24	 10.	Other receivables
+	 24	 11.	Cash and cash equivalents
+	 24	 12.	.Equity
+	 25	 13.	Debt securities
+	 27	 14.	Loans due to banks
+	 27	 15.	Liabilities due to BMW Group 
+companies
+	 28	 16.	Movement schedule liabilities
+	 28	 17.	Deferred tax liability
+	 28	 18.	Financial instruments
+	 34	 19.	Risk management
+	 40	 20.	Related parties
+	 41	 21.	Subsequent events
+	 42	 Other information
+	 42	 Independent auditor’s report
+	 42	 Statutory rules as to appropriation 
+of result
+	 44	 Declaration by the Supervisory 
+Board
+	 45	 Independent auditor’s report
+BMW Finance N.V.
+Financial statements
+Income Statement and Statement of comprehensive income
+For the year ended 31 December 2023
+ 
+in euro thousand	
+Note	
+2023	
+2022
+Interest income BMW Group companies	
+	
+1,537,821	
+739,839
+Interest income third parties	
+	
+427,471	
+182,557
+Interest related income	
+	
+–	
+65,935
+Interest and interest related income	
+[2]	
+1,965,292	
+988,331
+	
+	
+	
+		
+Interest expenses BMW Group companies	
+	
+(605,075)	
+(130,131)
+Interest expenses third parties	
+	
+(1,312,227)	
+(831,443)
+Interest related expenses	
+	
+(21,813)	
+–
+Interest expenses	
+[2]	
+(1,939,115)	
+(961,574)
+	
+	
+	
+		
+Interest margin	
+[2]	
+26,177	
+26,757
+	
+	
+	
+		
+Other financial income and expenses	
+[3]	
+(2,079)	
+(2,486)
+Impairment gain/ (loss) on financial receivables	
+[4]	
+71	
+(4,103)
+Result from financial transactions	
+[5]	
+(528,937)	
+532,260
+Financial result	
+	
+(504,768)	
+552,428
+	
+	
+	
+		
+Miscellaneous income & expenses	
+[6]	
+(2,194)	
+(1,828)
+Income/(loss) before taxation	
+	
+(506,962)	
+550,660
+	
+	
+	
+		
+Taxes	
+[7]	
+112,674	
+(146,657)
+Net income / (loss)	
+	
+(394,288)	
+403,943
+Other comprehensive income:
+Items that can be reclassified to the income statement in the future
+Cost of hedging (net effect after tax)	
+[12]	
+3,004	
+(2,102)
+Total comprehensive income/(loss) for the period	
+	
+(391,284)	
+401,841
+Basic earnings/(loss) per share of common stock in euro	
+	
+	
+	
+From profit for the year	
+[12]	
+(112,654)	
+115,412
+The total comprehensive (expense)/income for the period is attributable to the shareholder of BMW Finance N.V..
+The notes from page 14 to 41 form an integral part to the financial statements.

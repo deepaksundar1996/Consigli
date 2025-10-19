@@ -1,0 +1,52 @@
+Other National Requirements.  The Canadian federal government regulates vehicle GHG emissions under the 
+Canadian Environmental Protection Act.  In October 2014, the Canadian federal government published the final changes 
+to the regulation for light-duty vehicles, which maintain alignment with U.S. EPA vehicle GHG standards for the 2017-2025 
+model years.  The revised U.S. EPA standards were automatically adopted in Canada by reference for the 2022-2025 
+model years; however, Canada also undertook a mid-term evaluation of the standards for the 2022 model year and 
+beyond, which concluded in 2021 and sought to align with the most stringent standards in the United States (federal or 
+state).  When U.S. EPA’s final rule goes into effect, Canada will automatically adopt the new standards by reference to the 
+U.S. Code of Federal Regulations.  However, consultation is now underway for the few standalone elements that are not 
+automatically adopted by reference for the 2023-2025 model years, and these draft amendments are expected in 2022.  
+The heavy-duty vehicle and engine GHG emissions regulations for the 2021 model year and beyond were published in 
+May 2018 and are in line with U.S. requirements, subject to any change in those requirements under the current U.S. 
+presidential administration.  
+China’s Corporate Average Fuel Consumption and New Energy Vehicle (“NEV”) Credit Administrative Rules contain 
+fuel consumption requirements as well as credit mandates for NEV passenger vehicles, i.e., plug-in hybrids, battery 
+electric vehicles, or fuel cell vehicles.  The fuel consumption requirement uses a weight-based approach to establish 
+targets, with year-over-year target reductions. China set a target of 5.0L/100km for the 2020 passenger vehicle industry 
+fuel consumption fleet average, which lowers to 4.0L/100km by 2025 based on the New European Driving Cycle (“NEDC”) 
+system.  The government is projecting a further fuel consumption reduction in 2030 and is targeting 3.2L/100km.  The 
+NEV mandate requires that OEMs generate a specific amount of NEV credits each year, with NEV credits of at least 14%, 
+16%, and 18% of the annual ICE passenger vehicle production or import volume required in 2021, 2022, and 2023, 
+respectively.  Future percentages are currently under consideration.
+As discussed below in Item 1A. Risk Factors under “Ford may need to substantially modify its product plans to comply 
+with safety, emissions, fuel economy, autonomous vehicle, and other regulations,” a production disruption, stop ship, 
+lower than planned market acceptance of our vehicles, or other intervening events may cause us to modify our product 
+plans or, in some cases, purchase credits in order to comply with fuel economy standards. 
+Vehicle Safety
+U.S. Requirements.  The National Traffic and Motor Vehicle Safety Act of 1966 (the “Safety Act”) regulates vehicles 
+and vehicle equipment in two primary ways.  First, the Safety Act prohibits the sale in the United States of any new vehicle 
+or equipment that does not conform to applicable vehicle safety standards established by NHTSA.  Meeting or exceeding 
+many safety standards is costly and has continued to evolve as global compliance and public domain (e.g., New Car 
+Assessment Programs (“NCAPs”), Insurance Institute for Highway Safety (“IIHS”)) requirements continue to evolve, are 
+increasing in demands, and lack harmonization globally.  As we expand our business priorities to include autonomous 
+vehicles and broader mobility products and services, our financial exposure has increased.  Second, the Safety Act 
+requires that defects related to motor vehicle safety be remedied through safety recall campaigns.  A manufacturer is 
+obligated to recall vehicles if it determines the vehicles do not comply with a safety standard.  Should we or NHTSA 
+determine that either a safety defect or noncompliance issue exists with respect to any of our vehicles, the cost of such 
+recall campaigns could be substantial.
+European Requirements.  The EU has established vehicle safety standards and regulations and is likely to adopt 
+additional or more stringent requirements in the future, especially in the areas of access to in-vehicle data and 
+autonomous vehicles.  
+The European General Safety Regulation (“GSR”) introduced UN-ECE regulations, which will be required for the 
+European Type Approval process.  The GSR includes the mandatory introduction of multiple active and passive safety 
+features, including cybersecurity requirements for new vehicle models in 2022 and for all registrations in 2024.  EU 
+regulators also are focusing on active safety features, such as lane departure warning systems, electronic stability control, 
+and automatic brake assist.   
+Other National Requirements.  Globally, governments generally have been adopting UN-ECE based regulations with 
+minor variations to address local concerns.  Any difference between North American and UN-ECE based regulations can 
+add complexity and costs to the development of global platform vehicles, and we continue to support efforts to harmonize 
+regulations to reduce vehicle design complexity while providing a common level of safety performance; several on-going 
+bilateral negotiations on free trade can potentially contribute to this goal.
+Item 1.  Business (Continued) 
+11

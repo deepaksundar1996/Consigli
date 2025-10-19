@@ -1,0 +1,244 @@
+38
+in thousand (all local currency)	
+Non derivative	
+Non derivative	
+Derivative financial	
+Net  
+	
+financial assets	
+financial liabilities	
+instruments	
+exposure
+AUD	
+1,373,854	
+(273,000)	
+(1,100,854)	
+–	
+CAD	
+–	
+–	
+–	
+–	
+CHF	
+1,227,696	
+–	
+(1,227,696)	
+–	
+CNH	
+500,000	
+–	
+(500,000)	
+–	
+CNY	
+9,383,902	
+(9,500,173)	
+–	
+(116,271)	
+CZK	
+12,259,261	
+–	
+(12,259,261)	
+–	
+DKK	
+3,619,503	
+–	
+(3,619,503)	
+–	
+GBP	
+5,812,769	
+–	
+(5,812,769)	
+–	
+HKD	
+279,000	
+(1,224,000)	
+945,000	
+–	
+HUF	
+21,781,641	
+–	
+(21,781,641)	
+–	
+INR	
+900,000	
+–	
+(900,000)	
+–	
+JPY	
+144,147,104	
+–	
+(144,147,104)	
+–	
+MXN	
+13,053,382	
+–	
+(13,053,383)	
+(1)
+NOK	
+4,088,803	
+–	
+(4,088,803)	
+–	
+NZD	
+266,587	
+–	
+(266,587)	
+–	
+PLN	
+6,686,121	
+–	
+(6,686,121)	
+–	
+RUB	
+–	
+–	
+–	
+–	
+SEK	
+10,434,323	
+–	
+(10,434,323)	
+–	
+USD	
+254,380	
+(1,000,000)	
+745,620	
+–	
+ZAR	
+25,860,615	
+–	
+(25,860,615)	
+–	
+The sensitivity of the Company’s results to changes in 
+­foreign currencies against the functional currency shows:
+	
+	
+	
+in thousand	
+Net exposure in thousand	
+Effects on result of a 10% rise in the	
+Effects on result of a 10% decrease in the 
+(all local currency)	
+euro equivalent	
+euro against the respective currency	
+euro against the respective currency 
+	
+	
+(in euro thousand)	
+(in euro thousand)
+AUD	
+–	
+	
+CAD	
+–	
+–	
+CHF	
+–	
+–	
+CNH	
+–	
+–	
+CNY	
+(14,785)	
+1,344	
+(1,643)
+CZK	
+–	
+–	
+DKK	
+–	
+–	
+GBP	
+–	
+–	
+HKD	
+–	
+	
+HUF	
+–	
+–	
+INR	
+–	
+–	
+JPY	
+–	
+–	
+MXN	
+–	
+–	
+NOK	
+–	
+–	
+NZD	
+–	
+–	
+PLN	
+–	
+–	
+RUB	
+–	
+–	
+SEK	
+–	
+–	
+USD	
+–	
+	
+ZAR	
+–	
+–	
+This sensitivity analysis assumes that all other 
+­variables, in particular interest rates remain the same. 
+A concentration of currency risk has not been 
+identified.
+The methods and assumptions used in pre­
+paring the sensitivity analysis have not changed 
+­compared to previous year. 
+	 04	 Annual Management Report
+	 08	 Report of the Supervisory Board
+	 10	 Financial statements
+	 10	 Income Statement and Statement 
+of comprehensive ­income for the 
+year ended 31 December 2023
+	 11	 Balance Sheet at 31 December 
+2023
+	 12	 Cash Flow Statement for the year 
+ended 31 December 2023
+	 13	 Statement of Changes in Equity
+	 14	 Notes to the Financial Statements
+	 15	   1.	Significant accounting policies
+	 19	   2.	Interest income and expense
+	 20	   3.	Other financial income and 
+­expenses
+	 20	   4.	Reversal of impairment / (impair-
+ment loss) on financial 
+­receivables
+	 20	   5.	Result from financial 
+­transactions
+	 21	   6.	Miscellaneous income & 
+­expenses
+	 22	   7.	Taxes
+	 22	   8.	Remuneration of Board of 
+­Directors
+	 23	   9.	Receivables from BMW Group 
+companies
+	 24	 10.	Other receivables
+	 24	 11.	Cash and cash equivalents
+	 24	 12.	.Equity
+	 25	 13.	Debt securities
+	 27	 14.	Loans due to banks
+	 27	 15.	Liabilities due to BMW Group 
+companies
+	 28	 16.	Movement schedule liabilities
+	 28	 17.	Deferred tax liability
+	 28	 18.	Financial instruments
+	 34	 19.	Risk management
+	 40	 20.	Related parties
+	 41	 21.	Subsequent events
+	 42	 Other information
+	 42	 Independent auditor’s report
+	 42	 Statutory rules as to appropriation 
+of result
+	 44	 Declaration by the Supervisory 
+Board
+	 45	 Independent auditor’s report

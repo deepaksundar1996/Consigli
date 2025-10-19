@@ -1,0 +1,50 @@
+The impact of government incentives on Ford’s business could be significant, and Ford’s receipt of 
+government incentives could be subject to reduction, termination, or clawback.  We receive economic benefits from 
+national, state, and local governments in various regions of the world in the form of incentives designed to encourage 
+manufacturers to establish, maintain, or increase investment, workforce, or production.  These incentives may take 
+various forms, including grants, loan subsidies, or tax abatements or credits.  The impact of these incentives can be 
+significant in a particular market during a reporting period.  A decrease in, expiration without renewal of, or other cessation 
+or clawback of government incentives for any of our operations, as a result of administrative decision or otherwise, could 
+have a substantial adverse impact on our financial condition or results of operations.  
+For example, until 2021, most of our manufacturing facilities in South America were located in Brazil, where the state 
+or federal governments historically offered significant incentives to manufacturers to encourage capital investment, 
+increase manufacturing production, and create jobs.  As a result, the performance of our South American operations had 
+been impacted favorably by government incentives to a substantial extent.  The federal government in Brazil has levied 
+assessments against us concerning the federal incentives we previously received, and the State of São Paulo has 
+challenged the grant to us of tax incentives by the State of Bahia.  See Note 2 of the Notes to the Financial Statements for 
+discussion of our accounting for government incentives, and “Item 3. Legal Proceedings” for a discussion of tax 
+proceedings in Brazil and the potential requirement for us to post collateral.
+The U.S. Inflation Reduction Act (“IRA”) provides, among other things, financial incentives in the form of tax credits to 
+grow the domestic supply chain and domestic manufacturing base for electric vehicles, plug-in hybrid vehicles (PHEVs), 
+and other “clean” vehicles.  The law likewise incentivizes the purchase of clean vehicles and the infrastructure to fuel 
+them.  These incentives change over time and will remain in effect until approximately 2032, unless modified by Congress.  
+The IRA’s incentives are having and are expected to have material impacts on the automotive industry and Ford.  The IRA 
+authorizes tax credits to manufacturers for the domestic production of batteries and battery components for EVs and 
+PHEVs, and this credit is expected to improve the financial performance of domestic battery manufacturers, including the 
+new operations at our upcoming facility in Michigan and BlueOval SK’s facilities in Kentucky and Tennessee.  Further, the 
+degree of success of some of our investment strategies depends upon IRA tax credit eligibility and for those credits to 
+continue to remain available through the currently contemplated expiration.  
+ The IRA also authorizes tax credits for purchasers of qualified commercial and retail clean vehicles.  Ford expects 
+that most commercial customers that purchase an EV or PHEV will be eligible for the commercial clean vehicle credit, 
+although it is unclear at this time how many commercial vehicle purchasers will have the underlying federal tax liability that 
+is necessary to actually monetize this credit.  When paired with the IRA’s tax credit for the construction of certain electric 
+vehicle charging infrastructure, Ford expects the commercial clean vehicle credit will influence commercial fleets, 
+governmental fleets, and other vehicle purchasers in their evaluation of a transition from internal combustion engine 
+vehicles to EVs and PHEVs. 
+To claim the retail tax credit, the IRA establishes numerous and complex prerequisites, including that the vehicle must 
+be assembled in North America; the vehicle must be under specified limitations on manufacturer suggested retail price 
+(“MSRP”); purchaser income limitations; starting in 2024, any vehicle that contains “battery components” that were 
+“manufactured or assembled” by a “foreign entity of concern” will be ineligible; and, starting in 2025, any vehicle that 
+contains battery materials that were “extracted, processed, or recycled” by a “foreign entity of concern” will be ineligible.  A 
+“Critical Minerals Credit” is available for those vehicles that have a specified percentage of critical minerals that are 
+“extracted or produced” in the United States, in a country with which the United States has a Free Trade Agreement, or 
+that is “recycled” in North America.  A “Battery Components Credit” is available for those vehicles that have a specified 
+percentage of “value” of its battery “components” that are “manufactured or assembled” in North America. 
+Although we ultimately expect the IRA to benefit Ford and the automotive industry in general, the availability of such 
+benefits will depend on the further development and improvement of the U.S. battery supply, sufficient access to raw 
+materials within the scope of the IRA, and the terms of the regulations and guidance (and the limitations therein) the U.S. 
+government issues to implement the IRA, which will ultimately determine which vehicles qualify for incentives and the 
+amount thereof.  Automakers that better optimize eligibility for their vehicles, as compared to their competition, will have a 
+competitive advantage. 
+Item 1A. Risk Factors (Continued)
+26

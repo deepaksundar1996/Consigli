@@ -1,0 +1,68 @@
+49
+Key audit matter	
+How our audit addressed the matter
+Derivative valuation
+Note 18
+We considered the fair value of the derivatives portfo-
+lio of €908,223 (derivatives assets) and €1,959,339 
+(derivatives liabilities) as disclosed in note 18 to the 
+financial statements and used in the Company’s 
+hedge effectiveness testing to be a key audit matter. 
+This is due to the nature of the portfolio that includes 
+longer-dated interest rate swaps and cross-currency 
+interest rate swaps. The board of directors monitors 
+the need for changes in the methods, significant as-
+sumptions or the data used in making the accounting 
+estimate by monitoring key performance indicators 
+that may indicate unexpected or inconsistent perfor-
+mance. The market for these swaps is not always fully 
+liquid, and therefore valuation is a complex area.
+Hedge accounting
+Note 18
+We considered the application of hedge accounting 
+to be a key audit matter. Refer to note 18 to the finan-
+cial statements. This is because of the detailed formal 
+and technical requirements that are relevant to the 
+application of hedge accounting and because inap-
+propriate application of these requirements can lead 
+to a material effect on the financial statements.
+We performed the following procedures to assess 
+the valuation of derivatives:
+− For level 2 instruments, we performed an inde-
+pendent valuation of positions, taking into con-
+sideration 
+different 
+categories 
+of financial 
+instruments divided in, amongst others, maturity, 
+currency classes, curves and various valuation 
+models applied.
+− On a sample basis we tested the input data in the 
+company’s valuation system and compared this to 
+contractual data and information.
+− We reconciled the interest rate curves and other 
+market data with independent sources with the 
+assistance of our specialists.
+− We also tested the mathematical accuracy of the 
+models used and reconciled the outcome of the 
+valuation system with the general ledger.
+We found the board of directors’ assumptions used 
+in the valuation of derivatives to be in a range of 
+reasonable outcomes reasonable and appropriate 
+compared to market data and the chosen models to 
+be in line with market practice. Based on the 
+procedures as set out above we found no material 
+differences.
+We performed the following procedures to support 
+the appropriateness of the application of hedge 
+accounting:
+− We tested on a sample basis whether the hedge 
+documentation and hedge effectiveness testing 
+as prepared by the board of directors met the 
+IFRS-requirements and whether the hedge 
+effectiveness test was mathematically accurate.
+− We reconciled the outcome of the effectiveness 
+testing for the derivative portfolio as a whole to the 
+financial statements.
+Based on the procedures as set out above we found 
+the application of hedge accounting to be appropriate

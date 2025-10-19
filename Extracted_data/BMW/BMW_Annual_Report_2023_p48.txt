@@ -1,0 +1,126 @@
+48
+	 04	 Annual Management Report
+	 08	 Report of the Supervisory Board
+	 10	 Financial statements
+	 10	 Income Statement and Statement 
+of comprehensive ­income for the 
+year ended 31 December 2023
+	 11	 Balance Sheet at 31 December 
+2023
+	 12	 Cash Flow Statement for the year 
+ended 31 December 2023
+	 13	 Statement of Changes in Equity
+	 14	 Notes to the Financial Statements
+	 15	   1.	Significant accounting policies
+	 19	   2.	Interest income and expense
+	 20	   3.	Other financial income and 
+­expenses
+	 20	   4.	Reversal of impairment / (impair-
+ment loss) on financial 
+­receivables
+	 20	   5.	Result from financial 
+­transactions
+	 21	   6.	Miscellaneous income & 
+­expenses
+	 22	   7.	Taxes
+	 22	   8.	Remuneration of Board of 
+­Directors
+	 23	   9.	Receivables from BMW Group 
+companies
+	 24	 10.	Other receivables
+	 24	 11.	Cash and cash equivalents
+	 24	 12.	.Equity
+	 25	 13.	Debt securities
+	 27	 14.	Loans due to banks
+	 27	 15.	Liabilities due to BMW Group 
+companies
+	 28	 16.	Movement schedule liabilities
+	 28	 17.	Deferred tax liability
+	 28	 18.	Financial instruments
+	 34	 19.	Risk management
+	 40	 20.	Related parties
+	 41	 21.	Subsequent events
+	 42	 Other information
+	 42	 Independent auditor’s report
+	 42	 Statutory rules as to appropriation 
+of result
+	 44	 Declaration by the Supervisory 
+Board
+	 45	 Independent auditor’s report
+Key audit matter	
+How our audit addressed the matter
+Measurement of expected credit losses
+Note 9
+We considered the valuation of the loans to group 
+companies, as disclosed in note 9 to the financial 
+statements for a total amount of €41,166,279, to be a 
+key audit matter. This is due to the size of the loan 
+portfolio and impairment rules introduced by IFRS 9.
+The impairment rules of IFRS 9 are complex and 
+require judgement to calculate the ECL. Amongst 
+other things, this applies to choices and judgements 
+made in the impairment methodology, including the 
+determination of the probability of default (‘PD’), the 
+loss given default (‘LGD’) and the exposure at default 
+(‘EAD’). With the application of the impairment rules 
+of IFRS 9, these calculations must also take into ac-
+count forward-looking information of macro-eco-
+nomic factors considering multiple scenarios.
+The board of directors monitors the need for 
+changes in the methods, significant assumptions or 
+the data used in making the accounting estimate by 
+monitoring key performance indicators that may indi-
+cate unexpected or inconsistent performance. Mainly 
+with respect to the PD and LGD used in the determi-
+nation of the expected credit losses, the board of di-
+rectors has applied significant judgement given the 
+low default character of the Company’s loan portfolio. 
+As a result, there is limited internal historical data to 
+support and back-test the PD and LGD.
+In the absence of internal historical losses and 
+default information, the board of directors used data 
+from external data source providers in determining 
+the ECL.
+The Company has received a guarantee on the 
+loans granted to BMW AG group companies. This 
+has been considered as part of the calculation of the 
+EAD.
+We performed the following procedures to test the 
+board of directors’ assessment of the expected credit 
+loss to support the valuation of the loans to BMW AG 
+group companies:
+− With respect to the ECL calculation, we deter-
+mined that the loans qualify as stage 1 loans by 
+assessing the actual performance of the loans (i.e. 
+no significant deterioration of credit risk). 
+− We evaluated the financial position of the coun-
+terparties of loans to group companies and guar-
+antor by assessing observable data from rating 
+agencies, developments in credit spreads, the 
+latest available financial information and other 
+publicly available data in order to assess if there 
+are no adverse conditions present suggesting to 
+classify the loans as stage 2 or stage 3 loans.
+− For the expected credit loss, we assessed that 
+the impairment methodology and model applied 
+by the entity were in accordance with the impair-
+ment requirements of IFRS 9. We assessed that 
+the forward-looking information used by the 
+client as part of the impairment methodology 
+was appropriate considering the characteristics 
+of the loan portfolio of BMW Finance N.V.
+− We assessed for a sample of financial instru-
+ments that the PD and LGD and the assumptions 
+applied by the board of directors, are appropriate 
+and were based upon data from external data 
+source providers including indicators for potential 
+management bias. We have recalculated the 
+impairment recorded in the financial statements.
+− We observed that the board of directors has 
+determined that all loans to group companies 
+are categorised as stage 1 loans, hence only a 
+12-month expected credit loss (‘ECL’) has been 
+recognised. 
+We found the board of directors’ assessment to be 
+adequate. Our procedures as set out above did not 
+indicate material differences.

@@ -1,0 +1,161 @@
+ 
+Research and Development Expense
+ 
+ 
+ 
+Year Ended December 31,
+  
+2022 vs. 2021 Change
+  
+2021 vs. 2020 Change
+ 
+(Dollars in millions)
+ 
+2022
+  
+2021
+  
+2020
+  
+$
+  
+%
+  
+$
+  
+%
+ 
+Research and development
+ $
+3,075   $
+2,593   $
+1,491   $
+482    
+19 % $
+1,102    
+74 %
+As a percentage of revenues
+  
+4 %  
+5 %  
+5 %  
+   
+   
+   
+ 
+ 
+Research and development (“R&D”) expenses consist primarily of personnel costs for our teams in engineering and research, manufacturing 
+engineering and manufacturing test organizations, prototyping expense, contract and professional services and amortized equipment expense.
+R&D expenses increased $482 million, or 19%, in the year ended December 31, 2022 as compared to the year ended December 31, 2021. The 
+increase was primarily due to a $175 million increase in employee and labor related expenses, a $132 million increase in facilities, outside services, 
+freight and depreciation expense, a $101 million increase in R&D expensed materials and an $87 million increase in stock-based compensation expense. 
+These increases were to support our expanding product roadmap and technologies including our proprietary battery cells. Further, there were 
+additional R&D expenses in the first quarter of 2022 as we were in the pre-production phase at Gigafactory Texas and started production at Gigafactory 
+Berlin-Brandenburg only closer to the end of the first quarter of 2022.
+R&D expenses as a percentage of revenue decreased from 5% to 4% in the year ended December 31, 2022 as compared to the year ended 
+December 31, 2021. Our R&D expenses have decreased as a proportion of total revenues despite expanding product roadmap and technologies.
+Selling, General and Administrative Expense
+ 
+ 
+ 
+Year Ended December 31,
+  
+2022 vs. 2021 Change
+  
+2021 vs. 2020 Change
+ 
+(Dollars in millions)
+ 
+2022
+  
+2021
+  
+2020
+  
+$
+  
+%
+  
+$
+  
+%
+ 
+Selling, general and administrative
+ $
+3,946   $
+4,517   $
+3,145   $
+(571 )   
+(13 )% $
+1,372    
+44 %
+As a percentage of revenues
+  
+5 %  
+8 %  
+10 % 
+   
+   
+   
+  
+ 
+Selling, general and administrative (“SG&A”) expenses generally consist of personnel and facilities costs related to our stores, marketing, sales, 
+executive, finance, human resources, information technology and legal organizations, as well as fees for professional and contract services and litigation 
+settlements.
+SG&A expenses decreased $571 million, or 13%, in the year ended December 31, 2022 as compared to the year ended December 31, 2021. This 
+is primarily due to a decrease of $822 million in stock-based compensation expense, most of which is attributable to the lower stock-based 
+compensation expense of $844 million on the 2018 CEO Performance Award. This was partially offset by the overall growth in stock-based 
+compensation due to increased headcount. See Note 13, Equity Incentive Plans, to the consolidated financial statements included elsewhere in this 
+Annual Report on Form 10-K. There was also a decrease of $87 million in overall employee and labor related expenses driven by a decrease of $340 
+million of additional payroll tax due to our CEO's option exercises from the 2012 CEO Performance Award in 2021, partially offset by an increase in 
+other employee and labor costs from increased headcount. These decreases were partially offset by an increase of $222 million in facilities-related 
+expenses, and an increase of $117 million in professional services, sales and marketing activities and other costs.
+SG&A expenses as a percentage of revenue decreased from 8% to 5% in the year ended December 31, 2022 as compared to the year ended 
+December 31, 2021. Our SG&A expenses have decreased as a proportion of total revenues due to the decrease in expenses as discussed above, in 
+addition to operational efficiencies.
+Restructuring and Other Expense
+ 
+ 
+ 
+Year Ended December 31,
+  
+2022 vs. 2021 Change
+ 
+2021 vs. 2020 Change
+(Dollars in millions)
+ 
+2022
+  
+2021
+  
+2020
+  
+$
+  
+%
+ 
+$
+  
+%
+Restructuring and other
+ $
+176  
+ $
+(27 )  $
+—  
+ $
+203  
+ 
+Not 
+meaningful
+ $
+(27 )  
+Not 
+meaningful
+ 
+During the years ended December 31, 2022 and 2021, we recorded $204 million and $101 million, respectively, of impairment losses on digital 
+assets, respectively. During the years ended December 31, 2022 and 2021, we also realized gains of $64 million and $128 million, respectively, in 
+connection with converting our holdings of digital assets into fiat currency. See Note 3, Digital Assets, Net, to the consolidated financial statements 
+included elsewhere in this Annual Report on Form 10-K for further details. Additionally, we recorded other expenses of $36 million during the second 
+quarter of the year ended December 31, 2022, related to employee terminations.
+40

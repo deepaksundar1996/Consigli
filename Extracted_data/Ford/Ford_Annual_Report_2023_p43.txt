@@ -1,0 +1,101 @@
+RESULTS OF OPERATIONS - 2023
+The net income attributable to Ford Motor Company was $4,347 million in 2023.  Company adjusted EBIT was 
+$10,416 million.
+Net income/(loss) includes certain items (“special items”) that are excluded from Company adjusted EBIT.  These 
+items are discussed in more detail in Note 26 of the Notes to the Financial Statements.  We report special items 
+separately to allow investors analyzing our results to identify certain infrequent significant items that they may wish to 
+exclude when considering the trend of ongoing operating results.  Our pre-tax and tax special items were as follows (in 
+millions):
+2022
+2023
+Restructuring (by Geography)
+China
+$ 
+(380) $ 
+(958) 
+Europe
+ 
+(151)  
+(978) 
+Ford Credit - Brazil
+ 
+(155)  
+— 
+Other (a)
+ 
+(436)  
+(87) 
+Subtotal Restructuring
+$ 
+(1,122) $ 
+(2,023) 
+Other Items
+Gain/(loss) on Rivian investment
+$ 
+(7,377) $ 
+(31) 
+AV strategy including Argo impairment
+ 
+(2,812)  
+— 
+Transit Connect customs matter
+ 
+— 
+ 
+(396) 
+Russia suspension of operations/asset write-off
+ 
+(158)  
+— 
+Patent matters related to prior calendar years
+ 
+(124)  
+8 
+EV program dispute
+ 
+— 
+ 
+(143) 
+Other (including gains/(losses) on investments)
+ 
+(170)  
+(165) 
+Subtotal Other Items
+$ 
+(10,641) $ 
+(727) 
+Pension and OPEB Gain/(Loss)
+Pension and OPEB remeasurement
+$ 
+29 
+$ 
+(2,058) 
+Pension settlements and curtailments
+ 
+(438)  
+(339) 
+Subtotal Pension and OPEB Gain/(Loss)
+$ 
+(409) $ 
+(2,397) 
+Total EBIT Special Items
+$ 
+(12,172) $ 
+(5,147) 
+Provision for/(Benefit from) tax special items (b)
+$ 
+(2,573) $ 
+(1,273) 
+__________
+(a)
+2022 includes $298 million related to restructuring charges in India and $198 million in North America.  2023 includes $28 million related to 
+restructuring charges in India and $41 million in North America. 
+(b)
+Includes related tax effect on special items and tax special items.
+We recorded $5.1 billion of pre-tax special item charges in 2023, driven primarily by pension and OPEB 
+remeasurement, restructuring actions in Europe and China, and the Transit Connect customs matter.
+In Note 26 of the Notes to the Financial Statements, special items are reflected as a separate reconciling item, as 
+opposed to being allocated among our segments.  This reflects the fact that management excludes these items from its 
+review of operating segment results for purposes of measuring segment profitability and allocating resources. 
+Item 7.  Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued)
+43

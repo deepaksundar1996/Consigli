@@ -1,0 +1,53 @@
+We offer resale value guarantees to our commercial banking partners in connection with certain vehicle leasing programs. Under these programs,
+we originate the lease with our end customer and immediately transfer the lease and the underlying vehicle to our commercial banking partner, with the
+transaction being accounted for as a sale under ASC 606. We receive upfront payment for the vehicle, do not bear casualty and credit risks during the
+lease term, and we provide a guarantee capped to a limit if they are unable to sell the vehicle at or above the vehicle’s contract residual value at the end
+of the lease term. We estimate a guarantee liability in accordance with ASC 460, Guarantees and record it within other liabilities on our consolidated
+balance sheet. On a quarterly basis, we assess the estimated market value of vehicles sold under this program to determine whether there have been
+changes to the amount of expected resale value guarantee payments. As we accumulate more data related to the resale values of our vehicles or as
+market conditions change, there may be material changes to their estimated values. The total guarantee liability on vehicles sold under this program was
+immaterial as of December 31, 2023.
+Deferred revenue related to the access to our FSD Capability features and their ongoing maintenance, internet connectivity, free Supercharging
+programs and over-the-air software updates primarily on automotive sales consisted of the following (in millions):
+Year Ended December 31,
+2023
+2022
+Deferred revenue— beginning of period
+$
+2,913 
+$
+2,382 
+Additions
+1,201 
+1,178 
+Net changes in liability for pre-existing contracts
+17 
+(67)
+Revenue recognized
+(595)
+(580)
+Deferred revenue— end of period
+$
+3,536 
+$
+2,913 
+Deferred revenue is equivalent to the total transaction price allocated to the performance obligations that are unsatisfied, or partially unsatisfied, as
+of the balance sheet date. Revenue recognized from the deferred revenue balance as of December 31, 2022 was $469 million for the year ended
+December 31, 2023. We had recognized revenue of $472 million from the deferred revenue balance as of December 31, 2021, for the year ended
+December 31, 2022, primarily related to the general FSD Capability feature release in North America in the fourth quarter of 2022. Of the total deferred
+revenue balance as of December 31, 2023, we expect to recognize $926 million of revenue in the next 12 months. The remaining balance will be
+recognized at the time of transfer of control of the product or over the performance period as discussed above in Automotive Sales.
+We have been providing loans for financing our automotive deliveries in volume since fiscal year 2022. As of December 31, 2023 and 2022, we have
+recorded net financing receivables on the consolidated balance sheets, of which $242 million and $128 million, respectively, is recorded within Accounts
+receivable, net, for the current portion and $1.04 billion and $665 million, respectively, is recorded within Other non-current assets for the long-term
+portion.
+Automotive Regulatory Credits
+We earn tradable credits in the operation of our automotive business under various regulations related to ZEVs, greenhouse gas, fuel economy and
+clean fuel. We sell these credits to other regulated entities who can use the credits to comply with emission standards and other regulatory requirements.
+Payments for automotive regulatory credits are typically received at the point control transfers to the customer, or in accordance with payment
+terms customary to the business. We recognize revenue on the sale of automotive regulatory credits, which have negligible incremental costs associated
+with them, at the time control of the regulatory credits is transferred to the purchasing party. Deferred revenue related to sales of automotive regulatory
+credits was immaterial as of December 31, 2023 and 2022. Revenue recognized from the deferred revenue balance as of December 31, 2022 and 2021
+was immaterial for the years ended December 31, 2023 and 2022. During the year ended December 31, 2022, we had also recognized $288 million in
+revenue due to changes in regulation which entitled us to additional consideration for credits sold previously.
+56

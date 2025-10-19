@@ -1,0 +1,98 @@
+ 
+ 
+36 
+The Company applies the general approach described in IFRS 9 and this follows and expected credit loss (ECL) approach 
+to determine the impairment of financial assets. Since based on historical performance and forward-looking information 
+the Receivables from BMW Group companies are considered to be low risk, under the general approach, loss allowances 
+are measured on initial recognition on the basis of the expected 12-month credit loss (stage 1). If the credit loss risk at 
+the end of the reporting period has increased significantly since initial recognition, the impairment allowance is measured 
+on the basis of lifetime expected credit losses (stage 2 – general approach). Further disclosures relating to the model 
+used are provided in the explanatory note 1 in the paragraph “Impairment of financial assets”. The measurement of the 
+change in default risk is based on a comparison of the default risk at the date of initial recognition and at the end of the 
+reporting period. The default risk at the end of each reporting period is determined on the basis of credit checks, current 
+key economic indicators and any overdue payments. Loss allowances on trade receivables are determined primarily on 
+the basis of information relating to overdue amounts. The loss allowance on these assets is calculated using the input 
+factors available on the market (i.e. Corporate Default Studies), such as ratings and default probabilities. 
+The amount recognised in the balance sheet of the Company for financial assets is the maximum credit risk in the case 
+that counterparties are unable to fulfil their contractual obligations. In the case of derivative financial instruments, the 
+Company is also exposed to credit risk, which results from the non-performance of contractual agreement on the part of 
+the counterparty. This credit risk, for Treasury activities is mitigated by entering into such contracts only with parties of 
+first-class credit standing. Furthermore, the Company participates in a BMW Group wide limit system that continually 
+assesses and limits the credit exposure to any single external counterparty.  
+The financial receivables from BMW Group companies are guaranteed by BMW AG when the aggregated losses on these 
+receivables exceed euro 2 million, excluding any accrued interest of these transactions. As a result, credit risk of intergroup 
+financial receivables is substantially mitigated.  
+The maximum exposure to credit risk at reporting date was: 
+  
+  
+ 
+in euro thousand 
+2022  
+2021  
+ 
+  
+  
+ 
+Loans and Receivables 
+  
+  
+ 
+Receivables from BMW Group companies 
+41,838,877  
+40,609,375  
+ 
+Interest receivables and other receivables 
+65,155  
+1  
+ 
+Marketable securities 
+-  
+-  
+ 
+Cash and cash equivalents 
+1,041  
+6,236  
+ 
+Derivative assets 
+1,314,786  
+872,316  
+ 
+Gross exposure 
+43,219,859  
+41,487,928  
+ 
+  
+  
+ 
+Guaranteed by BMW AG 
+41,384,181  
+40,446,815  
+ 
+ISDA Agreement (netting with liability derivative positions) 
+876,201  
+458,569  
+ 
+  
+  
+ 
+Residual maximum exposure 
+959,477  
+582,543  
+ 
+ 
+Due to a debt monitoring collection system implemented by the Company no credit defaults were encountered in the 
+current and previous financial year. Hence all the Company’s receivables at 31 December 2022 are recoverable at their 
+recognised amount. 
+During 2022 the Company  wrote-off the receivables with Russian group companies (note 4). This had limited impact, due 
+to the guarantee that is in place with the BMW AG in case the aggregated losses on financial receivables exceed euro 2 
+million, excluding any accrued interest of these transactions. The Company did not face any other write-downs nor 
+reversals of write-downs. The Company has no further loans and receivables which are overdue. There were no past 
+dues amongst loans and receivables and there were no collaterals received.  
+Liquidity risk 
+Liquidity risk is the risk that the Company cannot meet its financial liabilities when they become due, at reasonable costs 
+and in a timely manner. As a result, the Company’s borrowing capacity may be influenced, and its financing costs may 
+fluctuate. The cash and short-term deposits as well as the Multi Currency Revolving Credit Facility of the BMW Group 
+mitigate the liquidity risk for the Company. The diversification of debt instruments for debt financing reflects the successful 
+financial strategy of the BMW Group. BMW AG unconditionally and irrevocably guarantees all debt securities issued under 
+the EMTN Programs. Concentration of liquidity risk therefore doesn’t exist, as the Company is using different types of 
+debt instruments with different maturity structures.  

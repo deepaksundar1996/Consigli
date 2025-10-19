@@ -1,0 +1,132 @@
+Mobility Segment
+Effective January 1, 2021, we realigned the costs and benefits related to enterprise connectivity activities previously 
+included in the Mobility segment to the Automotive segment.  Accordingly, beginning in 2021, the Mobility segment 
+primarily includes development costs for Ford’s autonomous vehicles and related businesses, Ford’s equity ownership in 
+Argo AI (a developer of autonomous driving systems), and other mobility businesses and investments. 
+In our Mobility segment, our 2021 EBIT loss improved $22 million from a year ago.  The $1 billion EBIT loss reflects 
+our strategic investments in 2021 as we continued to expand our capabilities in autonomous vehicles and mobility 
+businesses.
+Ford Credit Segment
+The tables below provide full year 2021 key metrics and the change in full year 2021 EBT compared with full year 
+2020 by causal factor for the Ford Credit segment.  For a description of these causal factors, see Definitions and 
+Information Regarding Ford Credit Causal Factors.
+2020
+2021
+H / (L)
+GAAP Financial Measures
+Total Net Receivables ($B)
+$ 
+132 
+$ 
+118 
+ (11) %
+Loss-to-Receivables (bps) (a)
+ 
+36 
+ 
+6 
+ 
+(30) 
+Auction Values (b)
+$ 
+20,600 
+$ 
+25,800 
+ 25 %
+EBT ($M)
+ 
+2,608 
+ 
+4,717 
+$ 
+2,109 
+ROE (%) (c)
+ 15 %
+ 32 %
+17 ppts
+Other Balance Sheet Metrics
+Debt ($B)
+$ 
+138 
+$ 
+118 
+ (15) %
+Net Liquidity ($B)
+ 
+35 
+ 
+32 
+ (10) %
+Financial Statement Leverage (to 1) (c)
+ 
+8.8 
+ 
+9.5 
+ 
+0.7 
+__________
+(a)
+U.S. retail financing only.
+(b)
+U.S. 36-month off-lease auction values at full year 2021 mix.
+(c)
+Prior period amounts have been updated as a result of the adoption of ASU 2019-12, Simplifying the Accounting for Income Taxes.  For additional 
+information, see Note 3 of the Notes to the Financial Statements.
+2020
+2021
+H / (L)
+Non-GAAP Financial Measures
+Managed Receivables ($B) (a)
+$ 
+141 
+$ 
+123 
+ (12) %
+Managed Leverage (to 1) (b) (c)
+ 
+7.5 
+ 
+8.4 
+ 
+0.9 
+__________
+(a)
+See Non-GAAP Financial Measure Reconciliations section for reconciliation to GAAP.
+(b)
+See Liquidity and Capital Resources - Ford Credit Segment section for reconciliation to GAAP.
+(c)
+Prior period amount has been updated as a result of the adoption of ASU 2019-12, Simplifying the Accounting for Income Taxes.  For additional 
+information, see Note 3 of the Notes to the Financial Statements.
+Change in EBT by Causal Factor (in millions)
+2020 Full Year EBT
+$ 
+2,608 
+Volume / Mix
+ 
+(243) 
+Financing Margin
+ 
+(206) 
+Credit Loss
+ 
+1,136 
+Lease Residual
+ 
+1,494 
+Exchange
+ 
+27 
+Other
+ 
+(99) 
+2021 Full Year EBT
+$ 
+4,717 
+Total net receivables at December 31, 2021 were $14 billion lower than a year ago, primarily reflecting lower 
+wholesale receivables as a result of lower dealer inventories due to the semiconductor shortage.  Ford Credit’s loss 
+metrics reflected healthy and stable consumer credit conditions and strong auction values.  Ford Credit’s U.S. 36-month 
+auction values for off-lease vehicles were up 25% from a year ago, reflecting strong demand for used vehicles, including 
+the impact of lower new vehicle production due to the semiconductor shortage.  We are planning for full year 2022 auction 
+values to remain strong.  
+Item 7.  Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued)
+46

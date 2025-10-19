@@ -1,0 +1,131 @@
+40
+Related parties
+Identity of related parties
+A comprehensive exchange of internal services be-
+tween affiliates of a multinational corporation as the 
+BMW Group is common practice. In its responsibility 
+to assist the financing of business activities conducted 
+by companies of the BMW Group and its affiliates, 
+the Company applies transfer prices for financial 
+instruments in conformity with market levels and in 
+accordance with national and international tax 
+requirements (arm’s length principle, principle of 
+economic allegiance, separate entity approach, Art 9 
+OECD-MA Rz 126).
+Key management personnel
+The board of management consists of three directors, 
+where two of whom receive a compensation from 
+the Company itself. The other director is paid by a 
+BMW Group company outside the scope of the 
+Company. The Company does not have other key 
+management personnel than the board of directors. 
+Therefore, the details regarding the compensation of 
+key management personnel including the relevant 
+categories of benefits are described in note 8 
+“Remuneration of the board of directors”. This is the 
+remuneration of the managing director and financial 
+director.
+Intercompany pricing
+In principle, the transfer prices for financial instru-
+ments are determined based on three components: 
+the price for BMW Credit Default Swaps, the three 
+months Commercial Paper Spread and a transfer 
+pricing margin.
+The price for BMW Credit Default Swaps is 
+applied for maturities >6 months, taken from Bloom-
+berg. For uneven maturities and maturities between 
+Overnight and six months the method of linear inter-/
+extrapolation based on the available BMW Credit 
+Default Swaps is used to calculate the appropriate 
+credit risk with regard to market prices. To enhance 
+efficiency and ensure consistency throughout the 
+BMW Group, a transfer pricing sheet is provided 
+monthly by the Middle Office, which is daily filled with 
+actual data to calculate the credit and term spread 
+for every transaction. Finally, a transfer pricing margin 
+is applied to account for the running costs of the 
+Company.
+Ultimate parent company
+The interest rate result was negatively affected by a 
+liquidity fee of BMW AG of euro 21.8 million (2022: 
+euro 65.9 million income) related to the business 
+model of the Company. Furthermore, the Company 
+paid a guarantee fee for its outstanding debt securi-
+ties for an amount of euro 34 million (2022: euro 39 
+million) to BMW AG. The receivable Inhouse Bank 
+position that the Company had with the BMW AG 
+amounted to euro 720 million (2022: euro 571 mil-
+lion). All outstanding receivables with the ultimate 
+parent Company are disclosed in detail in Note 9 and 
+all outstanding liabilities in Note 15. There were no 
+outstanding derivatives with BMW AG by 31.12.2023. 
+With BMW Holding B.V., the Company had a total 
+amount of euro 13 million (2022: euro 30 million) in 
+derivative assets and euro 64 million (2022: euro 63 
+million) in derivative liabilities out standing per year-
+end. The Company had interest income of euro 90 
+million (2022: euro 65 million) and interest expenses 
+of euro 459 million (2022: euro 61 million) with BMW 
+Holding B.V. 
+Investments in associates
+There were no investments in associates in the year 
+under report.
+Transactions with affiliated companies
+With regards to outstanding derivatives, the Company 
+had an amount of euro 131 million (2022: euro 
+73 million) outstanding in derivative assets and euro 
+207 million (2022: euro 259 million) in derivative 
+liabilities with BMW Group companies.
+The Company had interest income of euro 1,420 
+million (2022: 670 million) and interest expense of 
+euro 93 million (2022: 29 million) with BMW Group 
+companies.
+	 04	 Annual Management Report
+	 08	 Report of the Supervisory Board
+	 10	 Financial statements
+	 10	 Income Statement and Statement 
+of comprehensive ­income for the 
+year ended 31 December 2023
+	 11	 Balance Sheet at 31 December 
+2023
+	 12	 Cash Flow Statement for the year 
+ended 31 December 2023
+	 13	 Statement of Changes in Equity
+	 14	 Notes to the Financial Statements
+	 15	   1.	Significant accounting policies
+	 19	   2.	Interest income and expense
+	 20	   3.	Other financial income and 
+­expenses
+	 20	   4.	Reversal of impairment / (impair-
+ment loss) on financial 
+­receivables
+	 20	   5.	Result from financial 
+­transactions
+	 21	   6.	Miscellaneous income & 
+­expenses
+	 22	   7.	Taxes
+	 22	   8.	Remuneration of Board of 
+­Directors
+	 23	   9.	Receivables from BMW Group 
+companies
+	 24	 10.	Other receivables
+	 24	 11.	Cash and cash equivalents
+	 24	 12.	.Equity
+	 25	 13.	Debt securities
+	 27	 14.	Loans due to banks
+	 27	 15.	Liabilities due to BMW Group 
+companies
+	 28	 16.	Movement schedule liabilities
+	 28	 17.	Deferred tax liability
+	 28	 18.	Financial instruments
+	 34	 19.	Risk management
+	 40	 20.	Related parties
+	 41	 21.	Subsequent events
+	 42	 Other information
+	 42	 Independent auditor’s report
+	 42	 Statutory rules as to appropriation 
+of result
+	 44	 Declaration by the Supervisory 
+Board
+	 45	 Independent auditor’s report
+[20]

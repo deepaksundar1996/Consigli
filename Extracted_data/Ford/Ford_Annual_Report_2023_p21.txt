@@ -1,0 +1,53 @@
+Given the worldwide scope of our supply chain and operations, we and our suppliers face a risk of disruption or 
+operating inefficiencies that may increase costs due to the adverse physical effects of climate change, which are predicted 
+to increase the frequency and severity of weather and other natural events, e.g., wildfires, extended droughts, and 
+extreme temperatures.  In addition, in the event a weather-related event, strike, international conflict, or other occurrence 
+limits the ability of freight carriers to deliver components and other materials from suppliers to us or logistics providers to 
+transport our vehicles for an extended period of time, it may increase our costs and delay or otherwise impact both our 
+production operations and customers’ ability to receive our vehicles.  
+Many components used in our vehicles are available only from a single or limited number of suppliers and, therefore, 
+cannot be re-sourced quickly or inexpensively to another supplier (due to long lead times, new contractual commitments 
+that may be required by another supplier before ramping up to provide the components or materials, etc.).  Such suppliers 
+also could threaten to disrupt our production as leverage in negotiations.  In addition, when we undertake a model 
+changeover, significant downtime at one or more of our production facilities may be required, and our ability to return to 
+full production may be delayed if we experience production difficulties at one of our facilities or a supplier’s facility.  
+Moreover, as vehicles, components, and their integration become more complex, we may face an increased risk of a 
+delay in production of new vehicles.  Regardless of the cause, our ability to recoup lost production volume may be limited.  
+Accordingly, a significant disruption to our production schedule could have a substantial adverse effect on our financial 
+condition or results of operations and may impact our strategy to comply with fuel economy standards as discussed below 
+under “Ford may need to substantially modify its product plans and facilities to comply with safety, emissions, fuel 
+economy, autonomous driving technology, environmental, and other regulations.” 
+Failure to develop and deploy secure digital services that appeal to customers could have a negative impact 
+on Ford’s business.  A growing part of our business involves connectivity, digital and physical services, and integrated 
+software services, and we are devoting significant resources to develop this business.  If we fail to generate sufficient 
+demand for our integrated software and digital services or if customers do not opt to activate the modems in our vehicles, 
+which would hinder our ability to offer and sell such services, we may not grow revenue in line with the costs we are 
+investing or achieve profitability on our increasingly digitally-connected products.  For additional discussion on the market 
+acceptance of our services, see below under “Ford’s new and existing products and digital, software, and physical 
+services are subject to market acceptance and face significant competition from existing and new entrants in the 
+automotive and digital and software services industries, and its reputation may be harmed if it is unable to achieve the 
+initiatives it has announced.”
+We contract with third parties to offer digital content to customers and license technologies for use in our software and 
+digital services.  This includes the right to sell, or offer subscriptions to, third-party content, as well as the right to 
+incorporate specific content into our own services; however, continuation of these third-party licensing and other 
+arrangements, or their renewal on commercially reasonable terms, is not guaranteed or may be unavailable.  Moreover, 
+while we seek to grow our share of this business, third parties may be less inclined to continue developing or licensing 
+software for Ford’s products or permit the Company to distribute their content, or such providers may offer competing 
+products and services to the detriment of our business.  If we are unable to offer integrated software applications and 
+digital services on competitive terms, it may reduce customer demand or increase our costs to provide such applications 
+and services, which we may be unable to pass on to customers.  Alternatively, we may have to develop or license new 
+content or technology to provide digital services, and there can be no assurance we would be able to develop or license 
+such content or technology at a reasonable cost or in a timely manner, either of which could have a negative impact on 
+our financial condition, results of operations, or reputation.
+Sophisticated software integration may have issues that can unexpectedly interfere with the intended operation of 
+hardware or other software products and services.  In addition, the services we offer can have quality issues and may, 
+from time to time, experience outages, service slowdowns, or errors.  As a result, these services may not always perform 
+as anticipated and may not meet customer expectations.  There can be no assurance we will be able to detect and 
+remedy all issues and defects in the hardware, software, and services we offer, or successfully deliver over-the-air (“OTA”) 
+updates.  Failure to do so on a timely basis could result in widespread technical and performance issues affecting our 
+products and services.  For additional discussion on the risks associated with defects and quality issues, see above under 
+“Ford’s vehicles could be affected by defects that result in recall campaigns, increased warranty costs, or delays in new 
+model launches, and the time it takes to improve the quality of our vehicles and services could continue to have an 
+adverse effect on our business.”
+Item 1A. Risk Factors (Continued)
+21

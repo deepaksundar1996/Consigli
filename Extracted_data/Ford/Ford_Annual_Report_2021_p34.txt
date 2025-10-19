@@ -1,0 +1,49 @@
+ITEM 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations.
+Key Trends and Economic Factors Affecting Ford and the Automotive Industry
+Supplier Disruptions.  The automotive industry has a complex supply network with each manufacturers’ products 
+containing components sourced from suppliers who, in turn, source components from their suppliers.  When there is a 
+shortage of a key component in our supply chain, and the component cannot be easily sourced from a different supplier, 
+the shortage can disrupt production.  Since early 2021, we and others in the automotive industry have faced a significant 
+shortage of semiconductors.  The global semiconductor shortage is due in large part to makers of semiconductors having 
+allocated their capacity to meet surging demand for consumer electronics during the COVID-19 pandemic while 
+automotive OEMs experienced industry-wide plant closures.  At the same time, wafer foundries that support chipmakers 
+have not invested enough in recent years to increase capacities to the levels needed to support demand from all of their 
+customers.  Wafers have a long lead time for production, which further exacerbates the shortage.  When global 
+automakers resumed vehicle production in 2020 – even more quickly than some expected – semiconductor supplies 
+became further strained.  A combination of these factors, including increased demand for consumer electronics, 
+automotive shutdowns due to COVID-19, the rapid recovery of demand for vehicles, and long lead times for wafer 
+production, is contributing to the ongoing shortage of semiconductors.  For additional information on the impact of the 
+semiconductor shortage, see the Outlook section on page 73.
+COVID-19.  The impact of COVID-19, including changes in consumer behavior, pandemic fears and market 
+downturns, and restrictions on business and individual activities, has created significant volatility in the global economy.  
+Consistent with the actions taken by governmental authorities, in late March 2020, we idled our manufacturing operations 
+in regions around the world other than China, where manufacturing operations were suspended in January and February 
+before beginning to resume operations in March.  A successful phased restart of our manufacturing plants, supply 
+network, and other dependent functions occurred in the second quarter of 2020.  The remote work arrangements that we 
+implemented in 2020 remain in place in most locations.  Our remote work arrangements have been designed to allow for 
+continued operation of non-production business-critical functions, including financial reporting systems and internal 
+control.  The full impact of COVID-19 on future results depends on future developments, such as the ultimate duration and 
+scope of outbreaks (including any potential future waves due to variants or otherwise, and the success of vaccination 
+programs) and their impact on our customers, dealers, and suppliers.  Despite the successful restart of our manufacturing 
+operations in 2020, we continue to experience intermittent COVID-19-related disruptions in our supply chain.  Moreover, 
+new restrictions could have an adverse effect on production, supply chains, distribution, and demand for vehicles.  For 
+additional information on the impact and potential impact of COVID-19 on us, please see Item 1A. Risk Factors on page 
+17.
+Global Redesign.  We previously announced our plan for the global redesign of our business, pursuant to which we 
+are working to turn around automotive operations, compete like a challenger, and capitalize on our strengths by allocating 
+more capital, more resources, and more talent to our strongest business and vehicle franchises.  Pursuant to the plan, we 
+expect to incur about $11 billion of EBIT charges, with about $7 billion of cash effects, related to our global redesign 
+efforts.  During the 2018 through 2022 period, we expect to have incurred the vast majority of the $11 billion of EBIT 
+charges.  For additional information on Global Redesign, see the Outlook section on page 73.
+Currency Exchange Rate Volatility.  After aggressively easing monetary policy in response to the COVID-19 
+pandemic, the Federal Reserve, and other central banks around the world, are poised to withdraw monetary stimulus by 
+raising interest rates.  The last time the Fed shifted from easing to tightening, from 2013 through 2017, the U.S. dollar 
+strengthened, and financial markets became more volatile.  Increased volatility in both developed and emerging market 
+currencies may again be a result of policy tightening.  Emerging markets also face differing inflation backdrops and, in 
+some cases, exposure to commodity prices and political instability, contributing to unpredictable movements in the value 
+of their exchange rates.  In addition to direct impacts on the financial flows of global automotive companies, currency 
+movements can also impact pricing of vehicles exported to overseas markets, most notably in the case of the Japanese 
+yen and Korean won.  In most markets, exchange rates are market-determined, and all are impacted by many different 
+macroeconomic and policy factors, and thus likely to remain volatile.  However, in some markets, exchange rates are 
+heavily influenced or controlled by governments.
+34

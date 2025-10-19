@@ -1,0 +1,79 @@
+ 
+Stock-based compensation under the 2018 CEO Performance Award represents a non-cash expense and is recorded as a Selling, general, and 
+administrative operating expense in our consolidated statements of operations. In each quarter since the grant of the 2018 CEO Performance Award, we 
+have recognized expense, generally on a pro-rated basis, for only the number of tranches (up to the maximum of 12 tranches) that corresponds to the 
+number of operational milestones that have been achieved or have been determined probable of being achieved in the future, in accordance with the 
+following principles.
+On the grant date, a Monte Carlo simulation was used to determine for each tranche (i) a fixed amount of expense for such tranche and (ii) the 
+future time when the market capitalization milestone for such tranche was expected to be achieved, or its “expected market capitalization milestone 
+achievement time.” Separately, based on a subjective assessment of our future financial performance, each quarter we determine whether it is probable 
+that we will achieve each operational milestone that has not previously been achieved or deemed probable of achievement and if so, the future time 
+when we expect to achieve that operational milestone, or its “expected operational milestone achievement time.”
+During the first quarter of 2022, three operational milestones were achieved and consequently, we recognized an aggregate catch-up expense of 
+$11 million.
+As of December 31, 2022, all remaining unrecognized stock-based compensation expense under the 2018 CEO Performance Award has been 
+recognized. For the years ended December 31, 2022, 2021 and 2020, we recorded stock-based compensation expense of $66 million, $910 million and 
+$838 million, respectively, related to the 2018 CEO Performance Award.
+Other Performance-Based Grants
+2021 Performance-Based Stock Option & RSU Awards
+During the fourth quarter of 2021, the Compensation Committee of our Board of Directors granted to certain employees performance-based 
+RSUs and stock options to purchase an aggregate 2.2 million shares of our common stock, as adjusted to give effect to the 2022 Stock Split. We begin 
+recording stock-based compensation expense when the performance milestones become probable of achievement. Following achievement, vesting 
+occurs over a two-year period with continued employment. As of December 31, 2022, we had unrecognized stock-based compensation expense of $204 
+million, which will be recognized over a weighted-average period of 3.2 years. For the year ended December 31, 2022, we recorded $159 million of 
+stock-based compensation expense related to this grant, net of forfeitures.
+Summary Stock-Based Compensation Information
+The following table summarizes our stock-based compensation expense by line item in the consolidated statements of operations (in millions):
+ 
+ 
+ 
+Year Ended December 31,
+ 
+ 
+ 
+2022
+  
+2021
+  
+2020
+ 
+Cost of revenues
+ 
+$
+594  
+ $
+421  
+ $
+281  
+Research and development
+ 
+ 
+536   
+ 
+448   
+ 
+346  
+Selling, general and administrative
+ 
+ 
+430  
+  
+1,252  
+  
+1,107  
+Total
+ 
+$
+1,560   
+$
+2,121   
+$
+1,734  
+ 
+Our income tax benefits recognized from stock-based compensation arrangements in each of the periods presented were immaterial due to 
+cumulative losses and valuation allowances. During the years ended December 31, 2022, 2021 and 2020, stock-based compensation expense capitalized 
+to our consolidated balance sheets was $245 million, $182 million and $89 million, respectively. As of December 31, 2022, we had $3.94 billion of total 
+unrecognized stock-based compensation expense related to non-performance awards, which will be recognized over a weighted-average period of 2.26 
+years.
+ 
+80

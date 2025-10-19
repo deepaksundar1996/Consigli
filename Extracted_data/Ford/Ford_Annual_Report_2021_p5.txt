@@ -1,0 +1,430 @@
+Retail Sales, Industry Volume, and Market Share
+Retail sales, industry volume, and market share in each region and in certain key markets within each region during 
+the past three years were as follows:
+ 
+Retail Sales (a)
+Industry Volume (b)
+Market Share (c)
+(in millions of units)
+(in millions of units)
+(as a percentage)
+ 
+2019
+2020
+2021
+2019
+2020
+2021
+2019
+2020
+2021
+United States
+ 
+2.4 
+ 
+2.0 
+ 
+1.9 
+ 
+17.5 
+ 
+14.9 
+ 
+15.4 
+ 13.8 %
+ 13.7 %
+ 12.4 %
+Canada
+ 
+0.3 
+ 
+0.2 
+ 
+0.2 
+ 
+2.0 
+ 
+1.6 
+ 
+1.7 
+ 
+14.6 
+ 
+15.1 
+ 
+14.3 
+Mexico
+ 
+0.1 
+ 
+— 
+ 
+— 
+ 
+1.4 
+ 
+1.0 
+ 
+1.0 
+ 
+4.4 
+ 
+4.0 
+ 
+4.0 
+North America
+ 
+2.8 
+ 
+2.3 
+ 
+2.2 
+ 
+21.1 
+ 
+17.6 
+ 
+18.4 
+ 
+13.2 
+ 
+13.2 
+ 
+12.0 
+Brazil
+ 
+0.2 
+ 
+0.1 
+ 
+— 
+ 
+2.8 
+ 
+2.1 
+ 
+2.1 
+ 8.1 
+ 6.8 
+ 
+1.7 
+Argentina
+ 
+0.1 
+ 
+— 
+ 
+— 
+ 
+0.5 
+ 
+0.3 
+ 
+0.4 
+ 
+11.4 
+ 
+9.7 
+ 
+7.9 
+South America 
+ 
+0.3 
+ 
+0.2 
+ 
+0.1 
+ 
+4.3 
+ 
+3.1 
+ 
+3.6 
+ 
+7.2 
+ 
+6.2 
+ 
+2.6 
+United Kingdom
+ 
+0.4 
+ 
+0.2 
+ 
+0.2 
+ 
+2.7 
+ 
+1.9 
+ 
+2.0 
+ 13.0 
+ 12.9 
+ 
+11.8 
+Germany
+ 
+0.3 
+ 
+0.2 
+ 
+0.2 
+ 
+4.0 
+ 
+3.3 
+ 
+3.0 
+ 
+8.3 
+ 
+7.4 
+ 
+5.7 
+EU20 (d)
+ 
+1.3 
+ 
+1.0 
+ 
+0.9 
+ 
+17.9 
+ 
+13.7 
+ 
+13.7 
+ 
+7.4 
+ 
+7.1 
+ 
+6.4 
+Turkey
+ 
+— 
+ 
+0.1 
+ 
+0.1 
+ 
+0.5 
+ 
+0.8 
+ 
+0.8 
+ 
+10.1 
+ 
+12.4 
+ 
+9.7 
+Europe
+ 
+1.4 
+ 
+1.1 
+ 
+1.0 
+ 
+19.2 
+ 
+15.1 
+ 
+15.1 
+ 
+7.3 
+ 
+7.2 
+ 
+6.4 
+China (e)
+ 
+0.6 
+ 
+0.6 
+ 
+0.6 
+ 
+26.1 
+ 
+25.2 
+ 
+26.3 
+ 2.2 
+ 2.4 
+ 
+2.4 
+Australia
+ 
+0.1 
+ 
+0.1 
+ 
+0.1 
+ 
+1.1 
+ 
+0.9 
+ 
+1.1 
+ 6.0 
+ 6.5 
+ 
+6.8 
+India
+ 
+0.1 
+ 
+0.1 
+ 
+— 
+ 
+3.8 
+ 
+2.8 
+ 
+3.5 
+ 
+2.0 
+ 
+1.7 
+ 
+1.0 
+ASEAN (f)
+ 
+0.1 
+ 
+0.1 
+ 
+0.1 
+ 
+1.8 
+ 
+1.3 
+ 
+1.4 
+ 
+5.9 
+ 
+5.3 
+ 
+5.3 
+Russia
+ 
+— 
+ 
+— 
+ 
+— 
+ 
+1.8 
+ 
+1.5 
+ 
+1.7 
+ 
+1.6 
+ 
+0.9 
+ 
+1.2 
+International Markets Group
+ 
+0.4 
+ 
+0.3 
+ 
+0.3 
+ 
+21.2 
+ 
+17.5 
+ 
+18.7 
+ 
+1.9 
+ 
+1.7 
+ 
+1.8 
+Global / Total Company
+ 
+5.5 
+ 
+4.5 
+ 
+4.2 
+ 
+91.9 
+ 
+78.5 
+ 
+82.1 
+ 6.0 %
+ 5.8 %
+ 5.1 %
+__________
+(a)
+Retail sales represents primarily sales by dealers and is based, in part, on estimated vehicle registrations; includes medium and heavy trucks.
+(b)
+Industry volume is an internal estimate based on publicly available data collected from various government, private, and public sources around the 
+globe; includes medium and heavy trucks.
+(c)
+Market share represents reported retail sales of our brands as a percent of total industry volume in the relevant market or region.
+(d)
+EU20 markets are United Kingdom, Germany, France, Italy, Spain, Austria, Belgium, Czech Republic, Denmark, Finland, Greece, Hungary, Ireland, 
+the Netherlands, Norway, Poland, Portugal, Romania, Sweden, and Switzerland.
+(e)
+China includes Taiwan; China market share includes Ford brand and JMC brand vehicles produced and sold by our unconsolidated affiliates.
+(f)
+ASEAN includes Philippines, Thailand, and Vietnam.  
+U.S. Sales by Type
+The following table shows U.S. retail sales volume and U.S. wholesales segregated by truck, sport utility vehicle 
+(“SUV”), and car sales.  U.S. retail sales volume reflects transactions with (i) retail and fleet customers (as reported by 
+dealers), (ii) government, and (iii) Ford management.  U.S. wholesales reflect sales to dealers.
+U.S. Retail Sales
+U.S. Wholesales
+2020
+2021
+2020
+2021
+Trucks
+ 
+1,102,097 
+ 
+1,011,198 
+ 
+953,165 
+ 
+942,472 
+SUVs
+ 
+749,583 
+ 
+827,278 
+ 
+712,623 
+ 
+724,539 
+Cars
+ 
+193,064 
+ 
+67,479 
+ 
+160,449 
+ 
+49,470 
+Total Vehicles 
+ 
+2,044,744 
+ 
+1,905,955 
+ 
+1,826,237 
+ 
+1,716,481 
+Item 1.  Business (Continued) 
+5

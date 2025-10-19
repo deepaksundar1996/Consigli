@@ -1,0 +1,180 @@
+33
+Maturity structure hedging instruments
+The following table illustrates a breakdown of the 
+nominals of the hedging instruments according to 
+their maturity structure:
+	
+	
+	
+31 December 2023	
+Maturity within	
+Maturity between	
+Maturity later	
+Total 
+in euro thousand	
+one year	
+one and five years	
+than five years	
+Nominal
+Assets	
+	
+Combined derivatives (FX and IRS)	
+95,235	
+–	
+–	
+95,235
+Interest Rate Derivatives	
+750,000	
+1,750,000	
+1,850,000	
+4,350,000
+Liabilities	
+	
+Foreign Currency Derivatives	
+451,467	
+86,275	
+579,659	
+1,117,401
+Interest Rate Derivatives	
+3,202,208	
+9,422,114	
+3,326,688	
+15,951,010
+The following table summarises the key information 
+on the hedging instruments for each risk category: 
+31 December 2023	
+	
+Fair Values
+in euro thousand	
+	
+Assets	
+Liabilities	
+Change in values  
+	
+	
+	
+	
+of hedged items
+Combined risk (FX and IRS)	
+–	
+1,137,972	
+35,554
+Interest rate risk	
+–	
+19,401,420	
+846,479
+31 December 2022	
+	
+Fair Values
+in euro thousand	
+	
+Assets	
+Liabilities	
+Change in values  
+	
+	
+	
+	
+of hedged items
+Combined risk (FX and IRS)	
+–	
+1,312,416	
+146,129
+Interest rate risk	
+–	
+20,387,102	
+1,973,442
+31 December 2023	
+	
+Fair Values
+in euro thousand	
+	
+Assets	
+Liabilities	
+Change in values  
+	
+	
+	
+	
+of hedged items
+Fair value hedges
+Combined risk (FX and IRS)	
+130,302	
+198,344	
+37,437
+Interest rate risk	
+169,768	
+1,084,664	
+837,569
+31 December 2022	
+	
+Fair Values
+in euro thousand	
+	
+Assets	
+Liabilities	
+Change in values  
+	
+	
+	
+	
+of hedged items
+Fair value hedges
+Combined risk (FX and IRS)	
+79,557	
+159,462	
+(143,992)
+Interest rate risk	
+66,080	
+1,771,717	
+(1,967,639)
+The following table summarises the key information 
+on hedged items for each risk category:
+	
+	
+	
+* Adjusted prior year calculation error
+31 December 2022	
+Maturity within	
+Maturity between	
+Maturity later	
+Total 
+in euro thousand	
+one year	
+one and five years	
+than five years	
+Nominal
+Assets	
+	
+Combined derivatives (FX and IRS)	
+–	
+567,454	
+–	
+567,454
+Interest Rate Derivatives	
+750,000	
+750,000	
+–	
+1,500,000
+Liabilities	
+	
+Combined derivatives (FX and IRS)	
+166,237	
+88,769	
+600,829	
+855,835
+Interest Rate Derivatives	
+5,283,208	
+10,504,318	
+4,846,691	
+20,634,217
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*

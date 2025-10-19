@@ -1,0 +1,132 @@
+20
+banks, and derivatives with financial institutions. 
+The interest income and expenses are presented 
+as non-cash items in the Cash flow statement. 
+Total interest income arising on financial assets 
+measured at amortized cost amounted to euro 
+1,630 million (2022: euro 834 million). Total interest 
+expense arising on financial liabilities measured at 
+amortized costs amounted to euro 836 million 
+(2022: 388 million). Total interest income arising on 
+financial assets included in a fair value hedge rela-
+tionship amounted to euro 1 million (2022: euro 
+12,8 million). Total interest expense on financial 
+liabilities included in a fair value hedge relationship 
+amounted to euro 855 million (2022: euro 276 million). 
+Total interest income on derivatives not included in a 
+hedge relationship amounted to euro 334 million 
+(2022: euro 142 million). Total interest expense on 
+	 04	 Annual Management Report
+	 08	 Report of the Supervisory Board
+	 10	 Financial statements
+	 10	 Income Statement and Statement 
+of comprehensive ­income for the 
+year ended 31 December 2023
+	 11	 Balance Sheet at 31 December 
+2023
+	 12	 Cash Flow Statement for the year 
+ended 31 December 2023
+	 13	 Statement of Changes in Equity
+	 14	 Notes to the Financial Statements
+	 15	   1.	Significant accounting policies
+	 19	   2.	Interest income and expense
+	 20	   3.	Other financial income and 
+­expenses
+	 20	   4.	Reversal of impairment / (impair-
+ment loss) on financial 
+­receivables
+	 20	   5.	Result from financial 
+­transactions
+	 21	   6.	Miscellaneous income & 
+­expenses
+	 22	   7.	Taxes
+	 22	   8.	Remuneration of Board of 
+­Directors
+	 23	   9.	Receivables from BMW Group 
+companies
+	 24	 10.	Other receivables
+	 24	 11.	Cash and cash equivalents
+	 24	 12.	.Equity
+	 25	 13.	Debt securities
+	 27	 14.	Loans due to banks
+	 27	 15.	Liabilities due to BMW Group 
+companies
+	 28	 16.	Movement schedule liabilities
+	 28	 17.	Deferred tax liability
+	 28	 18.	Financial instruments
+	 34	 19.	Risk management
+	 40	 20.	Related parties
+	 41	 21.	Subsequent events
+	 42	 Other information
+	 42	 Independent auditor’s report
+	 42	 Statutory rules as to appropriation 
+of result
+	 44	 Declaration by the Supervisory 
+Board
+	 45	 Independent auditor’s report
+derivatives not included in a hedge relationship 
+amounted to euro 248 million (2022: euro 298 million).
+An interest settlement between the Company 
+and BMW AG is established in order to ensure that 
+the Company earns an “at arm’s length” net interest 
+result for its financing activity based on its function 
+and risk profile as a strategic liquidity reserve provider 
+to BMW AG and its focus on the financing business 
+of BMW Group. The Company paid a liquidity fee of 
+euro 21.8 million (2022: received euro 65.9 million), 
+which is presented as “interest related expenses” in 
+the income statement. In addition, BMW AG was 
+paid a guarantee fee of euro 34 million (2022: euro 39 
+million), as the latter unconditionally and irrevocably 
+guarantees the Company’s issuances on the capital 
+markets.
+[3] Other financial income and expenses
+The item comprises a loss of euro 2 million (2022: loss 
+of 2.5 million) due to foreign exchange rate differences.
+[4] Reversal of impairment / (impairment loss) on 
+financial receivables
+The Company recognised an allowance for expected 
+credit losses according to IFRS 9 in respect of Re-
+ceivables from BMW Group companies measured at 
+amortised cost. This resulted in an impairment 
+­release of euro 71 thousand (2022: expense of 4.1 
+million).
+Per year end 2022, the Company impaired all 
+deposits with Russian group companies. As a result, 
+during 2023 no impairments have been recognised 
+and no changes in estimates occurred that resulted in 
+adjusting the impairments recognised.
+[5]
+The change of the result from financial transac-
+tions to a loss of euro 528.9 million (2022: profit of 
+euro  532.3  million) is the result of the fair value 
+measurement of financial instruments.
+The revaluation of derivatives not included in a 
+hedge relationship proves to be the main driver of this 
+result and is related to interest rate swaps and cross 
+currency swaps to hedge the portfolio of receivables 
+with a fixed rate from BMW Group companies (see 
+note 9 ). The decrease in profit was caused by a 
+decline of the 2-year euro swap curve compared to 
+2022, as well as the cross-currency swap curves of 
+various currencies.
+	
+	
+	
+in euro thousand	
+	
+2023	
+2022
+Ineffective portion of financial instruments included in a hedge relationship	
+	
+(7,027)	
+7,940
+Revaluation of derivatives not included in a hedge relationship	
+	
+(521,910)	
+524,320	
+Total	
+	
+(528,937)	
+532,260
+Result from financial transactions

@@ -1,0 +1,226 @@
+ 
+ 
+31 
+ 
+ 
+ 
+ 
+% 
+EUR 
+GBP 
+AUD
+RUB 
+JPY
+ZAR 
+ 
+ 
+ 
+ 
+interest rate for 6 months 
+(0.05) 
+0.62 
+0.25
+8.80 
+(0.08)
+5.36 
+interest rate for one year 
+(0.49) 
+0.83 
+0.58
+8.70 
+(0.10)
+5.47 
+interest rate for five years 
+0.02 
+1.25 
+2.08
+7.18 
+(0.15)
+6.80 
+interest rate for 10 years 
+0.30 
+1.19 
+2.51
+6.59 
+(0.10)
+7.95 
+ 
+Interest rates taken from interest rate curves were adjusted, where necessary, to take account of the credit quality and 
+risk of the underlying financial instrument. Derivative financial instruments are measured at their fair value. The fair values 
+of derivative financial instruments are determined using measurement models, because of which there is a risk that the 
+amounts calculated could differ from realisable market prices on disposal. Observable financial market prices are taken 
+into account in the measurement of derivative financial instruments. The valuation takes into account the Company’s own 
+default risk and that of counterparties in the form of credit default swap (CDS) spreads which have appropriate terms, and 
+which can be observed on the market. 
+ 
+Financial instruments measured at fair value are allocated to different levels: 
+1. Level 1 inputs are quoted prices (unadjusted) in active markets for identical assets or liabilities that the entity can 
+access at the measurement date;  
+2. Level 2 inputs are inputs other than quoted prices included within level 1 that are observable for the asset or liability, 
+either directly or indirectly; 
+3. Level 3 inputs are unobservable inputs for the asset or liability. 
+At 31 December 2022 the financial assets and liabilities measured at fair value according to IFRS 9 are classified as 
+follows in the measurement levels in accordance with IFRS 13: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+in euro thousand 
+Level hierarchy in accordance with IFRS 13 
+ 
+ 
+Level 1 
+ 
+Level 2 
+ 
+Level 3 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Derivative instruments (assets) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fair value hedges 
+- 
+ 
+145,638 
+ 
+- 
+ 
+ 
+Other derivative instruments 
+- 
+ 
+1,169,148 
+ 
+- 
+ 
+ 
+Derivative instruments (liabilities) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fair value hedges 
+- 
+ 
+1,931,179 
+ 
+- 
+ 
+ 
+Other derivative instruments 
+- 
+ 
+455,680 
+ 
+- 
+ 
+ 
+  
+At 31 December 2021 the financial assets and liabilities measured at fair value according to IFRS 9 are classified as 
+follows in the measurement levels in accordance with IFRS 13: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+in euro thousand 
+Level hierarchy in accordance with IFRS 13 
+ 
+ 
+Level 1 
+ 
+Level 2 
+ 
+Level 3 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Derivative instruments (assets) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fair value hedges 
+- 
+ 
+488,621 
+ 
+- 
+ 
+ 
+Other derivative instruments 
+- 
+ 
+383,695 
+ 
+- 
+ 
+ 
+Derivative instruments (liabilities) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fair value hedges 
+- 
+ 
+164,092 
+ 
+- 
+ 
+ 
+Other derivative instruments 
+- 
+ 
+498,002 
+ 
+- 
+ 
+ 
+  
+The other derivative instruments are derivatives not included in a hedge relationship and are related to interest rate swaps 
+and foreign currency swaps to hedge the portfolio of fixed rated receivables from BMW Group companies. 
+There were no reclassifications within the level hierarchy either in the financial year 2022 or in the financial year 2021. 
+Where the fair value is required for a financial instrument for disclosure purposes, the discounted cash flow method was 
+used, taking account of the BMW Group’s credit risk. These fair values are allocated as Level 2. The fair value of level 2 
+financial instruments is determined using valuation techniques (the income approach) which maximise the use of 
+observable market data and rely as little as possible on entity-specific estimates. Financial instruments recognised at fair 
+value for which no market prices are available, are categorised as Level 3. Level 3 financial assets relate mainly to 
+marketable securities of the Company. The valuation technique to determine the fair value of these marketable securities 

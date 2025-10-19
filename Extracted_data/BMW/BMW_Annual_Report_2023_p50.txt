@@ -1,0 +1,147 @@
+50
+	 04	 Annual Management Report
+	 08	 Report of the Supervisory Board
+	 10	 Financial statements
+	 10	 Income Statement and Statement 
+of comprehensive ­income for the 
+year ended 31 December 2023
+	 11	 Balance Sheet at 31 December 
+2023
+	 12	 Cash Flow Statement for the year 
+ended 31 December 2023
+	 13	 Statement of Changes in Equity
+	 14	 Notes to the Financial Statements
+	 15	   1.	Significant accounting policies
+	 19	   2.	Interest income and expense
+	 20	   3.	Other financial income and 
+­expenses
+	 20	   4.	Reversal of impairment / (impair-
+ment loss) on financial 
+­receivables
+	 20	   5.	Result from financial 
+­transactions
+	 21	   6.	Miscellaneous income & 
+­expenses
+	 22	   7.	Taxes
+	 22	   8.	Remuneration of Board of 
+­Directors
+	 23	   9.	Receivables from BMW Group 
+companies
+	 24	 10.	Other receivables
+	 24	 11.	Cash and cash equivalents
+	 24	 12.	.Equity
+	 25	 13.	Debt securities
+	 27	 14.	Loans due to banks
+	 27	 15.	Liabilities due to BMW Group 
+companies
+	 28	 16.	Movement schedule liabilities
+	 28	 17.	Deferred tax liability
+	 28	 18.	Financial instruments
+	 34	 19.	Risk management
+	 40	 20.	Related parties
+	 41	 21.	Subsequent events
+	 42	 Other information
+	 42	 Independent auditor’s report
+	 42	 Statutory rules as to appropriation 
+of result
+	 44	 Declaration by the Supervisory 
+Board
+	 45	 Independent auditor’s report
+Report on the other information included in the 
+annual report
+The annual report contains other information. This 
+includes all information in the annual report in addition 
+to the financial statements and our auditor’s report 
+thereon.
+Based on the procedures performed as set out 
+below, we conclude that the other information:
+− is consistent with the financial statements and 
+does not contain material misstatements; and
+− contains all the information regarding the directors’ 
+report and the other information that is required by 
+Part 9 of Book 2 of the Dutch Civil Code.
+We have read the other information. Based on our 
+knowledge and the understanding obtained in our 
+audit of the financial statements or otherwise, we have 
+considered whether the other information contains 
+material misstatements.
+By performing our procedures, we comply with 
+the requirements of Part 9 of Book 2 of the Dutch 
+Civil Code and the Dutch Standard 720. The scope of 
+such procedures was substantially less than the 
+scope of those procedures performed in our audit of 
+the financial statements.
+The board of directors is responsible for the prep-
+aration of the other information, including the directors’ 
+report and the other information in accordance with 
+Part 9 of Book 2 of the Dutch Civil Code.
+Report on other legal and regulatory require-
+ments and ESEF
+Our appointment
+We were appointed as auditors of BMW Finance N.V. 
+on 6 April 2020 by the supervisory board. This fol-
+lowed the passing of a resolution by the shareholders 
+at the annual general meeting held on 6 April 2020. 
+Our appointment has been renewed annually by 
+shareholders and now represents a total period of 
+uninterrupted engagement of four years.
+European Single Electronic Format (ESEF)
+BMW Finance N.V. has prepared the annual report, 
+including the financial statements, in ESEF. The 
+­requirements for this format are set out in the Com-
+mission Delegated Regulation (EU) 2019/815 with 
+regard to regulatory technical standards on the speci-
+fication of a single electronic reporting format (these 
+requirements are hereinafter referred to as: the RTS 
+on ESEF).
+In our opinion, the annual report prepared in 
+XHTML format, including the financial statements of 
+BMW Finance N.V., complies in all material respects 
+with the RTS on ESEF.
+The board of directors is responsible for preparing 
+the annual report, including the financial statements in 
+accordance with the RTS on ESEF.
+Our responsibility is to obtain reasonable assur-
+ance for our opinion whether the annual report com-
+plies with the RTS on ESEF.
+We performed our examination in accordance 
+with Dutch law, including Dutch Standard 3950N ‘As-
+suranceopdrachten inzake het voldoen aan de criteria 
+voor het opstellen van een digitaal verantwoordings-
+document’ (assurance engagements relating to 
+compliance with criteria for digital reporting).
+Our examination included amongst others:
+− Obtaining an understanding of the entity’s finan-
+cial reporting process, including the preparation 
+of the annual report in XHTML format.
+− dentifying and assessing the risks that the annual 
+report does not comply in all material respects 
+with the RTS on ESEF and designing and per-
+forming further assurance procedures responsive 
+to those risks to provide a basis for our opinion, 
+including examining whether the annual report in 
+XHTML format is in accordance with the RTS on 
+ESEF.
+No prohibited non-audit services
+To the best of our knowledge and belief, we have not 
+provided prohibited non-audit services as referred to in 
+article 5(1) of the European Regulation on specific re-
+quirements regarding statutory audit of public-interest 
+entities.
+Services rendered
+The services, in addition to the audit, that we have 
+provided to the Company, for the period to which our 
+statutory audit relates, are disclosed in note 6 to the 
+financial statements.
+Responsibilities for the financial statements 
+and the audit
+Responsibilities of the board of directors and the 
+supervisory board for the financial statements
+The board of directors is responsible for:
+− the preparation and fair presentation of the finan-
+cial statements in accordance with EU-IFRS and 
+Part 9 of Book 2 of the Dutch Civil Code; and for
+− such internal control as the board of directors de-
+termines is necessary to enable the preparation of 
+the financial statements that are free from material 
+misstatement, whether due to fraud or error.

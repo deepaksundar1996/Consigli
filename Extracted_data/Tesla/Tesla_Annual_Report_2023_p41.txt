@@ -1,0 +1,40 @@
+ASU 2020-06
+In August 2020, the FASB issued ASU 2020-06, Accounting for Convertible Instruments and Contracts in an Entity’s Own Equity. The ASU simplifies
+the accounting for convertible instruments by removing certain separation models in ASC 470-20, Debt—Debt with Conversion and Other Options, for
+convertible instruments. The ASU updates the guidance on certain embedded conversion features that are not required to be accounted for as derivatives
+under Topic 815, Derivatives and Hedging, or that do not result in substantial premiums accounted for as paid-in capital, such that those features are no
+longer required to be separated from the host contract. The convertible debt instruments will be accounted for as a single liability measured at amortized
+cost. This will also result in the interest expense recognized for convertible debt instruments to be typically closer to the coupon interest rate when
+applying the guidance in Topic 835, Interest. Further, the ASU made amendments to the EPS guidance in Topic 260 for convertible debt instruments, the
+most significant impact of which is requiring the use of the if-converted method for diluted EPS calculation, and no longer allowing the net share
+settlement method. The ASU also made revisions to Topic 815-40, which provides guidance on how an entity must determine whether a contract qualifies
+for a scope exception from derivative accounting. The amendments to Topic 815-40 change the scope of contracts that are recognized as assets or
+liabilities.
+On January 1, 2021, we adopted the ASU using the modified retrospective method. We recognized a favorable $211 million cumulative effect of
+initially applying the ASU as an adjustment to the January 1, 2021 opening balance of accumulated deficit. Due to the recombination of the equity
+conversion component of our convertible debt remaining outstanding, additional paid in capital was reduced by $474 million and convertible senior notes
+(mezzanine equity) was reduced by $51 million. The removal of the remaining debt discounts recorded for this previous separation had the effect of
+increasing our net debt balance by $269 million and we reduced property, plant and equipment by $45 million related to previously capitalized interest.
+The prior period consolidated financial statements have not been retrospectively adjusted and continue to be reported under the accounting standards in
+effect for those periods.
+Note 3 – Digital Assets, Net
+During the years ended December 31, 2023 and 2022, we purchased and/or received immaterial amounts of digital assets. During the year ended
+December 31, 2023, we recorded an immaterial amount of impairment losses on digital assets. During the year ended December 31, 2022, we recorded
+$204 million of impairment losses on digital assets and realized gains of $64 million in connection with converting our holdings of digital assets into fiat
+currency. The gains are presented net of impairment losses in Restructuring and other in the consolidated statements of operations. As of December 31,
+2023 and 2022, the carrying value of our digital assets held reflects cumulative impairment of $204 million.
+Note 4 – Goodwill and Intangible Assets
+Goodwill increased $59 million within the automotive segment from $194 million as of December 31, 2022 to $253 million as of December 31, 2023
+primarily from a business combination, net of the impact of a divestiture. There were no accumulated impairment losses as of December 31, 2023 and
+2022.
+The net carrying value of our intangible assets decreased from $215 million as of December 31, 2022 to $178 million as of December 31, 2023
+mainly from amortization.
+Note 5 – Fair Value of Financial Instruments
+ASC 820, Fair Value Measurements (“ASC 820”) states that fair value is an exit price, representing the amount that would be received to sell an
+asset or paid to transfer a liability in an orderly transaction between market participants. As such, fair value is a market-based measurement that should
+be determined based on assumptions that market participants would use in pricing an asset or a liability. The three-tiered fair value hierarchy, which
+prioritizes which inputs should be used in measuring fair value, is comprised of: (Level I) observable inputs such as quoted prices in active markets; (Level
+II) inputs other than quoted prices in active markets that are observable either directly or indirectly and (Level III) unobservable inputs for which there is
+little or no market data. The fair value hierarchy requires the use of observable market data when available in determining fair value. Our assets and
+liabilities that were measured at fair value on a recurring basis were as follows (in millions):
+70

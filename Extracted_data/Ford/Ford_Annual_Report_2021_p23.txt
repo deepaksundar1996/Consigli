@@ -1,0 +1,47 @@
+Inflationary pressure and fluctuations in commodity prices, foreign currency exchange rates, interest rates, 
+and market value of Ford or Ford Credit’s investments, including marketable securities, can have a significant 
+effect on results.  We are exposed to inflationary pressure and a variety of market risks, including the effects of changes 
+in commodity prices, foreign currency exchange rates, and interest rates.  We monitor and manage these exposures as 
+an integral part of our overall risk management program, which recognizes the unpredictability of markets and seeks to 
+reduce potentially adverse effects on our business.  Changes in commodity prices (from tariffs, as discussed above under 
+“With a global footprint, Ford’s results could be adversely affected by economic, geopolitical, protectionist trade policies, or 
+other events, including tariffs,” or otherwise), currency exchange rates, and interest rates cannot always be predicted, 
+hedged, or offset with price increases to eliminate earnings volatility.  As a result, significant changes in commodity prices, 
+foreign currency exchange rates, or interest rates could have a substantial adverse effect on our financial condition or 
+results of operations.  See Item 7 and Item 7A for additional discussion of currency, commodity price, and interest rate 
+risks.  In addition, our results are impacted by fluctuations in the market value of our investments, including our Rivian 
+marketable securities, with unrealized gains and losses that could be material in any period.
+Financial Risks
+Ford and Ford Credit’s access to debt, securitization, or derivative markets around the world at competitive 
+rates or in sufficient amounts could be affected by credit rating downgrades, market volatility, market disruption, 
+regulatory requirements, or other factors.  Ford and Ford Credit’s ability to obtain unsecured funding at a reasonable 
+cost is dependent on their credit ratings or their perceived creditworthiness.  Further, Ford Credit’s ability to obtain 
+securitized funding under its committed asset-backed liquidity programs and certain other asset-backed securitization 
+transactions is subject to having a sufficient amount of assets eligible for these programs, as well as Ford Credit’s ability 
+to obtain appropriate credit ratings and, for certain committed programs, derivatives to manage the interest rate risk.  Over 
+time, and particularly in the event of credit rating downgrades, market volatility, market disruption, or other factors, Ford 
+Credit may reduce the amount of receivables it purchases or originates because of funding constraints.  The 
+discontinuance of LIBOR is one such risk that could cause market volatility or disruption and could adversely affect Ford 
+Credit’s access to the debt, securitization, or derivative markets and increase its cost of funding and hedging.  In addition, 
+Ford Credit may reduce the amount of receivables it purchases or originates if there is a significant decline in the demand 
+for the types of securities it offers or Ford Credit is unable to obtain derivatives to manage the interest rate risk associated 
+with its securitization transactions.  A significant reduction in the amount of receivables Ford Credit purchases or 
+originates would significantly reduce its ongoing results of operations and could adversely affect its ability to support the 
+sale of Ford vehicles.
+Ford’s receipt of government incentives could be subject to reduction, termination, or clawback.  We receive 
+economic benefits from national, state, and local governments in various regions of the world in the form of incentives 
+designed to encourage manufacturers to establish, maintain, or increase investment, workforce, or production.  These 
+incentives may take various forms, including grants, loan subsidies, or tax abatements or credits.  The impact of these 
+incentives can be significant in a particular market during a reporting period.   A decrease in, expiration without renewal of, 
+or other cessation or clawback of government incentives for any of our business units, as a result of administrative 
+decision or otherwise, could have a substantial adverse impact on our financial condition or results of operations.  Until 
+2021, most of our manufacturing facilities in South America were located in Brazil, where the state or federal governments 
+historically offered significant incentives to manufacturers to encourage capital investment, increase manufacturing 
+production, and create jobs.  As a result, the performance of our South American operations had been impacted favorably 
+by government incentives to a substantial extent.  The federal government in Brazil has levied assessments against us 
+concerning the federal incentives we previously received, and the State of São Paulo has challenged the grant to us of tax 
+incentives by the State of Bahia.  See Note 2 of the Notes to the Financial Statements for discussion of our accounting for 
+government incentives, and “Item 3. Legal Proceedings” for a discussion of tax proceedings in Brazil and the potential 
+requirement for us to post collateral.
+Item 1A. Risk Factors (Continued)
+23

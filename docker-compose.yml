@@ -1,0 +1,59 @@
+version: "3.9"
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    container_name: rag-api
+    environment:
+     
+      
+
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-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}
+      - OPENAI_CHAT_MODEL=${OPENAI_CHAT_MODEL:-gpt-4.1}
+      - ALLOWED_MODELS=${ALLOWED_MODELS:-gpt-4o,gpt-4o-mini,gpt-4.1,gpt-4.1-mini,gpt-5}
+      - CAPTION_MODEL=${CAPTION_MODEL:-gpt-4o}
+      - ENABLE_IMAGE_CAPTIONS=${ENABLE_IMAGE_CAPTIONS:-1}
+      - ENABLE_IMAGE_OCR=${ENABLE_IMAGE_OCR:-1}
+      - OCR_LANG=${OCR_LANG:-eng}
+      - RENDER_PAGE_SNAPSHOTS=${RENDER_PAGE_SNAPSHOTS:-1}
+      - RENDER_DPI=${RENDER_DPI:-300} 
+      - CHUNK_SIZE=${CHUNK_SIZE:-700}
+      - CHUNK_OVERLAP=${CHUNK_OVERLAP:-150}
+      - TOP_K=${TOP_K:-15}
+      - FORCE_REINDEX=${FORCE_REINDEX:-0}
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./Data:/app/Data
+      - ./Extracted_data:/app/Extracted_data
+      - ./faiss_index:/app/faiss_index
+    ports:
+      - "8000"
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:8000/health"]
+      interval: 20s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  streamlit:
+    build:
+      context: .
+      dockerfile: Dockerfile.streamlit
+    container_name: rag-streamlit
+    environment:
+      
+      - API_BASE=http://api:8000
+
+      
+      - STREAMLIT_SERVER_HEADLESS=true
+      - STREAMLIT_SERVER_ENABLE_CORS=true
+      - STREAMLIT_SERVER_ENABLE_XSRF_PROTECTION=true
+      - STREAMLIT_BROWSER_GATHER_USAGE_STATS=false
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "8501:8501"
+    restart: unless-stopped

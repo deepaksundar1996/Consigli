@@ -1,0 +1,120 @@
+Furthermore, significant judgment is required in evaluating our tax positions. In the ordinary course of business, there are many transactions and
+calculations for which the ultimate tax settlement is uncertain. As a result, we recognize the effect of this uncertainty on our tax attributes or taxes
+payable based on our estimates of the eventual outcome. These effects are recognized when, despite our belief that our tax return positions are
+supportable, we believe that it is more likely than not that some of those positions may not be fully sustained upon review by tax authorities. We are
+required to file income tax returns in the U.S. and various foreign jurisdictions, which requires us to interpret the applicable tax laws and regulations in
+effect in such jurisdictions. Such returns are subject to audit by the various federal, state and foreign taxing authorities, who may disagree with respect to
+our tax positions. We believe that our consideration is adequate for all open audit years based on our assessment of many factors, including past
+experience and interpretations of tax law. We review and update our estimates in light of changing facts and circumstances, such as the closing of a tax
+audit, the lapse of a statute of limitations or a change in estimate. To the extent that the final tax outcome of these matters differs from our expectations,
+such differences may impact income tax expense in the period in which such determination is made.
+Results of Operations
+Revenues
+ 
+Year Ended December 31,
+2023 vs. 2022 Change
+2022 vs. 2021 Change
+(Dollars in millions)
+2023
+2022
+2021
+$
+%
+$
+%
+Automotive sales
+$
+78,509 
+$
+67,210 
+$
+44,125 
+$
+11,299 
+17 %
+$
+23,085 
+52 %
+Automotive regulatory credits
+1,790 
+1,776 
+1,465 
+14 
+1 %
+311 
+21 %
+Automotive leasing
+2,120 
+2,476 
+1,642 
+(356)
+(14)%
+834 
+51 %
+Total automotive revenues
+82,419 
+71,462 
+47,232 
+10,957 
+15 %
+24,230 
+51 %
+Services and other
+8,319 
+6,091 
+3,802 
+2,228 
+37 %
+2,289 
+60 %
+Total automotive & services and other segment
+revenue
+90,738 
+77,553 
+51,034 
+13,185 
+17 %
+26,519 
+52 %
+Energy generation and storage segment revenue
+6,035 
+3,909 
+2,789 
+2,126 
+54 %
+1,120 
+40 %
+Total revenues
+$
+96,773 
+$
+81,462 
+$
+53,823 
+$
+15,311 
+19 %
+$
+27,639 
+51 %
+Automotive & Services and Other Segment
+Automotive sales revenue includes revenues related to cash and financing deliveries of new Model S, Model X, Semi, Model 3, Model Y, and
+Cybertruck vehicles, including access to our FSD Capability features and their ongoing maintenance, internet connectivity, free Supercharging programs
+and over-the-air software updates. These deliveries are vehicles that are not subject to lease accounting.
+Automotive regulatory credits includes sales of regulatory credits to other automotive manufacturers. Our revenue from automotive regulatory
+credits is directly related to our new vehicle production, sales and pricing negotiated with our customers. We monetize them proactively as new vehicles
+are sold based on standing arrangements with buyers of such credits, typically as close as possible to the production and delivery of the vehicle or
+changes in regulation impacting the credits.
+Automotive leasing revenue includes the amortization of revenue for vehicles under direct operating lease agreements. Additionally, automotive
+leasing revenue includes direct sales-type leasing programs where we recognize all revenue associated with the sales-type lease upon delivery to the
+customer.
+Services and other revenue consists of sales of used vehicles, non-warranty after-sales vehicle services, body shop and parts, paid Supercharging,
+vehicle insurance revenue and retail merchandise.
+2023 compared to 2022
+Automotive sales revenue increased $11.30 billion, or 17%, in the year ended December 31, 2023 as compared to the year ended December 31,
+2022, primarily due to an increase of 473,382 combined Model 3 and Model Y cash deliveries from production ramping of Model Y globally. The increase
+was partially offset by a lower average selling price on our vehicles driven by overall price reductions year over year, sales mix, and a negative impact
+from the United States dollar strengthening against other foreign currencies in the year ended December 31, 2023 compared to the prior year.
+Automotive regulatory credits revenue increased $14 million, or 1%, in the year ended December 31, 2023 as compared to the year ended
+December 31, 2022.
+38

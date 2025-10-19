@@ -1,0 +1,126 @@
+Mobility Segment
+In our Mobility segment, our 2020 EBIT loss was $111 million higher than 2019.  The $1.1 billion EBIT loss reflected 
+our strategic investments in 2020 as we continued to expand our capabilities in autonomous vehicles and mobility 
+businesses.
+Ford Credit Segment
+The tables below provide full year 2020 key metrics and the change in full year 2020 EBT compared with full year 
+2019 by causal factor for the Ford Credit segment.
+2019
+2020
+H / (L)
+GAAP Financial Measures
+Total Net Receivables ($B)
+$ 
+142 
+$ 
+132 
+ (7) %
+Loss-to-Receivables (bps) (a)
+ 
+52 
+ 
+36 
+ 
+(16) 
+Auction Values (b)
+$ 
+19,955 
+$ 
+20,600 
+ 3 %
+EBT ($M)
+ 
+2,998 
+ 
+2,608 
+$ 
+(390) 
+ROE (%) (c)
+ 16 %
+ 15 %
+(1) ppt
+Other Balance Sheet Metrics
+Debt ($B)
+$ 
+140 
+$ 
+138 
+ (1) %
+Net Liquidity ($B)
+ 
+33 
+ 
+35 
+ 6 %
+Financial Statement Leverage (to 1) (c)
+ 
+8.5 
+ 
+8.8 
+ 
+0.3 
+__________
+(a)
+U.S. retail financing only.
+(b)
+U.S. 36-month off-lease auction values at full year 2021 mix.
+(c)
+Prior period amounts have been updated as a result of the adoption of ASU 2019-12, Simplifying the Accounting for Income Taxes.  For additional 
+information, see Note 3 of the Notes to the Financial Statements.
+2019
+2020
+H / (L)
+Non-GAAP Financial Measures
+Managed Receivables ($B) (a)
+$ 
+152 
+$ 
+141 
+ (7) %
+Managed Leverage (to 1) (b) (c)
+ 
+7.8 
+ 
+7.5 
+ 
+(0.3) 
+__________
+(a)
+See Non-GAAP Financial Measure Reconciliations section for reconciliation to GAAP.
+(b)
+See Liquidity and Capital Resources – Ford Credit Segment section for reconciliation to GAAP.
+(c)
+Prior period amounts have been updated as a result of the adoption of ASU 2019-12, Simplifying the Accounting for Income Taxes.  For additional 
+information, see Note 3 of the Notes to the Financial Statements.
+Change in EBT by Causal Factor (in millions)
+2019 Full Year EBT
+$ 
+2,998 
+Volume / Mix
+ 
+(173) 
+Financing Margin
+ 
+20 
+Credit Loss
+ 
+(539) 
+Lease Residual
+ 
+304 
+Exchange
+ 
+(9) 
+Other
+ 
+7 
+2020 Full Year EBT
+$ 
+2,608 
+Ford Credit’s loss metrics in 2020 reflected healthy and stable consumer credit conditions, and auction values for off-
+lease vehicles were 3% higher than 2019.
+Ford Credit’s 2020 EBT decreased $390 million from 2019, primarily driven by an increase to the credit loss reserve 
+due to COVID-19 and unfavorable volume and mix due to lower receivables, partially offset by favorable lease residual 
+performance due to improved auction values.
+Item 7.  Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued)
+58

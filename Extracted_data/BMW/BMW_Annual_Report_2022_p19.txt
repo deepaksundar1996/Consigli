@@ -1,0 +1,56 @@
+ 
+ 
+19 
+Derivatives are recognised initially at fair value; attributable transaction costs are recognised in profit or loss 
+as incurred. Subsequent to initial recognition, derivatives are measured at fair value, and changes therein 
+are accounted for as described below. 
+ 
+When the Company holds derivative financial instruments due to risk management policies, but no hedge 
+accounting can be applied in line with IFRS 9, then all changes in its fair value are recognised immediately 
+in profit or loss. 
+Fair value hedges 
+On initial designation of the hedge, the Company formally documents the relationship between the hedging 
+instrument(s) and hedged item(s), including the risk management objectives and strategy in undertaking the 
+hedge transaction, together with the methods that will be used to assess the effectiveness of the hedging 
+relationship. The Company makes an assessment, both at the inception of the hedge relationship as well as 
+through periodic prospective effectiveness assessments to ensure that an economic relationship exists 
+between the hedged item and hedging instrument. Items are hedged on the basis of a constant ratio of one 
+to one between hedging instrument and risk exposure.  
+ 
+Derivative hedging instruments are mainly used to hedge interest rate risks and foreign currency risks 
+relating to debt securities and loans due to banks. Where fair value hedge accounting is applied, changes 
+in fair value of a designated derivative hedging instrument are recognised in the income statement (in Result 
+from financial transactions). In addition, changes in the fair value due to changes in the hedged risk only of 
+the hedged item are recognized in profit or loss and as an adjustment to the carrying value of the hedged 
+item (basis adjustment). The changes in the fair value relating to the ineffective portion of the hedge 
+relationship are recognised in profit or loss within result from financial transactions. Where cross-currency 
+swaps are used as derivative hedging instruments in a fair value hedge, cross currency basis spreads are 
+not designated as part of the hedging relationship. Accordingly, changes in the cross-currency basis spreads 
+are separated from the changes in the market value of the cross currency derivative hedging instruments 
+and are recognized in a separate component of equity (the cost of hedging reserve) to the extent that they 
+are aligned to the hedged item. Subsequently, the cross-currency basis spreads recorded in the cost of 
+hedging reserve are amortized to the income statement over the term of the hedging relationship. 
+The Company discontinues hedge accounting prospectively when the hedge no longer meets the criteria for 
+hedge accounting. Any hedging adjustment made previously to a hedged financial instrument for which the 
+effective interest method is used, is amortised to profit or loss by adjusting the effective interest rate of the 
+hedged item from the date on which amortisation begins over the remaining period of the hedge relationship 
+before discontinuing. If the hedged item is derecognised, then the adjustment is recognised immediately in 
+profit or loss. 
+Impairment 
+Financial assets  
+The Company applies the approach described in IFRS 9 to determine impairment of all trade receivables in 
+place. IFRS 9 requires the implementation of an ‘expected credit loss’ (ECL) model, which aims to be forward 
+looking and requires to recognise an impairment loss for all financial assets as an expected expense. In 
+accordance with this model, valuation allowances for expected credit losses on financial assets classified at 
+amortised cost are recognised in two stages. Impairment allowances on financial assets are measured at 
+initial recognition based on the expected 12-months credit loss (Stage 1). If, at subsequent balance sheet 
+dates, the credit loss risk has increased significantly since the date of initial recognition, the impairment 
+allowance will instead be measured based on the lifetime expected credit losses (Stage 2- general 
+approach). The calculations of impairment allowances on receivables from affiliates are primarily based on 
+information which is available in the market (e.g. ratings and probabilities of default) as well as on internal 
+and external information on recovery rates. The Company generally assumes creditworthiness is impaired 
+if a receivable is more than 90 days overdue. Credit-impaired assets are identified as such on the basis of 
+this definition of default. In the case of credit-impaired assets which had not been credit-impaired at the time 
+they were acquired or originated, an impairment allowance is recognised at an amount equal to lifetime 
+expected credit losses (Stage 3). There were no significant changes in the assumptions or methodology 
+applied in the assessment of expected credit losses, compared with the prior year. 

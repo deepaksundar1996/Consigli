@@ -1,0 +1,161 @@
+27
+[15]
+in euro thousand	
+	
+Outstanding	
+Weighted average	
+Interest range 
+	
+	
+31.12.2023	
+maturity period	
+(in %)
+	
+	
+	
+	
+	
+(in years)	
+	
+Liability due to Parent (BMW Holding B.V.)	
+14,755,000	
+0.11	
+0.21-4.42
+Liability due to affiliated companies	
+520,432	
+0.12	
+3.59-4.16
+Inhouse Bank BMW AG	
+199,386	
+Daily	
+ESTER* + spread
+Trade payables due to BMW Group companies	
+9,904	
+30 days	
+none
+Trade payables due to Parent (BMW Holding B.V.)	
+146,391	
+0	
+0
+Total	
+15,631,113	
+	
+	
+*ESTER = Euro Short Term Rate (per 31-12-2023: 3.882% positive).
+From the total liabilities from BMW Group Companies 
+100% have a fixed interest rate (2022: 100%). The 
+weighted average maturity period and the interest 
+	
+	
+	
+in euro thousand	
+Maturity within	
+Maturity between	
+Maturity later	
+Total 
+	
+one year	
+one and five years	
+than five years	
+2023	
+15,631,113	
+–	
+–	
+15,631,113
+2022	
+14,086,869	
+25,000	
+–	
+14,111,869
+Liabilities due to BMW Group companies
+range for the liability due to BMW Group companies 
+during the financial year 2023 are:
+in euro thousand	
+	
+Outstanding	
+Weighted average	
+Weighted average 
+	
+	
+	
+maturity period (in years)	
+interest rates (in %)
+	
+	
+2023	
+2022	
+2023	
+2022	
+2023	
+2022
+Total	
+	
+1,305,388	 1,684,499	
+10.77	
+9.11	
+1.49	
+0.93
+* Prior period re-presented – for more information refer to the section basis of preparation.
+[14] Loans due to banks
+The average maturity and interest rates are presented 
+in the table below:
+(2022: 90 new liabilities) with a nominal amount of euro 
+12 billion in 2023 (2022: 9 billion), whereof the Compa-
+ny repaid euro 12 billion in 2023 (2022: 9 billion).
+In 2023, the Company issued no new Panda 
+Bonds on the Chinese capital market (2022: 2 new 
+panda bonds with a nominal amount of Chinese ren-
+minbi 4 billion),  and redeemed 2 Panda Bonds with a 
+nominal amount of Chinese renminbi 3.5 billion 
+(2022: redeemed 4 Panda Bonds with a nominal 
+amount of Chinese renminbi 7.5 billion).
+In the year under report the Company did not 
+issue nor redeemed any 144a bonds on the US 
+capital market (2022: nil).
+Debt issuances under these programs have 
+unconditional and irrevocable guarantees from 
+BMW AG.
+*
+For the liabilities these figures were during the finan-
+cial year 2022 as follows:
+in euro thousand	
+	
+Outstanding	
+Weighted average	
+Interest range 
+	
+	
+31.12.2022	
+maturity period	
+(in %)
+	
+	
+	
+	
+	
+(in years)	
+	
+Liability due to Parent (BMW Holding B.V.)	
+12,660,000	
+0.08	
+0.07-2.38
+Liability due to affiliated companies	
+1,213,355	
+0.20	
+-0.05-1.78
+Inhouse Bank BMW AG	
+94,699	
+Daily	
+ESTER* + spread
+Trade payables due to BMW Group companies	
+143,815	
+30 days	
+none
+Total	
+14,111,869	
+	
+* ESTER = Euro Short Term Rate (per 31-12-2022: 0.89% positive).
+Loans due to banks are presented including accrued 
+interest. Prior year figures have been restated as in 
+previous years loans due to banks were presented 
+without accrued interest.

@@ -1,0 +1,149 @@
+16
+Foreign currency gains and losses are reported on 
+a net basis.
+A model is used to determine the impairment 
+losses on financial receivables which is based on 
+expected credit losses and is comprised in the 
+­Impairment loss on financial receivables. More infor-
+mation on the model ­itself can be found und	 er the 
+paragraph “Impairment”.
+The Result from financial transactions include 
+changes in the fair value of financial assets at fair value 
+through profit or loss and gains and losses on hedging 
+instruments that are recognised in profit or loss.
+Income tax
+Income tax expense comprises current and deferred 
+tax. Current tax and deferred tax are recognised in 
+profit or loss except to the extent that they relate to 
+items recognised directly in equity or in other compre-
+hensive income.
+Current tax is the expected tax payable or receiv-
+able on the taxable income or loss for the year, using 
+tax rates enacted or substantively enacted at the 
+­reporting date, and any adjustment to tax payable in 
+respect of previous years. Current tax payable also 
+­includes any tax liability arising from the declaration 
+of dividends (i.e. withholding taxes).
+Deferred tax asset or liability are recognised in 
+respect of temporary differences between the 
+carrying amounts of assets and liabilities for finan-
+cial reporting purposes and the amounts used for 
+taxation purposes. Deferred tax is measured at the 
+tax rates that are expected to be applied to tem-
+porary differences when they reverse, based on 
+the laws that have been enacted or substantively 
+enacted by the reporting date.
+A deferred tax asset or liability is recognised for 
+unused tax losses, tax credits and deductible tempo-
+rary differences. Deferred tax assets are reviewed at 
+each reporting date and are reduced to the extent 
+that it is no longer probable that the related tax benefit 
+will be realised.
+Employee benefits
+In the financial year 2023 all employees participated in 
+a defined contribution plan. The related costs to the 
+defined contribution plan are recognised as Miscella-
+neous expenses in the income statement.
+Earnings per share
+The Company presents basic earnings per share 
+(EPS) data for its ordinary shares. Basic EPS is calcu-
+lated by dividing the profit or loss attributable to 
+ordinary shareholders of the Company by the weight-
+ed average number of ordinary shares outstanding 
+during the period, adjusted for own shares held. 
+There is no program which dilutes the number of 
+shares outstanding. 
+Financial instruments
+Categories of financial assets
+The categories of financial assets that are held by the 
+Company are:
+–	 at amortised costs, and
+–	 financial assets at fair value through profit and loss
+Recognition and derecognition
+Regular way purchases and sales of financial assets 
+are recognised on trade-date, the date on which the 
+Company commits to purchase or sell the asset. 
+Financial assets are derecognised when the rights to 
+receive cash flows from the financial assets have 
+expired or have been transferred and the Company 
+has transferred substantially all the risks and rewards 
+of ownership.
+The Company derecognises a financial liability 
+when its contractual obligations are discharged, 
+cancelled or expired. 
+Measurement
+At initial recognition, the Company measures a 
+financial asset at its fair value plus, in the case of a 
+financial asset not at fair value through profit or 
+loss, transaction costs that are directly attributable 
+to the acquisition of the financial asset. Transaction 
+costs of financial assets carried at fair value through 
+profit or loss are expensed in profit or loss.
+Financial assets at amortised cost are measured 
+at amortised cost using the effective interest method, 
+less any impairment losses.
+Financial assets at fair value through profit or loss 
+are subsequently carried at fair value. Gains or losses 
+arising from changes in the fair value for ‘financial assets 
+at fair value through profit or loss’ are recognised in 
+profit or loss within Result from financial transactions.
+Interest income from financial assets at fair 
+value through profit or loss and interest on loans and 
+receivables are included in the Interest income and 
+expense (note 2).
+Determination of fair value
+Several of the Company’s accounting policies and 
+disclosures require the determination of fair value, for 
+both financial and non-financial assets and liabilities. 
+Fair values have been determined for measurement 
+and/or disclosure purposes. For the methods used 
+see note 18. When applicable, further information 
+about the assumptions made in determining fair 
+	 04	 Annual Management Report
+	 08	 Report of the Supervisory Board
+	 10	 Financial statements
+	 10	 Income Statement and Statement 
+of comprehensive ­income for the 
+year ended 31 December 2023
+	 11	 Balance Sheet at 31 December 
+2023
+	 12	 Cash Flow Statement for the year 
+ended 31 December 2023
+	 13	 Statement of Changes in Equity
+	 14	 Notes to the Financial Statements
+	 15	   1.	Significant accounting policies
+	 19	   2.	Interest income and expense
+	 20	   3.	Other financial income and 
+­expenses
+	 20	   4.	Reversal of impairment / (impair-
+ment loss) on financial 
+­receivables
+	 20	   5.	Result from financial 
+­transactions
+	 21	   6.	Miscellaneous income & 
+­expenses
+	 22	   7.	Taxes
+	 22	   8.	Remuneration of Board of 
+­Directors
+	 23	   9.	Receivables from BMW Group 
+companies
+	 24	 10.	Other receivables
+	 24	 11.	Cash and cash equivalents
+	 24	 12.	.Equity
+	 25	 13.	Debt securities
+	 27	 14.	Loans due to banks
+	 27	 15.	Liabilities due to BMW Group 
+companies
+	 28	 16.	Movement schedule liabilities
+	 28	 17.	Deferred tax liability
+	 28	 18.	Financial instruments
+	 34	 19.	Risk management
+	 40	 20.	Related parties
+	 41	 21.	Subsequent events
+	 42	 Other information
+	 42	 Independent auditor’s report
+	 42	 Statutory rules as to appropriation 
+of result
+	 44	 Declaration by the Supervisory 
+Board
+	 45	 Independent auditor’s report

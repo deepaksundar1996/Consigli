@@ -1,0 +1,101 @@
+35
+The amount recognised in the balance sheet of 
+the Company for financial assets is the maximum 
+credit risk in the case that counterparties are unable 
+to fulfil their contractual obligations. In the case of 
+derivative financial instruments, the Company is also 
+exposed to credit risk, which results from the 
+non-performance of contractual agreement on the 
+part of the counterparty. This credit risk, for Treasury 
+activities is mitigated by entering into such contracts 
+only with parties of first-class credit standing. 
+Furthermore, the Company participates in a BMW 
+Group wide limit system that continually assesses 
+and limits the credit exposure to any single external 
+counterparty. 
+The financial receivables from BMW Group 
+companies are guaranteed by BMW AG when the 
+aggregated losses on these receivables exceed euro 
+2 million, excluding any accrued interest of these 
+transactions. As a result, credit risk of intergroup 
+financial receivables is substantially mitigated.
+Due to a debt monitoring collection system imple-
+mented by the Company no credit defaults were en-
+countered in the current and previous financial year. 
+Hence all the Company’s receivables at 31 December 
+2023 are recoverable at their recognised amount.
+During 2022 the Company wrote-off the receiv-
+ables with Russian group companies (note 4). This 
+had limited impact, due to the guarantee that is in 
+place with the BMW AG in case the aggregated 
+losses on financial receivables exceed euro 2 million, 
+excluding any accrued interest of these transactions. 
+The Company did not face any other write-downs nor 
+reversals of write-downs. The Company has no further 
+loans and receivables which are overdue. There were 
+no past dues amongst loans and receivables and 
+there were no collaterals received.
+Liquidity risk
+Liquidity risk is the risk that the Company cannot 
+meet its financial liabilities when they become due, 
+at reasonable costs and in a timely manner. As a 
+result, the Company’s borrowing capacity may be 
+influenced, and its financing costs may fluctuate. 
+The cash and short-term deposits as well as the 
+Multi Currency Revolving Credit Facility of the BMW 
+Group mitigate the liquidity risk for the Company. 
+The diversification of debt instruments for debt 
+financing reflects the successful financial strategy 
+of the BMW Group. BMW AG unconditionally and 
+irrevocably guarantees all debt securities issued 
+under the EMTN Programs. Concentration of liquidity 
+risk therefore doesn’t exist, as the Company is using 
+different types of debt instruments with different 
+maturity structures. 
+in euro thousand	
+	
+2023	
+2023
+Loans and Receivables
+Receivables from BMW Group companies	
+	
+41,166,279	
+41,838,877
+Other receivables	
+	
+204,513	
+65,155
+Marketable securities	
+	
+–	
+–
+Cash and cash equivalents	
+	
+755	
+1,041
+Derivative assets	
+	
+908,223	
+1,314,786
+Gross exposure	
+	
+42,279,770	
+43,219,859
+	
+	
+Guaranteed by BMW AG	
+	
+40,626,629	
+41,384,181
+ISDA Agreement (netting with liability derivative positions)	
+	
+820,004	
+876,201
+	
+	
+Residual maximum exposure	
+	
+833,137	
+959,477
+The maximum exposure to credit risk at reporting date 
+was:

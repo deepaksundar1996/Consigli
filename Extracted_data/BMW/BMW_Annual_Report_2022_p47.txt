@@ -1,0 +1,60 @@
+ 
+ 
+47 
+uncertainty. 
+ 
+Given the significant estimation uncertainty and the related higher inherent risks of material misstatement in the 
+valuation of derivatives and the measurement of expected credit losses, we considered these matters as key audit 
+matters as set out in the section ‘Key audit matters’ of this report. Furthermore, we identified the existence of the loans 
+issued and hedge accounting as key audit matter because of the importance of existence for users of the financial 
+statements and the detailed requirements for hedge accounting. 
+ 
+Another area of focus, that was not considered as key audit matter, was (income) taxation. 
+ 
+The Company assessed the possible effects of climate change on its financial position, refer to the section ‘Climate 
+change’ in the Annual Management Report. We discussed the Company’s assessment and governance thereof with the 
+board of directors and evaluated the potential impact on the financial position including underlying assumptions and 
+estimates included in the financial statements. 
+Our procedures did not result in outcomes contrary to the board of directors’ assessment. Given the nature of the 
+Company’s activities, the impact of climate change is not considered a key audit matter. 
+ 
+We ensured that the audit team included the appropriate skills and competences, which are needed for the audit of a 
+finance company. We therefore included specialists in the areas of hedge accounting and derivatives in our team. 
+ 
+Materiality 
+The scope of our audit was influenced by the application of materiality, which is further explained in the section ‘Our 
+responsibilities for the audit of the financial statements’. 
+ 
+Based on our professional judgement we determined certain quantitative thresholds for materiality, including the overall 
+materiality for the financial statements as a whole as set out below. These, together with qualitative considerations, 
+helped us to determine the nature, timing and extent of our audit procedures on the individual financial statement line 
+items and disclosures and to evaluate the effect of identified misstatements, both individually and in aggregate, on the 
+financial statements as a whole and on our opinion. 
+ 
+Based on our professional judgement, we determined the materiality for the financial statements as a whole at 
+€432,000,000 (2021: €414,000,000). As a basis for our judgement, we used 1% of total assets. We used total assets as 
+the primary benchmark, a generally accepted auditing practice, based on our analysis of the common information needs 
+of the stakeholders. Inherent to the nature of the Company’s business, the amounts in the statement of financial position 
+are large in proportion to the income statement line items miscellaneous income & expenses and taxes. Based on 
+qualitative considerations, we performed audit procedures on those income statement line items, applying a benchmark 
+of 10% of the total of those expenses. 
+ 
+We also take misstatements and/or possible misstatements into account that, in our judgement, are material for 
+qualitative reasons. 
+ 
+We agreed with the supervisory board that we would report to them any misstatement identified during our audit above 
+€21,600,000 (2021: €20,700,000) as well as misstatements below that amount that, in our view, warranted reporting for 
+qualitative reasons. 
+ 
+Audit approach fraud risks 
+We identified and assessed the risks of material misstatements of the financial statements due to fraud. During our audit 
+we obtained an understanding of BMW Finance N.V. and its environment and the components of the internal control 
+system. This included the board of directors’ risk assessment process, the board of directors’ process for responding to 
+the risks of fraud and monitoring the internal control system and how the supervisory board exercised oversight, as well 
+as the outcomes. We refer to section ‘The Company’s activities and risk management’ of the annual management 
+report. 
+ 
+We evaluated the design and relevant aspects of the internal control system with respect to the risks of material 
+misstatements due to fraud and in particular the fraud risk assessment, as well as the code of conduct and whistle-
+blower procedures, among other things. We evaluated the design and the implementation and, where considered 
+appropriate, tested the operating effectiveness of internal controls designed to mitigate fraud risks. 

@@ -1,0 +1,155 @@
+ 
+ 
+32 
+is based on the expected amortisation schedule of the notes and the credit spreads as observed in the financial market. 
+These parameters have not changed significantly since the first date of adoption.  
+The notional amounts and fair values of derivative financial instruments of the Company are shown in the following 
+analysis. In accordance with internal guidelines, the notional amounts of the derivative financial instruments correspond 
+to the volume of exposures being covered with derivatives. 
+in euro thousand 
+Notional
+amount
+2022
+Fair value 
+amount 
+2022 
+Notional
+amount
+2021
+Fair value
+amount
+2021
+Assets 
+ 
+ 
+Foreign currency derivatives 
+6,413,834,568
+255,684 
+4,919,389
+210,979
+Interest rate derivatives 
+22,387,577
+558,716 
+25,395,255
+453,759
+Non-current assets 
+6,436,222,145
+814,400 
+30,314,644
+664,738
+ 
+Foreign currency derivatives 
+11,396,364,949
+342,897 
+5,328,336
+155,058
+Interest rate derivatives 
+19,008,065
+157,489 
+14,004,625
+52,520
+Current assets 
+11,415,373,014
+500,386 
+19,332,961
+207,578
+ 
+Total assets 
+17,851,595,159
+1,314,786 
+49,647,605
+872,316
+ 
+Liabilities 
+ 
+ 
+Foreign currency derivatives 
+1,874,948,690
+213,916 
+4,430,402
+213,546
+Interest rate derivatives 
+24,250,764
+1,856,251 
+11,410,859
+131,959  
+Non-current liabilities 
+1,899,199,454
+2,070,167 
+15,841,261
+345,505
+ 
+Foreign currency derivatives 
+2,710,227,942
+188,656 
+11,555,212
+297,113
+Interest rate derivatives 
+26,135,695
+128,036 
+5,779,667
+19,476
+Current liabilities 
+2,736,363,637
+316,692 
+17,334,879
+316,589
+ 
+Total liabilities 
+4,635,563,091
+2,386,859 
+33,176,140
+662,094
+ 
+The fair values in the financial asset and liability categories approximate their carrying values, except for the BMW Group 
+receivables with a fixed interest rate, non-current debt securities and other (intercompany) payables with a fixed interest 
+rate. The fair values shown are computed using market information available at the balance sheet date. 
+ 
+The following table shows the fair values and carrying amounts of financial assets and liabilities that are measured at cost 
+or amortised cost and where carrying amounts differ from their fair value. For some balance sheet items, fair value 
+corresponds to the carrying amount due to their short maturity. 
+31 December 2022: 
+ 
+in euro thousand 
+Note
+Fair value 
+Carrying
+value
+Difference
+ 
+BMW Group receivables (level 2) 
+[9]
+42,169,433 
+41,838,877
+330,556
+BMW Group liabilities (level 2) 
+[15]
+13,937,170 
+14,111,869
+(174,699)
+Non-current debt securities 
+[13]
+16,071,399 
+15,839,913
+231,486
+whereof level 1 
+14,853,569 
+-
+-
+whereof level 2 
+1,217,830 
+-
+-
+Loans due to banks (level 2) 
+[14]
+1,786,749 
+1,674,479
+112,270
+ 
+BMW Group receivables are valued at amortised cost. The underlying changes to the fair value of these assets are 
+therefore not recognised in the balance sheet. The Company does not apply hedge accounting to loans in the 
+intercompany receivables with a fixed interest rate. The change of fair value of the BMW Group receivables are valued 
+according to level 2 methodologies. 
+For the current debt securities, the fair value approximates the carrying value. The change of fair value of the loans due 
+to banks are valued according to level 2 methodologies. 
+ 

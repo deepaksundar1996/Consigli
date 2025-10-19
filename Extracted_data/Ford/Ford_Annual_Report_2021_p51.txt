@@ -1,0 +1,107 @@
+RESULTS OF OPERATIONS - 2020
+The net loss attributable to Ford Motor Company was $1,279 million in 2020.  Company adjusted EBIT was 
+$2,536 million.
+Net income/(loss) includes certain items (“special items”) that are excluded from Company adjusted EBIT.  These 
+items are discussed in more detail in Note 26 of the Notes to the Financial Statements.  We report special items 
+separately to allow investors analyzing our results to identify certain infrequent significant items that they may wish to 
+exclude when considering the trend of ongoing operating results.  Our pre-tax and tax special items were as follows (in 
+millions):
+2019
+2020
+Global Redesign
+Europe
+$ 
+(1,246) $ 
+(727) 
+India
+ 
+(804)  
+(23) 
+South America
+ 
+(566)  
+(2,486) 
+Russia
+ 
+(357)  
+18 
+China
+ 
+(101)  
+(56) 
+Separations and Other (not included above)
+ 
+(107)  
+(94) 
+Subtotal Global Redesign
+$ 
+(3,181) $ 
+(3,368) 
+Other Items
+Gain on transaction with Argo AI
+$ 
+— 
+$ 
+3,454 
+Gain on Rivian mark-to-market
+ 
+94 
+ 
+143 
+Gains and losses on investments in equity securities (excl. Rivian)
+ 
+28 
+ 
+100 
+Takata field service action
+ 
+— 
+ 
+(610) 
+Other incl. Focus cancellation, Transit Connect customs ruling, 
+North America hourly buyouts, and Chariot
+ 
+(273)  
+(226) 
+Subtotal Other Items
+$ 
+(151) $ 
+2,861 
+Pension and OPEB Gain/(Loss)
+Pension and OPEB remeasurement
+$ 
+(2,500) $ 
+(1,435) 
+Pension curtailment
+ 
+(45)  
+(61) 
+Subtotal Pension and OPEB Gain/(Loss)
+$ 
+(2,545) $ 
+(1,496) 
+Total EBIT Special Items
+$ 
+(5,877) $ 
+(2,003) 
+Cash effect of Global Redesign (incl. separations)
+$ 
+(911) $ 
+(503) 
+Provision for/(Benefit from) tax special items (a)
+$ 
+(1,298) $ 
+721 
+__________
+(a)
+Includes related tax effect on special items and tax special items.
+We recorded $2 billion of pre-tax special item charges in 2020, primarily reflecting Global Redesign actions in South 
+America and Europe, mark-to-market adjustments for our global pension and OPEB plans, and the field service action for 
+Takata airbag inflators, partially offset by the gain on our investment in Argo AI as a result of the transaction with Argo AI 
+and Volkswagen in the second quarter of 2020.
+In Note 26 of the Notes to the Financial Statements, special items are reflected as a separate reconciling item, as 
+opposed to being allocated among the Automotive, Mobility, and Ford Credit segments.  This reflects the fact that 
+management excludes these items from its review of operating segment results for purposes of measuring segment 
+profitability and allocating resources.
+Item 7.  Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued)
+51

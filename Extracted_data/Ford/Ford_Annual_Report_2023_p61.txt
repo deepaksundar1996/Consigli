@@ -1,0 +1,188 @@
+The table below summarizes our aggregate contractual obligations as of December 31, 2023 (in millions):
+Payments Due by Period
+2024
+2025 - 2026
+2027 - 2028
+Thereafter
+Total
+Company excluding Ford Credit
+On-balance sheet
+Long-term debt (a)
+$ 
+85 
+$ 
+4,999 
+$ 
+1,523 
+$ 
+12,667 
+$ 
+19,274 
+Interest payments relating to long-term debt (b)
+ 
+962 
+ 
+1,786 
+ 
+1,520 
+ 
+9,509 
+ 
+13,777 
+Finance leases (c)
+ 
+67 
+ 
+183 
+ 
+144 
+ 
+498 
+ 
+892 
+Operating leases (d)
+ 
+543 
+ 
+783 
+ 
+431 
+ 
+335 
+ 
+2,092 
+Pension funding (e)
+ 
+195 
+ 
+397 
+ 
+402 
+ 
+— 
+ 
+994 
+Off-balance sheet
+Purchase obligations (f)
+ 
+1,579 
+ 
+2,470 
+ 
+860 
+ 
+692 
+ 
+5,601 
+Total Company excluding Ford Credit
+ 
+3,431 
+ 
+10,618 
+ 
+4,880 
+ 
+23,701 
+ 
+42,630 
+Ford Credit
+On-balance sheet
+Long-term debt (a)
+ 
+30,606 
+ 
+53,650 
+ 
+18,756 
+ 
+9,103 
+ 
+112,115 
+Interest payments relating to long-term debt (b)
+ 
+4,709 
+ 
+5,163 
+ 
+2,135 
+ 
+992 
+ 
+12,999 
+Operating leases
+ 
+15 
+ 
+20 
+ 
+9 
+ 
+— 
+ 
+44 
+Off-balance sheet
+Purchase obligations
+ 
+12 
+ 
+45 
+ 
+58 
+ 
+— 
+ 
+115 
+Total Ford Credit
+ 
+35,342 
+ 
+58,878 
+ 
+20,958 
+ 
+10,095 
+ 
+125,273 
+     Total Company
+$ 
+38,773 
+$ 
+69,496 
+$ 
+25,838 
+$ 
+33,796 
+$ 
+167,903 
+__________
+(a)
+Excludes unamortized debt discounts/premiums, unamortized debt issuance costs, and fair value adjustments.
+(b)
+Long-term debt may have fixed or variable interest rates.  For long-term debt with variable-rate interest, we estimate the future interest payments 
+based on projected market interest rates for various floating-rate benchmarks received from third parties.
+(c)
+Includes interest payments of $254 million.
+(d)
+Excludes approximately $449 million in future lease payments for various operating leases commencing in a future period.
+(e)
+Amounts represent our estimate of contractually obligated contributions to the Ford-Werke plan.  See Note 17 of the Notes to the Financial 
+Statements for further information regarding our expected pension contributions.
+(f)
+Purchase obligations under existing offtake agreements for scarce raw materials are not included in the table above.  As of December 31, 2023, our 
+estimated expenditures for the maximum quantity that we are committed to purchase under these offtake agreements through 2035, subject to 
+certain conditions, consist of approximately $4.5 billion of purchase obligations and approximately $8 billion of contingent purchase obligations 
+based on our present forecast.  However, our forecast could fluctuate from period to period based on market prices, which could result in significant 
+increases or decreases in our estimate.  The actual price paid for these materials will be recorded on our balance sheet at the time of purchase.  In 
+addition, as market conditions dictate, we may enter into additional offtake agreements with raw material suppliers or seek to renegotiate existing 
+agreements.  For additional information, see the discussion of our offtake agreements below on page 62.
+We plan to utilize our liquidity (as described above) and our cash flows from business operations to fund our material 
+cash requirements.
+Changes in Company Cash.  In managing our business, we classify changes in Company cash into operating and 
+non-operating items.  Operating items include:  Company adjusted EBIT excluding Ford Credit EBT, capital spending, 
+depreciation and tooling amortization, changes in working capital, Ford Credit distributions, interest on debt, cash taxes, 
+and all other and timing differences (including timing differences between accrual-based EBIT and associated cash flows).  
+Non-operating items include:  restructuring costs, changes in Company debt excluding Ford Credit, contributions to 
+funded pension plans, shareholder distributions, and other items (including gains and losses on investments in equity 
+securities, acquisitions and divestitures, equity investments, and other transactions with Ford Credit).
+Item 7.  Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued)
+61

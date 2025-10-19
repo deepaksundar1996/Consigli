@@ -1,0 +1,43 @@
+Item 1A. Risk Factors (Continued)
+Ford may not realize the anticipated benefits of existing or pending strategic alliances, joint ventures, acquisitions, divestitures,
+restructurings, or new business strategies. We have invested in, formed strategic alliances with, and announced or formed joint ventures with
+a number of companies, and we may expand those relationships or enter into similar relationships with additional companies. These initiatives
+typically involve enormous complexity, may require a significant amount of capital, and may involve a lengthy regulatory approval process. As a
+result, we may not be able to complete anticipated transactions, the anticipated benefits of these transactions may not be realized, or the
+benefits may be delayed. For example, we may not successfully integrate an alliance or joint venture with our operations, including the
+implementation of our controls, systems, procedures, and policies, or unforeseen expenses or liabilities may arise that were not discovered
+during due diligence prior to an investment or entry into a strategic alliance, or a misalignment of interests may develop between us and the
+other party. Further, to the extent we share ownership, control, or management with another party in a joint venture, our ability to influence the
+joint venture may be limited, and we may be unable to prevent misconduct or implement our compliance or internal control systems. In order to
+secure critical materials for production of electric vehicles, we have entered into and plan to continue to enter into offtake agreements and other
+long-term purchase contracts with raw materials suppliers and make investments in certain raw material and battery suppliers; however, we may
+not realize the anticipated benefits of these actions and our efforts to have such suppliers, particularly those in less developed markets, adopt
+Ford’s sustainability and other standards may be unsuccessful, which could have an adverse impact on our reputation. In addition, a
+restructuring or the implementation of a new or different business strategy may lead to the disruption of our existing business operations,
+including distracting management from current operations. Results of operations from new activities may be lower than our existing activities,
+and, if a strategy is unsuccessful, we may not recoup our investments, which may be significant, in that strategy. Moreover, we may continue to
+have financial exposure following a strategic divestiture or cessation of operations in a market, and restructuring actions may cause us to incur
+significant costs, record impairments or other charges, subject us to potential claims from employees, suppliers, dealers, or governmental
+authorities or harm our reputation. Failure to successfully and timely realize the anticipated benefits of the transactions or strategies described
+herein could have an adverse effect on our financial condition or results of operations.
+Operational systems, security systems, vehicles, and services could be affected by cyber incidents, ransomware attacks, and
+other disruptions and impact Ford and Ford Credit as well as their suppliers and dealers.  We rely on information technology networks
+and systems, including in-vehicle systems and mobile devices, some of which are managed by suppliers, to process, transmit, and store
+electronic information that is important to the operation of our business, our vehicles, and the services we offer. Despite security measures, we
+are at risk for interruptions, outages, and compromises of: (i) operational systems (including business, financial, accounting, product
+development, consumer receivables, data processing, or manufacturing processes); (ii) facility security systems; and/or (iii) in-vehicle systems or
+mobile devices, whether caused by a ransomware or other cyber attack, security breach, or other reasons, e.g., a natural disaster, fire, acts of
+terrorism or war, or an overburdened infrastructure system. Such incidents could materially disrupt operational systems; result in loss of trade
+secrets or other proprietary or competitively sensitive information; compromise the privacy of personal information of consumers, employees, or
+others; jeopardize the security of our facilities; affect the performance of in-vehicle systems or services we offer; and/or impact the safety of our
+vehicles. This risk exposure rises as we continue to develop and produce vehicles with increased connectivity. Moreover, we, our suppliers, and
+our dealers have been the target of cyber attacks in the past, and such attacks will continue and evolve in the future, which may cause cyber
+incidents to be more difficult to detect for periods of time. Our networks and in-vehicle systems, sharing similar architectures, could also be
+impacted by, or a data breach may result from, the negligence or misconduct of insiders or third parties who have access to our networks and
+systems. We continually employ capabilities, processes, and other security measures designed to reduce and mitigate the risk of cyber attacks,
+and we rely on our suppliers to do the same for their operations; however, we may not be aware of all vulnerabilities and such preventative
+measures cannot provide absolute security and may not be sufficient in all circumstances or mitigate all potential risks, including potential
+production disruption. Moreover, a cyber incident could harm our reputation, cause customers to lose trust in our security measures, and/or
+subject us to regulatory actions or litigation, which may result in fines, penalties, judgments, or injunctions, and a cyber incident involving us or
+one of our suppliers could impact production, our internal operations, or our ability to deliver products and services to our customers.
+19

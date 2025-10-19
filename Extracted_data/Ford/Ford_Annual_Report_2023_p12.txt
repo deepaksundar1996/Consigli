@@ -1,0 +1,53 @@
+In addition to imposing strict emissions requirements, European regulations are increasingly including other 
+sustainability requirements, such as reporting obligations and supply chain due diligence.  While these regulations are 
+applicable in European jurisdictions, they often apply to global corporations and require adjustments in corporate 
+processes, policies, and strategies, which may be costly.  For example, the Corporate Sustainability Reporting Directive 
+requires companies to disclose how their business model and strategy align with limiting global warming to 1.5°C in line 
+with the Paris Agreement.  Companies that fail to comply with these requirements could face significant monetary 
+penalties and suffer reputational harm.
+In 2023, the EU adopted the Carbon Border Adjustment Mechanism (“CBAM”), which will subject certain imported 
+materials (such as iron, steel, and aluminum) to a carbon levy linked to the carbon price payable on domestic goods under 
+the European Trading Scheme.  The CBAM could increase our costs of importing such materials and/or limit our ability to 
+import lower cost materials from non-EU countries.
+Other National GHG and Fuel Economy Requirements.  Regional governments across the globe are considering 
+implementing, and in some cases introducing, emissions regulations that align with CAFE standards.  The Canadian 
+federal government regulates vehicle GHG emissions under the Canadian Environmental Protection Act.  In 
+October 2014, the Canadian federal government published the final changes to the regulation for light-duty vehicles, 
+which maintain alignment with U.S. EPA vehicle GHG standards for the 2017-2025 model years.  The revised U.S. EPA 
+standards were automatically adopted in Canada by reference for the 2022-2026 model years, and draft amendments for 
+a few standalone administrative elements not automatically adopted by reference were published in December 2022.  The 
+heavy-duty vehicle and engine GHG emissions regulations for the 2021 model year and beyond were published in 
+May 2018 and are in line with U.S. requirements, subject to any change in those requirements.  Ford expects that the 
+federal government in Canada will continue to align its standards with the new EPA standards for the 2027 model year 
+and beyond.  On December 20, 2023, the Canadian federal government also published light-duty ZEV sales requirements 
+through amendments to the Passenger Automobile and Light Truck Greenhouse Gas Emission Regulations.  The 
+amendments require annual sales percentages starting with 20% for the 2026 model year to 100% by the 2035 model 
+year.  The federal government has also published its intent to develop ZEV sales requirements for heavy-duty vehicles 
+beginning with the 2027 model year.  Both Quebec and British Columbia have regulations requiring that 100% of new 
+vehicle sales be ZEVs by 2035, but finalized amendments in 2023 that increase their interim annual targets starting in 
+2025 and 2026.  Both provinces have also started developing heavy-duty ZEV mandates based on CARB’s standards.  
+Compliance with ZEV requirements depends heavily on market conditions that promote consumer preference for EVs, 
+such as technology readiness, purchase incentives, and affordability, as well as the availability and reliability of adequate 
+infrastructure to support vehicle charging.  In addition to the ZEV mandates, Quebec is also developing a regulation to ban 
+the sale of light-duty internal combustion engine vehicles as of 2035, which is intended to capture only small 
+manufacturers not already obligated under the ZEV mandate.  Other provinces have signaled their interest in light-duty 
+ZEV sales regulations but are waiting to assess the provincial impact of the final federal ZEV regulations.
+China’s Corporate Average Fuel Consumption and New Energy Vehicle (“NEV”) Credit Administrative Rules contain 
+fuel consumption requirements as well as credit mandates for NEV passenger vehicles, i.e., plug-in hybrids, electric 
+vehicles, or fuel cell vehicles.  The fuel consumption requirement uses a weight-based approach to establish targets, with 
+year-over-year target reductions.  China set a target of 4.6L/100km for the 2025 passenger vehicle industry fuel 
+consumption fleet average and is projecting a further fuel consumption reduction to a target of 3.5L/100km in 2030, based 
+on the WLTP.  The NEV mandate requires that OEMs generate a specific amount of NEV credits each year, with NEV 
+credits of at least  28% and 38% of the annual ICE passenger vehicle production or import volumes required in 2024 and 
+2025, respectively.  Future percentages are currently proposed as 45%, 50%, and 54% of the annual ICE plus NEV 
+passenger vehicles production or import volumes for 2026, 2027, and 2028, respectively.
+Demand for EVs continues to grow, at fluctuating rates.  As discussed below in Item 1A. Risk Factors under “Ford 
+may need to substantially modify its product plans and facilities to comply with safety, emissions, fuel economy, 
+autonomous driving technology, environmental, and other regulations,” in addition to the rates of EV growth, production 
+disruptions, stop ships, supply chain limitations, lower-than-planned market acceptance of our vehicles, and/or other 
+circumstances may cause us to modify product plans or, in some cases, purchase credits in order to comply with 
+emissions standards, fuel economy standards, or ZEV requirements.  In the fourth quarter of 2023, for example, we 
+entered into an agreement to purchase about $700 million of regulatory compliance credits for future use in the United 
+States, the ultimate number of which is dependent on the seller’s ability to deliver the credits.
+Item 1.  Business (Continued) 
+12

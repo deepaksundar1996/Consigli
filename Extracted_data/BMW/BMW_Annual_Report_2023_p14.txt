@@ -1,0 +1,152 @@
+14
+	 04	 Annual Management Report
+	 08	 Report of the Supervisory Board
+	 10	 Financial statements
+	 10	 Income Statement and Statement 
+of comprehensive ­income for the 
+year ended 31 December 2023
+	 11	 Balance Sheet at 31 December 
+2023
+	 12	 Cash Flow Statement for the year 
+ended 31 December 2023
+	 13	 Statement of Changes in Equity
+	 14	 Notes to the Financial Statements
+	 15	   1.	Significant accounting policies
+	 19	   2.	Interest income and expense
+	 20	   3.	Other financial income and 
+­expenses
+	 20	   4.	Reversal of impairment / (impair-
+ment loss) on financial 
+­receivables
+	 20	   5.	Result from financial 
+­transactions
+	 21	   6.	Miscellaneous income & 
+­expenses
+	 22	   7.	Taxes
+	 22	   8.	Remuneration of Board of 
+­Directors
+	 23	   9.	Receivables from BMW Group 
+companies
+	 24	 10.	Other receivables
+	 24	 11.	Cash and cash equivalents
+	 24	 12.	.Equity
+	 25	 13.	Debt securities
+	 27	 14.	Loans due to banks
+	 27	 15.	Liabilities due to BMW Group 
+companies
+	 28	 16.	Movement schedule liabilities
+	 28	 17.	Deferred tax liability
+	 28	 18.	Financial instruments
+	 34	 19.	Risk management
+	 40	 20.	Related parties
+	 41	 21.	Subsequent events
+	 42	 Other information
+	 42	 Independent auditor’s report
+	 42	 Statutory rules as to appropriation 
+of result
+	 44	 Declaration by the Supervisory 
+Board
+	 45	 Independent auditor’s report
+BMW Finance N.V.
+Notes to the Financial Statements
+Reporting entity
+BMW Finance N.V. (the “Company”) was incorpora­
+ted in the Netherlands and is a wholly owned sub­
+sidiary of BMW Holding B.V. who in turn is a wholly 
+owned subsidiary of BMW Intec Beteiligungs GmbH, 
+a wholly owned subsidiary of BMW AG. The statutory 
+seat of the Company is The Hague in the Nether-
+lands. The Company has its registered office and 
+principal place of business in Rijswijk in the Nether-
+lands. The Company was registered in the Commer-
+cial Register on 14 June 1983, number 27.106.340. 
+The Company’s purpose is to assist the financing of 
+business activities conducted by companies of the 
+BMW Group and its affiliates and to provide financial 
+services in connection therewith. The core business 
+of the Company comprises mainly financing BMW 
+Group companies priced in accordance with the “at 
+arm’s length” principle and to contribute to the liqui­
+dity requirements of the BMW Group. 
+During the year the Company employed 16 persons 
+(2022: 16 persons), all of them working in the Nether-
+lands.
+The Supervisory Board, established in December 
+2014, currently consists of four members. 
+The financial statements of the Company have been 
+drawn up in accordance with the International Finan-
+cial Reporting Standards (IFRS), as adopted by the 
+European Union and issued by the International 
+Accounting Standards Board (IASB) and with Part 9 
+of Book 2 of the Dutch Civil Code.
+The financial statements of the Company are inclu­
+ded in the BMW AG consolidated financial state-
+ments prepared according to IFRS as endorsed in 
+the EU. These financial statements are available on 
+BMW Group’s website at www.bmwgroup.com.
+Solvency
+Given the objectives of the Company, the Company 
+is economically interrelated with the ultimate holding 
+company, BMW AG, Germany. In assessing the sol-
+vency and general risk profile of the Company, the 
+solvency of the BMW Group as a whole, headed by 
+BMW AG, needs to be considered. The Board of 
+Directors considers it appropriate to adopt the going 
+concern basis of accounting in preparing these finan-
+cial statements based on a forecast analysis which 
+supports the going concern assumption.
+Further, a guarantee agreement is in place with BMW 
+AG in case the aggregated losses on financial receiv-
+ables exceed euro 2 million.
+Basis of preparation
+Functional and presentation currency
+The financial statements are presented in euro which 
+is the Company’s functional currency. Items included 
+in the financial statements are measured using the 
+currency of the primary economic environment in 
+which the Company operates. All financial information 
+presented in euro has been rounded to the nearest 
+thousand, unless otherwise stated in the notes.
+Comparison with previous year
+The valuation principles and methods of determining 
+the result are the same as those used in the previous 
+year, with the exception of the changes in accounting 
+policies as set out below.
+The valuation principles and method of determining 
+the result remained the same as those used in the 
+previous year.
+Representation of 2022 debt securities, loans due 
+to banks and other liabilities
+Debt securities and loans due to banks previously pre-
+sented in clean value have been represented in dirty 
+value. Prior year balances have been re-presented in 
+accordance with IAS 8 - Accounting policies, Changes 
+in Estimates and Errors to ensure presentation is on a 
+comparable basis.
+The representation impacted the following categories:
+–	
+Debt securities increased by euro 168,9 million.
+–	
+Loans due to bank increased by euro 10 million.
+–	
+Other payables decreased by euro 178,9 million.
+This was previously presented as interest payables 
+and other liabilities and is now represented as other 
+liabilities.
+Basis of measurement
+The financial statements have been prepared on the 
+historical cost basis except for the following material 
+items in the statement of financial position:
+Financial assets and liabilities are measured at their 
+fair value:
+–	 derivative financial instruments, and
+–	 recognised financial assets and liabilities that are 
+part of fair value hedge relationships are measured 
+at fair value in respect of the risk that is hedged. 
+Other financial assets and liabilities and non-financial 
+assets and liabilities are stated at amortised cost or 
+historical cost. 
+Use of estimates and judgements
+The preparation of the financial statements in confor-
+mity with IFRS requires management to make certain 
+assumptions and judgements and to use estimations 

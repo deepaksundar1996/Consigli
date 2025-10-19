@@ -1,0 +1,91 @@
+Balance Sheet Liquidity Profile.  Ford Credit defines its balance sheet liquidity profile as the cumulative maturities, 
+including the impact of expected prepayments and allowance for credit losses, of its finance receivables, investment in 
+operating leases, and cash, less the cumulative debt maturities over upcoming annual periods.  Ford Credit’s balance 
+sheet is inherently liquid because of the short-term nature of its finance receivables, investment in operating leases, and 
+cash.  Ford Credit ensures its cumulative debt maturities have a longer tenor than its cumulative asset maturities.  This 
+positive maturity profile is intended to provide Ford Credit with additional liquidity after all of its assets have been funded 
+and is in addition to liquidity available to protect for stress scenarios.
+The following table shows Ford Credit’s cumulative maturities for assets and total debt for the periods presented and 
+unsecured long-term debt maturities in the individual periods presented (in billions):
+2022
+2023
+2024
+2025 and Beyond
+Balance Sheet Liquidity Profile
+Assets (a)
+$ 
+64 
+$ 
+92 
+$ 
+113 
+$ 
+135 
+Total debt (b)
+ 
+53 
+ 
+76 
+ 
+92 
+ 
+118 
+Memo:  Unsecured long-term debt maturities
+ 
+14 
+ 
+11 
+ 
+11 
+ 
+22 
+__________
+(a)
+Includes gross finance receivables less the allowance for credit losses (including certain finance receivables that are reclassified in consolidation to 
+Trade and other receivables), investment in operating leases net of accumulated depreciation, cash and cash equivalents, and marketable 
+securities (excluding amounts related to insurance activities).  Amounts shown include the impact of expected prepayments.
+(b)
+Excludes unamortized debt (discount)/premium, unamortized issuance costs, and fair value adjustments. 
+Maturities of investment in operating leases consist primarily of the portion of rental payments attributable to 
+depreciation over the remaining life of the lease and the expected residual value at lease termination.  Maturities of 
+finance receivables and investment in operating leases in the table above include expected prepayments for Ford Credit’s 
+retail installment sale contracts and investment in operating leases.  The table above also reflects adjustments to debt 
+maturities to match the asset-backed debt maturities with the underlying asset maturities.  
+All wholesale securitization transactions and wholesale receivables are shown maturing in the next 12 months, even if 
+the maturities extend beyond 2022.  The retail securitization transactions under certain committed asset-backed facilities 
+are assumed to amortize immediately rather than amortizing after the expiration of the commitment period.  As of 
+December 31, 2021, Ford Credit had $135 billion of assets, $74 billion of which were unencumbered.
+Funding and Liquidity Risks.  Ford Credit’s funding plan is subject to risks and uncertainties, many of which are 
+beyond its control, including disruption in the capital markets (such as from the impact of COVID-19) that could impact 
+both unsecured debt and asset-backed securities and the effects of regulatory changes on the financial markets. 
+Despite Ford Credit’s diverse sources of funding and liquidity, its ability to maintain liquidity may be affected by, among 
+others, the following factors (not necessarily listed in order of importance or probability of occurrence):
+•
+Prolonged disruption of the debt and securitization markets;
+•
+Global capital market volatility;
+•
+Credit ratings assigned to Ford and Ford Credit;
+•
+Market capacity for Ford- and Ford Credit-sponsored investments;
+•
+General demand for the type of securities Ford Credit offers;
+•
+Ford Credit’s ability to continue funding through asset-backed financing structures;
+•
+Performance of the underlying assets within Ford Credit’s asset-backed financing structures;
+•
+Inability to obtain hedging instruments;
+•
+Accounting and regulatory changes (including LIBOR); and
+•
+Ford Credit’s ability to maintain credit facilities and committed asset-backed facilities.
+Stress Tests.  Ford Credit regularly conducts stress testing on its funding and liquidity sources to ensure it can 
+continue to meet financial obligations and support the sale of Ford and Lincoln vehicles during firm-specific and market-
+wide stress events.  Stress tests are intended to quantify the potential impact of various adverse scenarios on the balance 
+sheet and liquidity.  These scenarios include assumptions on access to unsecured and secured debt markets, runoff of 
+short-term funding, and ability to renew expiring liquidity commitments and are measured over various time periods, 
+including 30 days, 90 days, and longer term.  Ford Credit’s stress test does not assume any additional funding, liquidity, or 
+capital support from Ford.  Ford Credit routinely develops contingency funding plans as part of its liquidity stress testing.
+Item 7.  Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued)
+68

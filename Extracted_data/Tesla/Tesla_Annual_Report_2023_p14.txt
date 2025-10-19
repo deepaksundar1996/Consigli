@@ -1,0 +1,52 @@
+Summary of Cash Flows
+ 
+Year Ended December 31,
+(Dollars in millions)
+2023
+2022
+2021
+Net cash provided by operating activities
+$
+13,256 
+$
+14,724 
+$
+11,497 
+Net cash used in investing activities
+$
+(15,584)
+$
+(11,973)
+$
+(7,868)
+Net cash provided by (used in) financing activities
+$
+2,589 
+$
+(3,527)
+$
+(5,203)
+Cash Flows from Operating Activities
+Our cash flows from operating activities are significantly affected by our cash investments to support the growth of our business in areas such as
+research and development and selling, general and administrative and working capital. Our operating cash inflows include cash from vehicle sales and
+related servicing, customer lease and financing payments, customer deposits, cash from sales of regulatory credits and energy generation and storage
+products, and interest income on our cash and investments portfolio. These cash inflows are offset by our payments to suppliers for production materials
+and parts used in our manufacturing process, operating expenses, operating lease payments and interest payments on our financings.
+Net cash provided by operating activities decreased by $1.47 billion to $13.26 billion during the year ended December 31, 2023 from $14.72 billion
+during the year ended December 31, 2022. This decrease was primarily due to the decrease in net income excluding non-cash expenses, gains and losses
+of $2.93 billion, partially offset by favorable changes in net operating assets and liabilities of $1.46 billion.
+Cash Flows from Investing Activities
+Cash flows from investing activities and their variability across each period related primarily to capital expenditures, which were $8.90 billion for the
+year ended December 31, 2023 and $7.16 billion for the year ended December 31, 2022, mainly for global factory expansion and machinery and
+equipment as we expand our product roadmap. We also purchased $6.62 billion and $5.81 billion of investments, net of proceeds from maturities and
+sales, for the year ended December 31, 2023 and 2022, respectively. Additionally, proceeds from sales of digital assets was $936 million in the year
+ended December 31, 2022.
+Cash Flows from Financing Activities
+Net cash from financing activities changed by $6.12 billion to $2.59 billion net cash provided by financing activities during the year ended
+December 31, 2023 from $3.53 billion net cash used in financing activities during the year ended December 31, 2022. The change was primarily due to a
+$3.93 billion increase in proceeds from issuances of debt and a $2.01 billion decrease in repayments of debt. See Note 11, Debt, to the consolidated
+financial statements included elsewhere in this Annual Report on Form 10-K for further details regarding our debt obligations.
+Recent Accounting Pronouncements
+See Note 2, Summary of Significant Accounting Policies, to the consolidated financial statements included elsewhere in this Annual Report on Form
+10-K.
+44

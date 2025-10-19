@@ -1,0 +1,49 @@
+Item 1A. Risk Factors (Continued)
+We are continuing to make changes to our product cycle plan to improve the fuel economy of our petroleum-powered vehicles and to offer
+more propulsion choices, such as electrified vehicles, with lower GHG emissions. Electrification is our core strategy to comply with current and
+anticipated environmental laws and regulations in major markets. However, there are limits on our ability to reduce emissions and increase fuel
+economy over a given time frame and many factors are involved that could delay or impede our plans, primarily relating to the cost and
+effectiveness of available technologies, consumer acceptance of new technologies and changes in vehicle mix (as described in more detail
+above under “Ford’s new and existing products and digital, software, and physical services are subject to market acceptance and face significant
+competition from existing and new entrants in the automotive and digital and software services industries, and its reputation may be harmed if it
+is unable to achieve the initiatives it has announced”), willingness of consumers to absorb the additional costs of new technologies, the
+appropriateness (or lack thereof) of certain technologies for use in particular vehicles, the widespread availability (or lack thereof) of supporting
+infrastructure for new technologies, including charging for electric vehicles, the availability (or lack thereof) of the raw materials and component
+supply to make batteries and other elements of electric vehicles, and the human, engineering, and financial resources necessary to deploy new
+technologies across a wide range of products and powertrains in a short time. If fuel prices are relatively low and market conditions do not drive
+consumers to purchase electric vehicles and other highly fuel-efficient vehicles in large numbers, it may be difficult to meet applicable
+environmental standards without compromising results. Moreover, a production disruption, stop ship, limited availability of necessary
+components, e.g., batteries or the raw materials necessary for their production, lower than planned market acceptance of our vehicles, or other
+intervening events may cause us to modify our product plans, or, in some cases, purchase credits, in order to comply with standards regarding
+fuel economy and air pollution, which could have an adverse effect on our financial condition or results of operations and/or cause reputational
+harm.
+Increased scrutiny of automaker emission compliance by regulators around the world has led to new regulations, more stringent
+enforcement programs, additional field actions, demands for reporting on the field performance of emissions components and higher scrutiny of
+field data, and/or delays in regulatory approvals. The cost to comply with existing government regulations (in addition to the cost of any field
+service actions that may result from regulatory actions) is substantial and additional regulations, changes in regulatory interpretations, or
+changes in consumer preferences that affect vehicle mix, as well as a non-compliance with applicable laws and regulations, could have a
+substantial adverse impact on our financial condition or results of operations. In addition, a number of governments, as well as non-
+governmental organizations, publicly assess vehicles to their own protocols. The protocols could change, and any negative perception regarding
+the performance of our vehicles subjected to such tests could reduce future sales. Court decisions arising out of consumer and investor litigation
+could give rise to de facto changes in the interpretation of existing emission laws and regulations, thereby imposing new burdens on
+manufacturers. For more discussion of the impact of standards on our global business, see the “Governmental Standards” discussion in “Item 1.
+Business” above.
+We and other companies continue to develop autonomous vehicle technologies, and the U.S. and foreign governments are continuing to
+develop the regulatory framework that will govern autonomous vehicles. The evolution of the regulatory framework for autonomous vehicles, and
+the pace of the development of such regulatory framework, may subject us to increased costs and uncertainty, and may ultimately impact our
+ability to deliver autonomous vehicles and related services that customers want.
+Ford and Ford Credit could be affected by the continued development of more stringent privacy, data use, and data protection
+laws and regulations as well as consumers’ heightened expectations to safeguard their personal information. We are subject to laws,
+rules, guidelines from privacy regulators, and regulations in the United States and other countries (such as the European Union’s and the U.K.’s
+General Data Protection Regulations and the California Consumer Privacy Act) relating to the collection, use, cross-border data transfer, and
+security of personal information of consumers, employees, or others, including laws that may require us to notify regulators and affected
+individuals of a data security incident. Existing and newly developed laws and regulations may contain broad definitions of personal information,
+are subject to change and uncertain interpretations by courts and regulators, and may be inconsistent from state to state or country to country.
+Accordingly, complying with such laws and regulations may lead to a decline in consumer engagement or cause us to incur substantial costs to
+modify our operations or business practices. Moreover, regulatory actions seeking to impose significant financial penalties for noncompliance
+and/or legal actions (including pursuant to laws providing for private rights of action by consumers) could be brought against us in the event of a
+data compromise, misuse of consumer information, or perceived or actual non-compliance with data protection or privacy requirements. Further,
+any unauthorized release of personal information could harm our reputation, disrupt our business, cause us to expend significant resources, and
+lead to a loss of consumer confidence resulting in an adverse impact on our business and/or consumers deciding to withhold or withdraw
+consent for our collection or use of data.
+26

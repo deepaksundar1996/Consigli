@@ -1,0 +1,40 @@
+Energy Generation and Storage Leasing
+For revenue arrangements where we are the lessor under operating lease agreements for energy generation and storage products, we record lease
+revenue from minimum lease payments, including upfront rebates and incentives earned from such systems, on a straight-line basis over the life of the
+lease term, assuming all other revenue recognition criteria have been met. The difference between the payments received and the revenue recognized is
+recorded as deferred revenue or deferred asset on the consolidated balance sheet.
+For solar energy systems where customers purchase electricity from us under PPAs prior to January 1, 2019, we have determined that these
+agreements should be accounted for as operating leases pursuant to ASC 840, Leases. Revenue is recognized based on the amount of electricity
+delivered at rates specified under the contracts, assuming all other revenue recognition criteria are met.
+We record as deferred revenue any amounts that are collected from customers, including lease prepayments, in excess of revenue recognized,
+which is recognized as revenue ratably over the respective customer contract term. As of December 31, 2023 and 2022, deferred revenue related to such
+customer payments amounted to $181 million and $191 million, respectively. Deferred revenue also includes the portion of rebates and incentives
+received from utility companies and various local and state government agencies, which is recognized as revenue over the lease term. As of
+December 31, 2023 and 2022, deferred revenue from rebates and incentives was immaterial.
+We capitalize initial direct costs from the execution of agreements for solar energy systems and PPAs, which include the referral fees and sales
+commissions, as an element of solar energy systems, net, and subsequently amortize these costs over the term of the related agreements.
+Cost of Revenues
+Automotive Segment
+Automotive Sales
+Cost of automotive sales revenue includes direct and indirect materials, labor costs, manufacturing overhead, including depreciation costs of tooling
+and machinery, shipping and logistic costs, vehicle connectivity costs, FSD Capability ongoing maintenance costs, allocations of electricity and
+infrastructure costs related to our Supercharger network and reserves for estimated warranty expenses. Cost of automotive sales revenues also includes
+adjustments to warranty expense and charges to write down the carrying value of our inventory when it exceeds its estimated net realizable value and to
+provide for obsolete and on-hand inventory in excess of forecasted demand. Additionally, cost of automotive sales revenue benefits from manufacturing
+credits earned.
+Automotive Leasing
+Cost of automotive leasing revenue includes the depreciation of operating lease vehicles, cost of goods sold associated with direct sales-type leases
+and warranty expense related to leased vehicles.
+Services and Other
+Costs of services and other revenue includes cost of used vehicles including refurbishment costs, costs associated with providing non-warranty
+after-sales services, costs associated with our body shops and part sales, costs of paid Supercharging, costs to provide vehicle insurance and costs for
+retail merchandise.
+Energy Generation and Storage Segment
+Energy Generation and Storage
+Cost of energy generation and storage revenue includes direct and indirect material and labor costs, overhead costs, freight, warranty expense, and
+amortization of certain acquired intangible assets. Cost of energy generation and storage revenue also includes charges to write down the carrying value
+of our inventory when it exceeds its estimated net realizable value and to provide for obsolete and on-hand inventory in excess of forecasted demand.
+Additionally, cost of energy generation and storage revenue benefits from manufacturing credits earned. In agreements for solar energy systems and
+PPAs where we are the lessor, the cost of revenue is primarily comprised of depreciation of the cost of leased solar energy systems, maintenance costs
+associated with those systems and amortization of any initial direct costs.
+59

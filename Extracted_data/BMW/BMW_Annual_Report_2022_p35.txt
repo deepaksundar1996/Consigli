@@ -1,0 +1,92 @@
+ 
+ 
+35 
+  
+  
+ 
+31 December 2021 
+Fair Values 
+ 
+ 
+in euro thousand 
+Assets  
+Liabilities  Change in values 
+of hedging 
+instrument 
+  
+  
+ 
+Fair value hedges 
+  
+  
+ 
+Foreign currency risk 
+57,294  
+57,651  
+(43,415) 
+Interest rate risk 
+431,327  
+106,441  
+(532,422) 
+ 
+ 
+The accumulated amount of hedge-related fair value adjustments is euro 1.804 million (2021: euro 316 million) for liabilities 
+related to debt securities and loans due to banks.  
+Offsetting of financial instruments 
+The offsetting of the financial assets and liabilities for derivatives with external parties of the Company is taken into 
+account. Actual balance sheet netting does not occur due to non-fulfilment of required conditions. Since enforceable 
+master netting agreements or similar contracts are in place actual offsetting would in principle be possible, for instance in 
+the case of insolvency of the counterparty. Offsetting would have the following impact on the balance sheet values of the 
+derivatives:  
+ 
+ 
+in euro thousand 
+2022 
+2021 
+Assets
+Liabilities 
+Assets
+Liabilities
+ 
+Gross amounts as presented in the 
+balance sheet 
+1,314,786
+(2,386,859) 
+872,315
+(662,094)
+Amounts subject to an enforceable 
+master netting agreement 
+(876,201)
+876,201 
+(458,569)
+458,569
+Net amount after offsetting 
+438,585
+(1,510,658) 
+413,746
+(203,525)
+ 
+[19] Risk management 
+The exposure of the Company can be broken down into two main categories: financial and non-financial risks. 
+Risk Management Framework 
+The formal procedures and policies operated by the Company to cover banking, foreign exchange and other treasury 
+matters are consistent with objectives and policies for financial risk management within the BMW Group. The Company’s 
+policy is not to take positions in derivative financial instruments with the aim of profit realisation. The Company’s risk 
+management policy strives to achieve interest rate and foreign currency exposure neutrality. 
+The Company has exposure to the following risks from its use of financial instruments: 
+− credit risk 
+− liquidity risk and 
+− market risk 
+ 
+This note presents information about the BMW Groups’ exposure to each of the above risks, the BMW Groups’ objectives, 
+policies and processes for measuring and managing risk, and the BMW Group’s management of capital. Further 
+quantitative disclosures are included throughout these financial statements. 
+Financial Risks 
+Credit Risk 
+Credit risk comprises concentration risk and counterparty risk. The Company however did not recognize any concentration 
+risk and is not aware of the existence of a significant concentration of credit risk. The Company is exposed to counterparty 
+credit risks if an internal- or external counterparty is unable or only partially able to meet their contractual obligations. As 
+a general rule, the Company assumes that a receivable is in default if it is more than 90 days overdue or if there are 
+objective indications of insolvency. When a receivable is uncollectible, it is written off against the related provision. The 
+Company extended the days of overdue from 30 to 90 days given the activities of the Company which are mainly related 
+to intergroup financing.  

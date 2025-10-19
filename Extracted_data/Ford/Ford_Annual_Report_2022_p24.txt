@@ -1,0 +1,48 @@
+Item 1A. Risk Factors (Continued)
+The U.S. Inflation Reduction Act (“IRA”) provides, among other things, financial incentives in the form of tax credits to grow the domestic
+supply chain and domestic manufacturing base for electric vehicles, plug-in hybrid vehicles (PHEVs), and other “clean” vehicles. The law
+likewise incentivizes the purchase of clean vehicles and the infrastructure to fuel them. These incentives are phasing in and will remain in effect
+until approximately 2032, unless modified by Congress. The IRA’s incentives are having and are expected to have material impacts on the
+automotive industry and Ford. The IRA authorizes tax credits to manufacturers for the domestic production of batteries and battery components
+for EVs and PHEVs and to purchasers of qualified commercial and retail clean vehicles. Ford expects that many customers will be able to
+monetize the commercial clean vehicle credit in light of Ford’s range of electrified product offerings for commercial applications. When paired
+with the IRA’s tax credit for the construction of certain electric vehicle charging infrastructure, Ford expects the commercial clean vehicle credit
+will significantly influence commercial fleets in their evaluation of a transition from internal combustion engine vehicles to EVs and PHEVs.
+To claim the retail tax credit, the IRA establishes numerous and complex prerequisites, including that the vehicle must be assembled in North
+America; the vehicle must be under specified limitations on manufacturer suggested retail price (“MSRP”); purchaser income limitations; starting
+in 2024, any vehicle that contains “battery components” that were “manufactured or assembled” by a “foreign entity of concern” will be ineligible;
+and, starting in 2025, any vehicle that contains battery materials that were “extracted, processed, or recycled” by a “foreign entity of concern” will
+be ineligible. A “Critical Minerals Credit” is available for those vehicles that have a specified percentage of critical minerals that are “extracted or
+produced” in the United States, in a country with which the United States has a Free Trade Agreement, or that is “recycled” in North America. A
+“Battery Components Credit” is available for those vehicles that have a specified percentage of “value” of its battery “components” that are
+“manufactured or assembled” in North America.
+Although we ultimately expect the IRA to benefit Ford and the automotive industry in general, the availability of such benefits will depend on
+the further development and improvement of the U.S. battery supply, sufficient access to raw materials within the scope of the IRA, and the
+terms of the regulations and guidance (and the limitations therein) the U.S. government issues to implement the IRA, which will ultimately
+determine which vehicles qualify for incentives and the amount thereof. For example, in late 2022 interim guidance was released on how to
+apply the MSRP limitations to the retail clean vehicle credit, and subjected a significant number of SUVs to a lower MSRP limitation than the
+industry expected, thereby excluding vehicles that may otherwise be eligible for the credit. Automakers that better optimize eligibility for their
+vehicles, as compared to their competition, will have a competitive advantage.
+Ford Credit could experience higher-than-expected credit losses, lower-than-anticipated residual values, or higher-than-expected
+return volumes for leased vehicles. Credit risk is the possibility of loss from a customer’s or dealer’s failure to make payments according to
+contract terms. Credit risk (which is heavily dependent upon economic factors including unemployment, consumer debt service burden, personal
+income growth, dealer profitability, and used car prices) has a significant impact on Ford Credit’s business. The level of credit losses Ford Credit
+may experience could exceed its expectations and adversely affect its financial condition or results of operations. In addition, Ford Credit
+projects expected residual values (including residual value support payments from Ford) and return volumes for the vehicles it leases. Actual
+proceeds realized by Ford Credit upon the sale of returned leased vehicles at lease termination may be lower than the amount projected, which
+would reduce Ford Credit’s return on the lease transaction. Among the factors that can affect the value of returned lease vehicles are the volume
+and mix of vehicles returned industry-wide, economic conditions, marketing programs, and quality or perceived quality, safety, fuel efficiency, or
+reliability of the vehicles, or changes in propulsion technology and related legislative changes. Actual return volumes may be influenced by these
+factors, as well as by contractual lease-end values relative to auction values. In 2022, Ford Credit experienced lower-than-expected return
+volumes. If auction values decrease significantly in the future, return volumes could exceed Ford Credit’s expectations. Each of these factors,
+alone or in combination, has the potential to adversely affect Ford Credit’s results of operations if actual results were to differ significantly from
+Ford Credit’s projections. See “Critical Accounting Estimates” in Item 7 for additional discussion.
+Economic and demographic experience for pension and OPEB plans (e.g., discount rates or investment returns) could be worse
+than Ford has assumed. The measurement of our obligations, costs, and liabilities associated with benefits pursuant to our pension and OPEB
+plans requires that we estimate the present value of projected future payments to all participants. We use many assumptions in calculating these
+estimates, including assumptions related to discount rates, investment returns on designated plan assets, and demographic experience (e.g.,
+mortality and retirement rates). We generally remeasure these estimates at each year end and recognize any gains or losses associated with
+changes to our plan assets and liabilities in the year incurred. To the extent actual results are less favorable than our assumptions, we may
+recognize a remeasurement loss in our results, which could be substantial. For additional information regarding our assumptions, see “Critical
+Accounting Estimates” in Item 7 and Note 17 of the Notes to the Financial Statements.
+24

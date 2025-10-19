@@ -1,0 +1,99 @@
+Ford Credit Segment
+The tables below provide full year 2023 key metrics and the change in full year 2023 EBT compared with full year 
+2022 by causal factor for the Ford Credit segment.  For a description of these causal factors, see Definitions and 
+Information Regarding Ford Credit Causal Factors.
+2022
+2023
+H / (L)
+GAAP Financial Measures
+Total Net Receivables ($B)
+$ 
+122 
+$ 
+133 
+$ 
+11 
+Loss-to-Receivables (bps) (a)
+ 
+14 
+ 
+35 
+ 
+21 
+Auction Values (b)
+$ 
+32,410 
+$ 
+30,005 
+ (7) %
+EBT ($M)
+ 
+2,657 
+ 
+1,331 
+$ 
+(1,326) 
+ROE (%)
+ 16 %
+ 11 %
+(5) ppts
+Other Balance Sheet Metrics
+Debt ($B)
+$ 
+119 
+$ 
+129 
+ 9 %
+Net Liquidity ($B)
+ 
+21 
+ 
+26 
+ 22 %
+Financial Statement Leverage (to 1)
+ 
+10 
+ 
+9.7 
+ 
+(0.3) 
+__________
+(a)
+U.S. retail financing only.
+(b)
+U.S. 36-month off-lease auction values at full year 2023 mix.
+Change in EBT by Causal Factor (in millions)
+2022 Full Year EBT
+$ 
+2,657 
+Volume / Mix
+ 
+153 
+Financing Margin
+ 
+(493) 
+Credit Loss
+ 
+(239) 
+Lease Residual
+ 
+(466) 
+Exchange
+ 
+18 
+Other
+ 
+(299) 
+2023 Full Year EBT
+$ 
+1,331 
+Total net receivables at December 31, 2023 were 9% higher than a year ago, primarily reflecting higher consumer and 
+non-consumer financing and currency exchange rates, partially offset by fewer operating leases.  Ford Credit’s loss 
+metrics continue to normalize from historic lows.  Ford Credit’s U.S. 36-month auction values for off-lease vehicles were 
+down 7% from a year ago.  We are planning for full year 2024 auction values to decrease as vehicle availability continues 
+to improve.
+Ford Credit’s 2023 EBT of $1,331 million was $1,326 million lower than a year ago, reflecting lower financing margin, 
+non-recurrence of supplemental depreciation and credit loss reserve releases, lower lease residual performance, 
+unfavorable derivative market valuation, and higher credit losses.
+Item 7.  Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued)
+49

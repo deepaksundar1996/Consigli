@@ -1,0 +1,57 @@
+The local government of Shanghai granted a beneficial corporate income tax rate of 15% to certain eligible enterprises, compared to the 25%
+statutory corporate income tax rate in China. Our Gigafactory Shanghai subsidiary was granted this beneficial income tax rate of 15% for 2019 through
+2023. Starting in 2024, Gigafactory Shanghai is subject to 25% statutory corporate income tax rate in China.
+As of December 31, 2023, we intend to indefinitely reinvest our foreign earnings and cash unless such repatriation results in no or minimal tax costs.
+We have recorded the taxes associated with the foreign earnings we intend to repatriate in the future. For the earnings we intend to indefinitely reinvest,
+no deferred tax liabilities for foreign withholding or other taxes have been recorded. The estimated amount of such unrecognized withholding tax liability
+associated with the indefinitely reinvested earnings is approximately $245 million.
+Uncertain Tax Positions
+The changes to our gross unrecognized tax benefits were as follows (in millions):
+December 31, 2020
+$
+380 
+Increases in balances related to prior year tax positions
+117 
+Decreases in balances related to prior year tax positions
+(90)
+Increases in balances related to current year tax positions
+124 
+December 31, 2021
+531 
+Increases in balances related to prior year tax positions
+136 
+Decreases in balances related to prior year tax positions
+(12)
+Increases in balances related to current year tax positions
+222 
+Decreases in balances related to expiration of the statute of limitations
+(7)
+December 31, 2022
+870 
+Increases in balances related to prior year tax positions
+59 
+Decreases related to settlement with tax authorities
+(6)
+Increases in balances related to current year tax positions
+255 
+Decreases in balances related to expiration of the statute of limitations
+(4)
+December 31, 2023
+$
+1,174 
+We include interest and penalties related to unrecognized tax benefits in income tax expense. We recognized net interest and penalties related to
+unrecognized tax benefits in provision for income taxes line of our consolidated statements of operations of $17 million, $27 million and $4 million for the
+years ended December 31, 2023, 2022 and 2021, respectively. As of December 31, 2023, and 2022, we have accrued $47 million and $31 million,
+respectively, related to interest and penalties on our unrecognized tax benefits. Unrecognized tax benefits of $901 million, if recognized, would affect our
+effective tax rate.
+We file income tax returns in the U.S. and various state and foreign jurisdictions. We are currently under examination by the Internal Revenue
+Service (“IRS”) for the years 2015 to 2018. Additional tax years within the periods 2004 to 2014 and 2019 to 2022 remain subject to examination for
+federal income tax purposes. All net operating losses and tax credits generated to date are subject to adjustment for U.S. federal and state income tax
+purposes. Our returns for 2004 and subsequent tax years remain subject to examination in U.S. state and foreign jurisdictions.
+Given the uncertainty in timing and outcome of our tax examinations, an estimate of the range of the reasonably possible change in gross
+unrecognized tax benefits within twelve months cannot be made at this time.
+Note 15 – Commitments and Contingencies
+Operating Lease Arrangement in Buffalo, New York
+We have an operating lease arrangement through the Research Foundation for the SUNY Foundation with respect to Gigafactory New York. Under
+the lease and a related research and development agreement, we are continuing to further develop the facility.
+86

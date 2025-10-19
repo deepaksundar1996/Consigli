@@ -1,0 +1,120 @@
+24
+[12] Equity
+Issued Capital
+The authorised share capital consists of 5,000 
+ordinary shares of euro 500 each of which 3,500 
+shares have been called up and fully paid-in. The 
+holders of ordinary shares are entitled to execute the 
+rights under the Dutch Civil Code without any restric-
+tions. In comparison with the year-end 2022, there 
+were no changes in these figures. The Company 
+generated earnings per share of euro 112,654 (2022: 
+euro 115,412).
+Share premium reserve
+The share premium reserve comprises additional 
+paid-in capital on the issue of the shares.
+Cost of hedging reserve
+On 31 December 2023, the amount of the fair value 
+measurement of financial instruments recognised 
+directly in equity amounted to euro  2.9  million 
+(2022: euro -0.1 million) net of deferred taxes. The 
+hedging reserve as of 31 December 2023 is related 
+to the cost of hedging of fair value hedges. The 
+cross-currency basis spread is excluded from the 
+hedge designation and effectiveness measurement 
+in accordance with IFRS 9, posted to Other com-
+prehensive income (OCI) as cost of hedging. The 
+amounts recorded in the cost of hedging 
+reserve are amortized to the income statement over 
+the term of the hedging relationship.
+[10] Other receivables
+In 2023 the Company recognised an amount of euro  
+204,513 thousand (2022: euro 65,155 thousand) as 
+other receivables. The balance at the end of the financial 
+year 2023 relates primarily to cash in transit at year end.
+[11] Cash and cash equivalents
+Cash and Cash equivalents have a maturity of less 
+than three months and are freely disposable to the 
+Company. The Company participates in the Global 
+Payment Platform of BMW AG. Therefore, a part of 
+the cash position with the external banks is reflected 
+in the Inhouse Bank position with BMW AG. The bal-
+ance is accounted for as a Receivable from BMW 
+Group companies (note 9) and a Liability due to BMW 
+Group companies (note 15). The total cash position 
+that is not part of the Global Payment Platform 
+amounted to euro 0.8 million (2022: euro 1.0 million), 
+is mainly denominated in Chinese renminbi and 
+caused by decreased activity on the Company’s 
+external bank accounts.
+	 04	 Annual Management Report
+	 08	 Report of the Supervisory Board
+	 10	 Financial statements
+	 10	 Income Statement and Statement 
+of comprehensive ­income for the 
+year ended 31 December 2023
+	 11	 Balance Sheet at 31 December 
+2023
+	 12	 Cash Flow Statement for the year 
+ended 31 December 2023
+	 13	 Statement of Changes in Equity
+	 14	 Notes to the Financial Statements
+	 15	   1.	Significant accounting policies
+	 19	   2.	Interest income and expense
+	 20	   3.	Other financial income and 
+­expenses
+	 20	   4.	Reversal of impairment / (impair-
+ment loss) on financial 
+­receivables
+	 20	   5.	Result from financial 
+­transactions
+	 21	   6.	Miscellaneous income & 
+­expenses
+	 22	   7.	Taxes
+	 22	   8.	Remuneration of Board of 
+­Directors
+	 23	   9.	Receivables from BMW Group 
+companies
+	 24	 10.	Other receivables
+	 24	 11.	Cash and cash equivalents
+	 24	 12.	.Equity
+	 25	 13.	Debt securities
+	 27	 14.	Loans due to banks
+	 27	 15.	Liabilities due to BMW Group 
+companies
+	 28	 16.	Movement schedule liabilities
+	 28	 17.	Deferred tax liability
+	 28	 18.	Financial instruments
+	 34	 19.	Risk management
+	 40	 20.	Related parties
+	 41	 21.	Subsequent events
+	 42	 Other information
+	 42	 Independent auditor’s report
+	 42	 Statutory rules as to appropriation 
+of result
+	 44	 Declaration by the Supervisory 
+Board
+	 45	 Independent auditor’s report
+in euro thousand	
+	
+2023	
+2022
+	
+	
+	
+Opening balance at 01 January	
+	
+(87)	
+2,015
+Thereof gains/(losses) arising in the period under report	
+	
+9,413	
+(6,482)
+Thereof reclassifications to the income statement, net of deferred tax	
+	
+(6,409)	
+4,380
+Closing balance at 31 December	
+	
+2,917	
+(87)

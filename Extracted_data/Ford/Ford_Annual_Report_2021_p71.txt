@@ -1,0 +1,141 @@
+Return on Invested Capital (“ROIC”).  We analyze total Company performance using an adjusted ROIC financial 
+metric based on an after-tax rolling four quarter average.  The following table contains the calculation of our ROIC for the 
+years shown (in billions): 
+December 31, 
+2019
+December 31, 
+2020
+December 31, 
+2021
+Adjusted Net Operating Profit/(Loss) After Cash Tax
+Net income/(loss) attributable to Ford
+$ 
+— 
+$ 
+(1.3) 
+$ 
+17.9 
+Add:  Noncontrolling interest
+ 
+— 
+ 
+— 
+ 
+— 
+Less: Income tax
+ 
+0.7 
+ 
+(0.2) 
+ 
+0.1 
+Add:  Cash tax
+ 
+(0.6) 
+ 
+(0.4) 
+ 
+(0.6) 
+Less:  Interest on debt
+ 
+(1.0) 
+ 
+(1.6) 
+ 
+(1.8) 
+Less:  Total pension / OPEB income / (cost)
+ 
+(2.6) 
+ 
+(1.0) 
+ 
+4.9 
+Add:  Pension / OPEB service costs
+ 
+(1.0) 
+ 
+(1.1) 
+ 
+(1.1) 
+Net operating profit/(loss) after cash tax
+$ 
+1.4 
+$ 
+0.1 
+$ 
+13.0 
+Less:  Special items (excl. pension / OPEB) pre-tax
+ 
+(3.3) 
+ 
+(0.4) 
+ 
+5.9 
+Adjusted net operating profit/(loss) after cash tax
+$ 
+4.7 
+$ 
+0.5 
+$ 
+7.1 
+Invested Capital
+Equity
+$ 
+33.2 
+$ 
+30.8 
+$ 
+48.6 
+Redeemable noncontrolling interest
+ 
+— 
+ 
+— 
+ 
+— 
+Debt (excl. Ford Credit)
+ 
+15.3 
+ 
+24.0 
+ 
+20.4 
+Net pension and OPEB liability
+ 
+12.9 
+ 
+13.3 
+ 
+6.4 
+Invested capital (end of period)
+$ 
+61.4 
+$ 
+68.1 
+$ 
+75.4 
+Average invested capital
+$ 
+61.7 
+$ 
+70.7 
+$ 
+72.1 
+ROIC (a)
+ 2.2% 
+ 0.1% 
+ 18.0% 
+Adjusted ROIC (Non-GAAP) (b)
+ 7.6% 
+ 0.7% 
+ 9.8% 
+__________
+(a)
+Calculated as the sum of net operating profit after cash tax from the last four quarters, divided by the average invested capital over the last four 
+quarters.
+(b)
+Calculated as the sum of adjusted net operating profit after cash tax from the last four quarters, divided by the average invested capital over the last 
+four quarters.
+Note:  Numbers may not sum due to rounding.
+Item 7.  Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued)
+71

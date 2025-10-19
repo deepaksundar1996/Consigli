@@ -1,0 +1,62 @@
+Our total cash and cash equivalents and restricted cash, as presented in the consolidated statements of cash flows, was as follows (in millions):
+December 31,
+2023
+December 31,
+2022
+December 31,
+2021
+Cash and cash equivalents
+$
+16,398 
+$
+16,253 
+$
+17,576 
+Restricted cash included in prepaid expenses and other current assets
+543 
+294 
+345 
+Restricted cash included in other non-current assets
+248 
+377 
+223 
+Total as presented in the consolidated statements of cash flows
+$
+17,189 
+$
+16,924 
+$
+18,144 
+Investments
+Investments may be comprised of a combination of marketable securities, including U.S. government securities, corporate debt securities,
+commercial paper, time deposits, and certain certificates of deposit, which are all designated as available-for-sale and reported at estimated fair value,
+with unrealized gains and losses recorded in accumulated other comprehensive income which is included within stockholders’ equity. Available-for-sale
+marketable securities with maturities greater than three months at the date of purchase are included in short-term investments in our consolidated
+balance sheets. Interest, dividends, amortization and accretion of purchase premiums and discounts on these investments are included within Interest
+income in our consolidated statements of operations.
+The cost of available-for-sale investments sold is based on the specific identification method. Realized gains and losses on the sale of available-for-
+sale investments are recorded in Other income (expense), net.
+We regularly review all of our investments for declines in fair value. The review includes but is not limited to (i) the consideration of the cause of the
+decline, (ii) any currently recorded expected credit losses and (iii) the creditworthiness of the respective security issuers. The amortized cost basis of our
+investments approximates its fair value.
+Accounts Receivable and Allowance for Doubtful Accounts
+Accounts receivable primarily include amounts related to receivables from financial institutions and leasing companies offering various financing
+products to our customers, sales of energy generation and storage products, sales of regulatory credits to other automotive manufacturers and
+government rebates already passed through to customers. We provide an allowance against accounts receivable for the amount we expect to be
+uncollectible. We write-off accounts receivable against the allowance when they are deemed uncollectible.
+Depending on the day of the week on which the end of a fiscal quarter falls, our accounts receivable balance may fluctuate as we are waiting for
+certain customer payments to clear through our banking institutions and receipts of payments from our financing partners, which can take up to
+approximately two weeks based on the contractual payment terms with such partners. Our accounts receivable balances associated with our sales of
+regulatory credits are dependent on contractual payment terms. Additionally, government rebates can take up to a year or more to be collected
+depending on the customary processing timelines of the specific jurisdictions issuing them. These various factors may have a significant impact on our
+accounts receivable balance from period to period. As of December 31, 2023 and 2022, we had $207 million and $753 million, respectively, of long-term
+government rebates receivable in Other non-current assets in our consolidated balance sheets.
+Financing Receivables
+We provide financing options to our customers for our automotive and energy products. Financing receivables are carried at amortized cost, net of
+allowance for loan losses. Provisions for loan losses are charged to operations in amounts sufficient to maintain the allowance for loan losses at levels
+considered adequate to cover expected credit losses on the financing receivables. In determining expected credit losses, we consider our historical level
+of credit losses, current economic trends, and reasonable and supportable forecasts that affect the collectability of the future cash flows.
+When originating consumer receivables, we review the credit application, the proposed contract terms, credit bureau information (e.g., FICO score)
+and other information. Our evaluation emphasizes the applicant’s ability to pay and creditworthiness focusing on payment, affordability, and applicant
+credit history as key considerations. Generally, all customers in this portfolio have strong creditworthiness at loan origination.
+63

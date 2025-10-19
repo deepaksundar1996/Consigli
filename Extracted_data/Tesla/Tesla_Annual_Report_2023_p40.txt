@@ -1,0 +1,39 @@
+Recent Accounting Pronouncements
+Recently issued accounting pronouncements not yet adopted
+In November 2023, the Financial Accounting Standards Board (“FASB”) issued ASU No. 2023-07, Improvements to Reportable Segment Disclosures
+(Topic 280). This ASU updates reportable segment disclosure requirements by requiring disclosures of significant reportable segment expenses that are
+regularly provided to the Chief Operating Decision Maker (“CODM”) and included within each reported measure of a segment's profit or loss. This ASU also
+requires disclosure of the title and position of the individual identified as the CODM and an explanation of how the CODM uses the reported measures of a
+segment’s profit or loss in assessing segment performance and deciding how to allocate resources. The ASU is effective for annual periods beginning after
+December 15, 2023, and interim periods within fiscal years beginning after December 15, 2024. Adoption of the ASU should be applied retrospectively to
+all prior periods presented in the financial statements. Early adoption is also permitted. This ASU will likely result in us including the additional required
+disclosures when adopted. We are currently evaluating the provisions of this ASU and expect to adopt them for the year ending December 31, 2024.
+In December 2023, the FASB issued ASU No. 2023-08, Accounting for and Disclosure of Crypto Assets (Subtopic 350-60). This ASU requires certain
+crypto assets to be measured at fair value separately in the balance sheet and income statement each reporting period. This ASU also enhances the other
+intangible asset disclosure requirements by requiring the name, cost basis, fair value, and number of units for each significant crypto holding. The ASU is
+effective for annual periods beginning after December 15, 2024, including interim periods within those fiscal years. Adoption of the ASU requires a
+cumulative-effect adjustment to the opening balance of retained earnings as of the beginning of the annual reporting period in which an entity adopts the
+amendments. Early adoption is also permitted, including adoption in an interim period. However, if the ASU is early adopted in an interim period, an entity
+must adopt the ASU as of the beginning of the fiscal year that includes the interim period. This ASU will result in gains and losses recorded in the
+consolidated financial statements of operations and additional disclosures when adopted. We are currently evaluating the adoption of this ASU and it will
+affect the carrying value of our crypto assets held and the gains and losses relating thereto, once adopted.
+In December 2023, the FASB issued ASU No. 2023-09, Improvements to Income Tax Disclosures (Topic 740). The ASU requires disaggregated
+information about a reporting entity’s effective tax rate reconciliation as well as additional information on income taxes paid. The ASU is effective on a
+prospective basis for annual periods beginning after December 15, 2024. Early adoption is also permitted for annual financial statements that have not
+yet been issued or made available for issuance. This ASU will result in the required additional disclosures being included in our consolidated financial
+statements, once adopted.
+Recently adopted accounting pronouncements
+In October 2021, the FASB issued ASU No. 2021-08, Accounting for Contract Assets and Contract Liabilities from Contracts with Customers (Topic
+805). This ASU requires an acquirer in a business combination to recognize and measure contract assets and contract liabilities (deferred revenue) from
+acquired contracts using the revenue recognition guidance in Topic 606. At the acquisition date, the acquirer applies the revenue model as if it had
+originated the acquired contracts. The ASU is effective for annual periods beginning after December 15, 2022, including interim periods within those fiscal
+years. We adopted this ASU prospectively on January 1, 2023. This ASU has not and is currently not expected to have a material impact on our
+consolidated financial statements.
+In March 2022, the FASB issued ASU 2022-02, Troubled Debt Restructurings and Vintage Disclosures. This ASU eliminates the accounting guidance
+for troubled debt restructurings by creditors that have adopted ASU 2016-13, Measurement of Credit Losses on Financial Instruments, which we adopted
+on January 1, 2020. This ASU also enhances the disclosure requirements for certain loan refinancing and restructurings by creditors when a borrower is
+experiencing financial difficulty. In addition, the ASU amends the guidance on vintage disclosures to require entities to disclose current period gross write-
+offs by year of origination for financing receivables and net investments in leases within the scope of ASC 326-20. The ASU is effective for annual periods
+beginning after December 15, 2022, including interim periods within those fiscal years. We adopted the ASU prospectively on January 1, 2023. This ASU
+has not and is currently not expected to have a material impact on our consolidated financial statements.
+69

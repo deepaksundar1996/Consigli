@@ -1,0 +1,150 @@
+18
+When the Company holds derivative financial in-
+struments due to risk management policies, but no 
+hedge accounting can be applied in line with IFRS 9, 
+then all changes in its fair value are recognised imme-
+diately in profit or loss.
+Fair value hedges
+On initial designation of the hedge, the Company 
+formally documents the relationship between the 
+hedging instrument(s) and hedged item(s), including 
+the risk management objectives and strategy in 
+­undertaking the hedge transaction, together with the 
+methods that will be used to assess the effectiveness 
+of the hedging relationship. The Company makes an 
+assessment, both at the inception of the hedge 
+­relationship as well as through periodic prospective 
+effectiveness assessments to ensure that an eco-
+nomic relationship exists between the hedged item 
+and hedging instrument. Items are hedged on the 
+basis of a constant ratio of one to one between hedg-
+ing instrument and risk exposure.
+Derivative hedging instruments are mainly used 
+to hedge interest rate risks and foreign currency 
+risks relating to debt securities and loans due to 
+banks. Where fair value hedge accounting is 
+applied, changes in fair value of a designated 
+derivative hedging instrument are recognised in the 
+income statement (in Result from financial transac-
+tions). In addition, changes in the fair value due to 
+changes in the hedged risk only of the hedged item 
+are recognized in profit or loss and as an adjustment 
+to the carrying value of the hedged item (basis 
+adjustment). The changes in the fair value relating to 
+the ineffective portion of the hedge relationship are 
+recognised in profit or loss within result from finan-
+cial transactions. Where cross-currency swaps are 
+used as derivative hedging instruments in a fair 
+value hedge, cross currency basis spreads are not 
+designated as part of the hedging relationship. 
+Accordingly, changes in the cross-currency basis 
+spreads are separated from the changes in the 
+market value of the cross currency derivative hedg-
+ing instruments and are recognized in a separate 
+component of equity (the cost of hedging reserve) 
+to the extent that they are aligned to the hedged 
+item. Subsequently, the cross-currency basis 
+spreads recorded in the cost of hedging reserve are 
+amortized to the income statement over the term of 
+the hedging relationship.
+The Company discontinues hedge accounting 
+prospectively when the hedge no longer meets the 
+criteria for hedge accounting. Any hedging adjust-
+ment made previously to a hedged financial instru-
+ment for which the effective interest method is used, 
+is amortised to profit or loss by adjusting the effective 
+interest rate of the hedged item from the date on 
+which amortisation begins over the remaining period 
+of the hedge relationship before discontinuing. If the 
+hedged item is derecognised, then the adjustment is 
+recognised immediately in profit or loss.
+Impairment
+Financial assets 
+The Company applies the approach described in IF-
+RS 9 to determine impairment of all trade receivables 
+in place. IFRS 9 requires the implementation of an 
+‘expected credit loss’ (ECL) model, which aims to be 
+forward looking and requires to recognise an impair-
+ment loss for all financial assets as an expected 
+expense. In accordance with this model, valuation 
+allowances for expected credit losses on financial 
+assets classified at amortised cost are recognised in 
+three stages. Impairment allowances on financial 
+assets are measured at initial recognition based on 
+the expected 12-months credit loss (Stage 1). If, at 
+subsequent balance sheet dates, the credit loss risk 
+has increased significantly since the date of initial 
+recognition, the impairment allowance will instead be 
+measured based on the lifetime expected credit loss-
+es (Stage 2- general approach). The calculations of 
+impairment allowances on receivables from affiliates 
+are primarily based on information which is available in 
+the market (e.g. ratings and probabilities of default) as 
+well as on internal and external information on recov-
+ery rates. The Company generally assumes credit-
+worthiness is impaired if a receivable is more than 90 
+days overdue. Credit-impaired assets are identified as 
+such on the basis of this definition of default. In the 
+case of credit-impaired assets which had not been 
+credit-impaired at the time they were acquired or 
+originated, an impairment allowance is recognised at 
+an amount equal to lifetime expected credit losses 
+(Stage 3). There were no significant changes in the 
+assumptions or methodology applied in the assess-
+ment of expected credit losses, compared with the 
+prior year.
+Share capital
+Ordinary shares are classified as equity. There is no 
+preference share capital or compound financial instru-
+ments issued by the Company.
+Cash flow statement
+The cash flow statement shows how the cash and 
+cash equivalents of the Company have changed over 
+	 04	 Annual Management Report
+	 08	 Report of the Supervisory Board
+	 10	 Financial statements
+	 10	 Income Statement and Statement 
+of comprehensive ­income for the 
+year ended 31 December 2023
+	 11	 Balance Sheet at 31 December 
+2023
+	 12	 Cash Flow Statement for the year 
+ended 31 December 2023
+	 13	 Statement of Changes in Equity
+	 14	 Notes to the Financial Statements
+	 15	   1.	Significant accounting policies
+	 19	   2.	Interest income and expense
+	 20	   3.	Other financial income and 
+­expenses
+	 20	   4.	Reversal of impairment / (impair-
+ment loss) on financial 
+­receivables
+	 20	   5.	Result from financial 
+­transactions
+	 21	   6.	Miscellaneous income & 
+­expenses
+	 22	   7.	Taxes
+	 22	   8.	Remuneration of Board of 
+­Directors
+	 23	   9.	Receivables from BMW Group 
+companies
+	 24	 10.	Other receivables
+	 24	 11.	Cash and cash equivalents
+	 24	 12.	.Equity
+	 25	 13.	Debt securities
+	 27	 14.	Loans due to banks
+	 27	 15.	Liabilities due to BMW Group 
+companies
+	 28	 16.	Movement schedule liabilities
+	 28	 17.	Deferred tax liability
+	 28	 18.	Financial instruments
+	 34	 19.	Risk management
+	 40	 20.	Related parties
+	 41	 21.	Subsequent events
+	 42	 Other information
+	 42	 Independent auditor’s report
+	 42	 Statutory rules as to appropriation 
+of result
+	 44	 Declaration by the Supervisory 
+Board
+	 45	 Independent auditor’s report

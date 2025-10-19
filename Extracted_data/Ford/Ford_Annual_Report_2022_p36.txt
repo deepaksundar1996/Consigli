@@ -1,0 +1,39 @@
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued)
+Trade Policy. To the extent governments in various regions implement or intensify barriers to imports, such as erecting tariff or non-tariff
+barriers or manipulating their currency, and provide advantages to local exporters selling into the global marketplace, there can be a significant
+negative impact on manufacturers based in other markets. While we believe the long-term trend will support the growth of free trade, we will
+continue to monitor and address developing issues.
+Inflation and Interest Rates. We continue to see near-term impacts on our business due to inflation, including ongoing global price pressures
+in the wake of Russia’s invasion of Ukraine, driving up energy prices, freight premiums, and other operating costs above normal rates. Although
+headline inflation in the United States and Europe appears to have peaked, as gasoline and natural gas prices recede from the latest spike, core
+inflation (excluding food and energy prices) remains elevated and is a source of continued cost pressure on businesses and households. Interest
+rates have increased significantly as central banks in developed countries attempt to subdue inflation while government deficits and debt remain
+at high levels in many global markets. Accordingly, the eventual implications of higher government deficits and debt, tighter monetary policy, and
+potentially higher long-term interest rates may drive a higher cost of capital for the business. At Ford Credit, rising interest rates may impact its
+ability to source funding and offer financing at competitive rates, which could reduce its financing margin.
+Revenue
+Our Automotive segment revenue is generated primarily by sales of vehicles, parts, and accessories. Revenue is recorded when control is
+transferred to our customers (generally, our dealers and distributors). For the majority of sales, this occurs when products are shipped from our
+manufacturing facilities. However, we defer a portion of the consideration received when there is a separate future or stand-ready performance
+obligation, such as extended service contracts or ongoing vehicle connectivity. Revenue related to extended service contracts is recognized over
+the term of the agreement in proportion to the costs we expect to incur in satisfying the contract obligations; revenue related to other future or
+stand-ready performance obligations is generally recognized on a straight-line basis over the period in which services are expected to be
+performed. Vehicles sold to daily rental car companies with an obligation to repurchase for a guaranteed amount, exercisable at the option of the
+customer, are accounted for as operating leases, with lease revenue recognized over the term of the lease. Proceeds from the sale of vehicles at
+auction are recognized in revenue upon transfer of control of the vehicle to the buyer.
+Most of the vehicles sold by us to our dealers and distributors are financed at wholesale by Ford Credit. Upon Ford Credit originating the
+wholesale receivable related to a dealer’s purchase of a vehicle, Ford Credit pays cash to the relevant Automotive legal entity in payment of the
+dealer’s obligation for the purchase price of the vehicle. The dealer then pays the wholesale finance receivable to Ford Credit when it sells the
+vehicle to a retail customer.
+Our Ford Credit segment revenue is generated primarily from interest on finance receivables and revenue from operating leases. Revenue
+from interest on finance receivables is recognized over the term of the receivable using the interest method and includes the amortization of
+certain deferred origination costs. Revenue from operating leases is recognized on a straight-line basis over the term of the lease.
+Transactions between our Automotive and Ford Credit segments occur in the ordinary course of business. For example, we offer special
+retail financing and lease incentives to dealers’ customers who choose to finance or lease our vehicles from Ford Credit. The cost for these
+incentives is included in our estimate of variable consideration at the date the related vehicle sales to our dealers are recorded. In order to
+compensate Ford Credit for the lower interest or lease payments offered to the retail customer, we pay the discounted value of the incentive
+directly to Ford Credit when it originates the retail finance or lease contract with the dealer’s customer. Ford Credit recognizes the incentive
+amount over the life of retail finance contracts as an element of financing revenue and over the life of lease contracts as a reduction to
+depreciation. See Note 1 of the Notes to the Financial Statements for a more detailed discussion of transactions between our Automotive and
+Ford Credit segments.
+36

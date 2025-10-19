@@ -1,0 +1,48 @@
+Vehicle Safety
+U.S. Requirements.  The National Traffic and Motor Vehicle Safety Act of 1966 (the “Safety Act”) regulates vehicles 
+and vehicle equipment in two primary ways.  First, the Safety Act prohibits the sale in the United States of any new vehicle 
+or equipment that does not conform to applicable vehicle safety standards established by NHTSA.  Meeting or exceeding 
+many safety standards is costly and has continued to evolve as global compliance requirements and public domain (e.g., 
+New Car Assessment Programs (“NCAPs”), Insurance Institute for Highway Safety (“IIHS”), and the China Insurance Auto 
+Safety Index) ratings and assessments continue to evolve, are increasing in demands, and lack harmonization globally.  
+As we expand our business priorities to include autonomous vehicle technologies and broader mobility products and 
+services, our financial exposure has increased.  Similarly, federal and state regulatory requirements are growing quickly 
+as lawmakers and regulators adapt to advancements in automation, ranging from driver-assistance technologies such as 
+automatic braking to fully autonomous vehicles.  Second, the Safety Act requires that defects related to motor vehicle 
+safety be remedied through safety recall campaigns.  A manufacturer is obligated to recall vehicles if it or NHTSA 
+determines the vehicles contain a non-compliance or a defect resulting in an unreasonable risk to safety.  Should we or 
+NHTSA determine that either a safety defect or noncompliance issue exists with respect to any of our vehicles, the cost of 
+such recall campaigns could be substantial.
+European Requirements.  The EU has established vehicle safety standards and regulations and is likely to adopt 
+additional or more stringent requirements in the future, especially in the areas of access to in-vehicle data, artificial 
+intelligence, and autonomous vehicle technologies.  
+The European General Safety Regulation (“GSR”) introduced UN-ECE regulations, which are required for the 
+European Type Approval process.  The GSR includes the mandatory introduction of multiple active and passive safety 
+features, including cybersecurity requirements for new vehicle models from 2022 and for all registrations in 2024.  EU 
+regulators are focusing on active safety features, such as lane departure warning systems, electronic stability control, and 
+automatic brake assist.  Furthermore, mobile network providers in certain EU Member States have begun shutting down 
+their 2G and 3G networks, which form the basis for e-Call system functionality in existing vehicles.  The e-Call systems in 
+existing vehicles may need to be updated as these systems are phased out.  It is also possible that the EU may mandate 
+Member States to maintain these networks to allow for the continued functionality of existing e-Call systems.
+Other National Requirements.  Globally, governments generally have been adopting UN-ECE based regulations with 
+minor variations to address local concerns.  Any difference between North American and UN-ECE based regulations can 
+add complexity and costs to the development of global platform vehicles, and we continue to support efforts to harmonize 
+regulations to reduce vehicle design complexity while providing a common level of safety performance; we are seeking 
+new opportunities in bilateral negotiations that can potentially contribute to this goal.
+Safety and recall requirements in Brazil, China, India, South Korea, and Gulf Cooperation Council (“GCC”) countries 
+may add substantial costs and complexity to our global recall practice.  Brazil has set mandatory fleet safety targets and 
+penalties are applied if these levels are not maintained, while a tax reduction may be available for over-performance.  In 
+Canada, regulatory requirements are currently aligned with U.S. regulations; however, under the Canadian Motor Vehicle 
+Safety Act, the Minister of Transport has broad powers to order manufacturers to submit a notice of defect or non-
+compliance when the Minister considers it to be in the interest of safety.  In 2021, Canada started preliminary 
+consultations on several new proposed regulations, including Administrative Monetary Penalties (“AMPs”) and Analysis of 
+Technical Information for Vehicles and Equipment (“ACTIVE”) regulations.  Final regulations for AMPs took effect in 
+October 2023.  Draft regulations for ACTIVE are expected to be released in 2024 and will likely contain some reporting 
+requirements that are unique to Canada.  In China, new standards regulating Intelligent and Connected Vehicles, vehicle 
+cybersecurity, software updates, and Data Storage System for Automated Driving (“DSSAD”), which are more 
+comprehensive than UN-ECE requirements, are expected to take effect in 2026, and in China, Malaysia, and South 
+Korea, mandatory e-Call requirements are being drafted.  E-Call became mandatory in the UAE for new vehicles starting 
+with the 2021 model year, and, following an update to its next generation e-Call regulations, will be required in Saudi 
+Arabia beginning with the 2027 model year.
+Item 1.  Business (Continued) 
+13

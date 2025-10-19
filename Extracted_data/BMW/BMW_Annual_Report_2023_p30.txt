@@ -1,0 +1,170 @@
+30
+Financial instruments measured at fair value are 
+allocated to different levels:
+1.	 Level 1 inputs are quoted prices (unadjusted) in 
+active markets for identical assets or liabilities that 
+the entity can access at the measurement date; 
+2.	 Level 2 inputs are inputs other than quoted prices 
+included within level 1 that are observable for the 
+asset or liability, either directly or indirectly;
+3.	 Level 3 inputs are unobservable inputs for the 
+asset or liability.
+At 31 December 2023 the financial assets and liabili-
+ties measured at fair value according to IFRS 9 are 
+At 31 December 2022 the financial assets and 
+­liabilities measured at fair value according to IFRS 9 
+are classified as follows in the measurement levels in 
+accordance with IFRS 13:
+The other derivative instruments are derivatives not 
+included in a hedge relationship and are related to 
+interest rate swaps and foreign currency swaps to 
+hedge the portfolio of fixed rated receivables from 
+BMW Group companies.
+There were no reclassifications within the level 
+hierarchy either in the financial year 2023 or in the 
+financial year 2022.
+Where the fair value is required for a financial 
+instrument for disclosure purposes, the discounted 
+cash flow method was used, taking account of the 
+BMW Group’s credit risk. These fair values are allo-
+cated as Level 2. The fair value of level 2 financial 
+instruments is determined using valuation tech-
+niques (the income approach) which maximise the 
+use of observable market data and rely as little as 
+in euro thousand	
+	
+	
+Level hierarchy in accordance with IFRS 13
+	
+	
+	
+Level 1	
+Level 2	
+Level 3
+	
+	
+	
+Derivative instruments (assets)	
+Fair value hedges	
+	
+–	
+300,069	
+–	
+Other derivative instruments	
+	
+–	
+608,154	
+–	
+Derivative instruments (liabilities)	
+	
+Fair value hedges	
+	
+–	
+1,283,009	
+–	
+Other derivative instruments	
+	
+–	
+676,330	
+–	 
+in euro thousand	
+	
+	
+Level hierarchy in accordance with IFRS 13
+	
+	
+	
+Level 1	
+Level 2	
+Level 3
+	
+	
+	
+Derivative instruments (assets)	
+Fair value hedges	
+	
+–	
+145,638	
+–	
+Other derivative instruments	
+	
+–	
+1,169,148	
+–	
+Derivative instruments (liabilities)	
+	
+Fair value hedges	
+	
+–	
+1,931,179	
+–	
+Other derivative instruments	
+	
+–	
+455,680	
+–	 
+possible on entity-specific estimates. Financial 
+instruments recognised at fair value for which no 
+market prices are available, are categorised as Level 
+3. The valuation technique to determine the fair 
+value of these marketable securities is based on the 
+expected amortisation schedule of the notes and 
+the credit spreads as observed in the financial 
+market. These parameters have not changed signifi-
+cantly since the first date of adoption.
+The notional amounts and fair values of deriva-
+tive financial instruments of the Company are shown 
+in the following analysis. In accordance with internal 
+guidelines, the notional amounts of the derivative 
+financial instruments correspond to the volume of 
+exposures being covered with derivatives.
+classified as follows in the measurement levels in ac-
+cordance with IFRS 13:
+	 04	 Annual Management Report
+	 08	 Report of the Supervisory Board
+	 10	 Financial statements
+	 10	 Income Statement and Statement 
+of comprehensive ­income for the 
+year ended 31 December 2023
+	 11	 Balance Sheet at 31 December 
+2023
+	 12	 Cash Flow Statement for the year 
+ended 31 December 2023
+	 13	 Statement of Changes in Equity
+	 14	 Notes to the Financial Statements
+	 15	   1.	Significant accounting policies
+	 19	   2.	Interest income and expense
+	 20	   3.	Other financial income and 
+­expenses
+	 20	   4.	Reversal of impairment / (impair-
+ment loss) on financial 
+­receivables
+	 20	   5.	Result from financial 
+­transactions
+	 21	   6.	Miscellaneous income & 
+­expenses
+	 22	   7.	Taxes
+	 22	   8.	Remuneration of Board of 
+­Directors
+	 23	   9.	Receivables from BMW Group 
+companies
+	 24	 10.	Other receivables
+	 24	 11.	Cash and cash equivalents
+	 24	 12.	.Equity
+	 25	 13.	Debt securities
+	 27	 14.	Loans due to banks
+	 27	 15.	Liabilities due to BMW Group 
+companies
+	 28	 16.	Movement schedule liabilities
+	 28	 17.	Deferred tax liability
+	 28	 18.	Financial instruments
+	 34	 19.	Risk management
+	 40	 20.	Related parties
+	 41	 21.	Subsequent events
+	 42	 Other information
+	 42	 Independent auditor’s report
+	 42	 Statutory rules as to appropriation 
+of result
+	 44	 Declaration by the Supervisory 
+Board
+	 45	 Independent auditor’s report

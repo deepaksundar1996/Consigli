@@ -1,0 +1,33 @@
+Seasonality.  We manage our vehicle production schedule based on a number of factors, including retail sales 
+(i.e., units sold by our dealerships to their customers at retail) and dealer stock levels (i.e., the number of units held in 
+inventory by our dealerships for sale to their customers).  Historically, we have experienced some seasonal fluctuation in 
+the business, with production in many markets tending to be higher in the first half of the year to meet demand in the 
+spring and summer (typically the strongest sales months of the year).
+Raw Materials.  We purchase a wide variety of raw materials from numerous suppliers around the world for use in the 
+production of, and development of technologies in, our vehicles.  These materials include base metals (e.g., steel and 
+aluminum), precious metals (e.g., palladium), energy (e.g., natural gas), and plastics/resins (e.g., polypropylene).  As we 
+transition to a greater mix of electric vehicles, we expect to increase our reliance on lithium, cobalt, nickel, graphite, and 
+manganese, among other materials, for batteries.  We expect to have adequate supplies or sources of availability of raw 
+materials necessary to meet our needs; however, there always are risks and uncertainties with respect to the supply of 
+raw materials that could impact availability in sufficient quantities and at cost effective prices to meet our needs.  See 
+“Item 1A. Risk Factors” for a discussion of the risks associated with a shortage of components or raw materials, supplier 
+disruptions, and inflationary pressures, the “Key Trends and Economic Factors Affecting Ford and the Automotive 
+Industry” section of Item 7 for a discussion of supplier disruptions, as well as commodity and energy price changes, and 
+“Item 7A. Quantitative and Qualitative Disclosures about Market Risk” (“Item 7A”) for a discussion of commodity price 
+risks.
+Intellectual Property.  We own or hold licenses to use numerous patents, trade secrets, copyrights, and trademarks on 
+a global basis.  We expect to continue building this portfolio as we actively pursue innovation in every part of our 
+business.  We also own numerous trademarks and service marks that contribute to the identity and recognition of our 
+Company and its products and services globally.  While our intellectual property rights in the aggregate are important to 
+the operation of each of our businesses, we do not believe that our business would be materially affected by the expiration 
+of any particular intellectual property right or termination of any particular intellectual property agreement.
+Warranty Coverage, Field Service Actions, and Customer Satisfaction Actions.  We provide warranties on vehicles we 
+sell.  Warranties are offered for specific periods of time and/or mileage and vary depending upon the type of product and 
+the geographic location of its sale.  Pursuant to these warranties, we will repair, replace, or adjust parts on a vehicle that 
+are defective in factory-supplied materials or workmanship during the specified warranty period.  In addition to the costs 
+associated with this warranty coverage provided on our vehicles, we also incur costs as a result of field service actions 
+(i.e., safety recalls, emission recalls, and other product campaigns) and for customer satisfaction actions.
+For additional information regarding warranty and related costs, see “Critical Accounting Estimates” in Item 7 and 
+Note 25 of the Notes to the Financial Statements.
+Item 1.  Business (Continued) 
+4
